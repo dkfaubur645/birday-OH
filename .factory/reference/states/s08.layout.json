@@ -1,0 +1,181 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.063,
+     0.2104,
+     0.937,
+     0.5233
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_picker_header",
+    "b": [
+     0.063,
+     0.2104,
+     0.937,
+     0.3417
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_picker_header_title_and_selection",
+    "b": [
+     0.0926,
+     0.2104,
+     0.7907,
+     0.3417
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "mtrl_picker_header_selection_text",
+    "text": "Dec 20, 1990",
+    "desc": "Current selection: Dec 20, 1990",
+    "b": [
+     0.1222,
+     0.2104,
+     0.7907,
+     0.3296
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "mtrl_picker_title_text",
+    "text": "Select a date",
+    "b": [
+     0.1222,
+     0.2104,
+     0.7907,
+     0.2458
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageButton",
+    "id": "mtrl_picker_header_toggle",
+    "desc": "Switch to calendar input mode",
+    "click": true,
+    "b": [
+     0.7907,
+     0.2804,
+     0.9074,
+     0.3329
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_calendar_main_pane",
+    "b": [
+     0.063,
+     0.3417,
+     0.937,
+     0.5233
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_calendar_frame",
+    "b": [
+     0.063,
+     0.3417,
+     0.937,
+     0.4663
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_calendar_text_input_frame",
+    "b": [
+     0.0926,
+     0.3417,
+     0.9074,
+     0.4663
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_picker_text_input_date",
+    "b": [
+     0.1222,
+     0.3592,
+     0.8778,
+     0.4488
+    ]
+   },
+   {
+    "type": "EditText",
+    "id": "mtrl_picker_edit_text_date",
+    "text": "12/20/1990",
+    "click": true,
+    "b": [
+     0.1222,
+     0.365,
+     0.8778,
+     0.4263
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_start_icon",
+    "checked": false,
+    "b": [
+     0.1222,
+     0.3692,
+     0.2389,
+     0.4217
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "date_picker_actions",
+    "b": [
+     0.063,
+     0.4663,
+     0.937,
+     0.5233
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "cancel_button",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.5769,
+     0.4683,
+     0.7426,
+     0.5208
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "confirm_button",
+    "text": "OK",
+    "click": true,
+    "b": [
+     0.762,
+     0.4683,
+     0.9176,
+     0.5208
+    ]
+   }
+  ]
+ }
+}

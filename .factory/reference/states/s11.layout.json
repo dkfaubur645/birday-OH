@@ -1,0 +1,854 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "LinearLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "container",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "list_container",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "RecyclerView",
+    "id": "recycler_view",
+    "scroll": true,
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.0875
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "No additional graphic effects",
+    "b": [
+     0.0389,
+     0.0533,
+     0.4963,
+     0.07
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.0533,
+     0.9611,
+     0.0875
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": false,
+    "b": [
+     0.8343,
+     0.0533,
+     0.9611,
+     0.0738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.0875,
+     1,
+     0.1675
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Vibration",
+    "b": [
+     0.0389,
+     0.105,
+     0.2009,
+     0.1288
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Vibrate when a button is pressed",
+    "b": [
+     0.0389,
+     0.1288,
+     0.5565,
+     0.15
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.0875,
+     0.9611,
+     0.1675
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": true,
+    "b": [
+     0.8343,
+     0.1013,
+     0.9611,
+     0.1538
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "icon_frame",
+    "b": [
+     0.0389,
+     0.1867,
+     0.175,
+     0.2221
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.0389,
+     0.1913,
+     0.0972,
+     0.2175
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Import and Export",
+    "b": [
+     0.175,
+     0.1938,
+     0.9611,
+     0.215
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.2238,
+     1,
+     0.325
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "birdayExportTitle",
+    "text": "Export and share events",
+    "b": [
+     0.0389,
+     0.2413,
+     0.9611,
+     0.265
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "birdayExportDescription",
+    "text": "Export the available events to a backup, and share them if you want",
+    "b": [
+     0.0389,
+     0.265,
+     0.9611,
+     0.3075
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.325,
+     1,
+     0.4263
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "birdayImportTitle",
+    "text": "Import a Birday backup",
+    "b": [
+     0.0389,
+     0.3425,
+     0.9611,
+     0.3663
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "birdayImportDescription",
+    "text": "Choose a valid Birday backup to restore your events. All existing data will be overwritten!",
+    "b": [
+     0.0389,
+     0.3663,
+     0.9611,
+     0.4088
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "click": true,
+    "b": [
+     0,
+     0.4263,
+     1,
+     0.5275
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "importContactsLinear",
+    "b": [
+     0,
+     0.4263,
+     1,
+     0.5275
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "importContactsTitle",
+    "text": "Import events from contacts",
+    "b": [
+     0.0389,
+     0.4438,
+     0.9611,
+     0.4675
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "importContactsDescription",
+    "text": "Make sure to modify the events with missing years to always have accurate statistics!",
+    "b": [
+     0.0389,
+     0.4675,
+     0.9611,
+     0.51
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "click": true,
+    "b": [
+     0,
+     0.5275,
+     1,
+     0.6288
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "importCalendarLinear",
+    "b": [
+     0,
+     0.5275,
+     1,
+     0.6288
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "importCalendarTitle",
+    "text": "Import from calendar",
+    "b": [
+     0.0389,
+     0.545,
+     0.9611,
+     0.5688
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "importCalendarDescription",
+    "text": "Import any yearly event from your calendars. Remember to set the event type and year to keep things ordered!",
+    "b": [
+     0.0389,
+     0.5688,
+     0.9611,
+     0.6113
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.6288,
+     1,
+     0.7308
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Automatic import on launch",
+    "b": [
+     0.0389,
+     0.6463,
+     0.5333,
+     0.67
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Birday won't import contacts automatically when launched",
+    "b": [
+     0.0389,
+     0.67,
+     0.7954,
+     0.7133
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.6288,
+     0.9611,
+     0.7308
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": false,
+    "b": [
+     0.8343,
+     0.6533,
+     0.9611,
+     0.7058
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "icon_frame",
+    "b": [
+     0.0389,
+     0.7483,
+     0.175,
+     0.7837
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.0389,
+     0.7529,
+     0.0972,
+     0.7792
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Troubleshoot and extra",
+    "b": [
+     0.175,
+     0.7058,
+     0.9611,
+     0.7271
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.7871,
+     1,
+     0.8883
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "batteryOptimizationsTitle",
+    "text": "Disable battery optimization",
+    "b": [
+     0.0389,
+     0.7321,
+     0.9611,
+     0.7558
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "batteryOptimizationsDescription",
+    "text": "Open the settings to disable any optimization for Birday. Useful if notifications aren't working",
+    "b": [
+     0.0389,
+     0.7358,
+     0.9611,
+     0.7783
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.8883,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Angry Bird mode",
+    "b": [
+     0.0389,
+     0.7921,
+     0.337,
+     0.8158
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Notifications will behave normally",
+    "b": [
+     0.0389,
+     0.8158,
+     0.5704,
+     0.8371
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.7546,
+     0.9611,
+     0.8346
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": false,
+    "b": [
+     0.8343,
+     0.7458,
+     0.9611,
+     0.7983
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "bottomBar",
+    "b": [
+     0,
+     0.8863,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation",
+    "b": [
+     0.0389,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationMain",
+    "desc": "Home",
+    "click": true,
+    "b": [
+     0.0389,
+     0.8863,
+     0.2278,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.0556,
+     0.9125,
+     0.2111,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.0556,
+     0.9125,
+     0.2111,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.1037,
+     0.9167,
+     0.162,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.1037,
+     0.9167,
+     0.162,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationFavorites",
+    "desc": "Favorites",
+    "click": true,
+    "b": [
+     0.2278,
+     0.8863,
+     0.4157,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.2435,
+     0.9125,
+     0.3991,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.2435,
+     0.9125,
+     0.3991,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.2917,
+     0.9167,
+     0.35,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.2917,
+     0.9167,
+     0.35,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationSettings",
+    "desc": "Settings",
+    "b": [
+     0.4157,
+     0.8863,
+     0.6037,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.4315,
+     0.8996,
+     0.587,
+     0.97
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.4315,
+     0.8996,
+     0.587,
+     0.9346
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigation_bar_item_active_indicator_view",
+    "b": [
+     0.4315,
+     0.8996,
+     0.587,
+     0.9346
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.4796,
+     0.9038,
+     0.538,
+     0.93
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.4796,
+     0.9038,
+     0.538,
+     0.93
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "navigation_bar_item_labels_group",
+    "b": [
+     0.4481,
+     0.9392,
+     0.5694,
+     0.97
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "navigation_bar_item_large_label_view",
+    "text": "Settings",
+    "b": [
+     0.4481,
+     0.9392,
+     0.5694,
+     0.9567
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "actionEmpty1",
+    "click": true,
+    "b": [
+     0.6037,
+     0.8863,
+     0.7917,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.6194,
+     0.9125,
+     0.775,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.6194,
+     0.9125,
+     0.775,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.6676,
+     0.9167,
+     0.7259,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.6676,
+     0.9167,
+     0.7259,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "actionEmpty2",
+    "click": true,
+    "b": [
+     0.7917,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.8074,
+     0.9125,
+     0.963,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.8074,
+     0.9125,
+     0.963,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.8556,
+     0.9167,
+     0.9139,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.8556,
+     0.9167,
+     0.9139,
+     0.9429
+    ]
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fab",
+    "desc": "New event",
+    "click": true,
+    "b": [
+     0.8352,
+     0.8996,
+     0.9713,
+     0.9608
+    ]
+   }
+  ]
+ }
+}

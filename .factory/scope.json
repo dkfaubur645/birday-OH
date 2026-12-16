@@ -1,0 +1,1220 @@
+{
+  "version": 1,
+  "app": "Birday",
+  "original": {
+    "repo": "/home/francesco/Desktop/oniro/oniro_apps/birday-src/repo",
+    "commit": "7b7f8df0c4bf0618d54bca20527445b79be839af",
+    "package": "com.minar.birday"
+  },
+  "seeds": [
+    {
+      "ref": "activity:MainActivity",
+      "kind": "activity",
+      "label": "MainActivity (the launcher), handles VIEW, SEND",
+      "file": "app/src/main/java/com/minar/birday/activities/MainActivity.kt"
+    },
+    {
+      "ref": "activity:WelcomeActivity",
+      "kind": "activity",
+      "label": "WelcomeActivity",
+      "file": "app/src/main/java/com/minar/birday/activities/WelcomeActivity.kt"
+    },
+    {
+      "ref": "activity:CompactWidgetConfigurationActivity",
+      "kind": "activity",
+      "label": "CompactWidgetConfigurationActivity, handles APPWIDGET_CONFIGURE",
+      "file": "app/src/main/java/com/minar/birday/activities/CompactWidgetConfigurationActivity.kt"
+    },
+    {
+      "ref": "activity:MinimalWidgetConfigurationActivity",
+      "kind": "activity",
+      "label": "MinimalWidgetConfigurationActivity, handles APPWIDGET_CONFIGURE",
+      "file": "app/src/main/java/com/minar/birday/activities/MinimalWidgetConfigurationActivity.kt"
+    },
+    {
+      "ref": "activity:ImageCropActivity",
+      "kind": "activity",
+      "label": "ImageCropActivity",
+      "file": "app/src/main/java/com/minar/birday/activities/ImageCropActivity.kt"
+    },
+    {
+      "ref": "fragment:AboutFragment",
+      "kind": "fragment",
+      "label": "AboutFragment",
+      "file": "app/src/main/java/com/minar/birday/fragments/AboutFragment.kt"
+    },
+    {
+      "ref": "fragment:DetailsFragment",
+      "kind": "fragment",
+      "label": "DetailsFragment",
+      "file": "app/src/main/java/com/minar/birday/fragments/DetailsFragment.kt"
+    },
+    {
+      "ref": "fragment:FavoritesFragment",
+      "kind": "fragment",
+      "label": "FavoritesFragment",
+      "file": "app/src/main/java/com/minar/birday/fragments/FavoritesFragment.kt"
+    },
+    {
+      "ref": "fragment:HomeFragment",
+      "kind": "fragment",
+      "label": "HomeFragment",
+      "file": "app/src/main/java/com/minar/birday/fragments/HomeFragment.kt"
+    },
+    {
+      "ref": "fragment:OverviewFragment",
+      "kind": "fragment",
+      "label": "OverviewFragment",
+      "file": "app/src/main/java/com/minar/birday/fragments/OverviewFragment.kt"
+    },
+    {
+      "ref": "fragment:ImportContactsBottomSheet",
+      "kind": "fragment",
+      "label": "ImportContactsBottomSheet",
+      "file": "app/src/main/java/com/minar/birday/fragments/dialogs/ImportContactsBottomSheet.kt"
+    },
+    {
+      "ref": "fragment:InsertEventBottomSheet",
+      "kind": "fragment",
+      "label": "InsertEventBottomSheet",
+      "file": "app/src/main/java/com/minar/birday/fragments/dialogs/InsertEventBottomSheet.kt"
+    },
+    {
+      "ref": "fragment:QuickAppsBottomSheet",
+      "kind": "fragment",
+      "label": "QuickAppsBottomSheet",
+      "file": "app/src/main/java/com/minar/birday/fragments/dialogs/QuickAppsBottomSheet.kt"
+    },
+    {
+      "ref": "fragment:RateBottomSheet",
+      "kind": "fragment",
+      "label": "RateBottomSheet",
+      "file": "app/src/main/java/com/minar/birday/fragments/dialogs/RateBottomSheet.kt"
+    },
+    {
+      "ref": "fragment:StatsBottomSheet",
+      "kind": "fragment",
+      "label": "StatsBottomSheet",
+      "file": "app/src/main/java/com/minar/birday/fragments/dialogs/StatsBottomSheet.kt"
+    },
+    {
+      "ref": "destination:navigationSettings",
+      "kind": "destination",
+      "label": "fragment_settings (SettingsFragment)",
+      "file": "res/navigation/nav_graph.xml"
+    },
+    {
+      "ref": "destination:experimentalSettingsFragment",
+      "kind": "destination",
+      "label": "fragment_experimental_settings (ExperimentalSettingsFragment)",
+      "file": "res/navigation/nav_graph.xml"
+    },
+    {
+      "ref": "setting:alternative_calendar",
+      "kind": "setting",
+      "label": "Alternative calendar (list)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:days_milestones",
+      "kind": "setting",
+      "label": "Days lived milestones (switch)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:unbirthdays",
+      "kind": "setting",
+      "label": "Unbirthdays (switch)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:order_alphabetically",
+      "kind": "setting",
+      "label": "Alphabetical order (switch)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:contacts_full_name",
+      "kind": "setting",
+      "label": "Full names from contacts (switch)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:weekend_reminder",
+      "kind": "setting",
+      "label": "Remind before the weekend (switch)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:additional_notification_separate",
+      "kind": "setting",
+      "label": "Separate time for additional notifications (switch)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:additional_notification",
+      "kind": "setting",
+      "label": "Additional notification hour (time picker)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:replace_on_conflict",
+      "kind": "setting",
+      "label": "Replace on conflict (switch)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:loop_avd",
+      "kind": "setting",
+      "label": "Loop animations (switch)",
+      "file": "res/xml/experimental_preferences.xml"
+    },
+    {
+      "ref": "setting:multi_additional_notification",
+      "kind": "setting",
+      "label": "Additional notification (multi select list)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:notification_only_favorites",
+      "kind": "setting",
+      "label": "Favorites only (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:additional_only_favorites",
+      "kind": "setting",
+      "label": "Additional notification for favorites (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:grouped_notifications",
+      "kind": "setting",
+      "label": "Group multiple notifications (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:hide_images",
+      "kind": "setting",
+      "label": "Hide images (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:surname_first",
+      "kind": "setting",
+      "label": "Surname first (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:disable_astrology",
+      "kind": "setting",
+      "label": "Disable astrology (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:advanced_overview",
+      "kind": "setting",
+      "label": "Advanced overview (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:leap_year_feb28",
+      "kind": "setting",
+      "label": "Feb 29 in non-leap years (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:delete_search",
+      "kind": "setting",
+      "label": "Delete search selection (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:theme_color",
+      "kind": "setting",
+      "label": "App theme (list)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:amoled_dark",
+      "kind": "setting",
+      "label": "Amoled (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:accent_color",
+      "kind": "setting",
+      "label": "Accent color (list)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:edge_blur",
+      "kind": "setting",
+      "label": "Edge blur (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:shimmer",
+      "kind": "setting",
+      "label": "Shimmer effect (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:vibration",
+      "kind": "setting",
+      "label": "Vibration (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:hide_scroll",
+      "kind": "setting",
+      "label": "Hide navbar on scroll (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:auto_import",
+      "kind": "setting",
+      "label": "Automatic import on launch (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:auto_export",
+      "kind": "setting",
+      "label": "Auto export events (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:angry_bird",
+      "kind": "setting",
+      "label": "Angry Bird mode (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:experimental",
+      "kind": "setting",
+      "label": "Experimental (setting)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "permission:contacts",
+      "kind": "permission",
+      "label": "reads or writes the contacts (READ_CONTACTS)"
+    },
+    {
+      "ref": "permission:calendar",
+      "kind": "permission",
+      "label": "reads or writes the calendar (READ_CALENDAR)"
+    },
+    {
+      "ref": "permission:notifications",
+      "kind": "permission",
+      "label": "posts notifications (POST_NOTIFICATIONS)"
+    },
+    {
+      "ref": "permission:alarms",
+      "kind": "permission",
+      "label": "sets alarms (USE_EXACT_ALARM)"
+    },
+    {
+      "ref": "permission:boot",
+      "kind": "permission",
+      "label": "starts when the device starts (RECEIVE_BOOT_COMPLETED)"
+    },
+    {
+      "ref": "capability:PreferenceFragment",
+      "kind": "capability",
+      "label": "PreferenceFragment: the platform has only a partial equivalent (a Settings page built from List rows with Toggle / Select / Slider). No preference XML renderer; hand-build the rows."
+    },
+    {
+      "ref": "capability:WorkManager",
+      "kind": "capability",
+      "label": "WorkManager: the platform has only a partial equivalent (@ohos.resourceschedule.workScheduler)"
+    },
+    {
+      "ref": "capability:AlarmManager",
+      "kind": "capability",
+      "label": "AlarmManager: the platform has only a partial equivalent (@ohos.reminderAgentManager (reminders) / @ohos.resourceschedule.backgroundTaskManager). Exact alarms become reminder agent requests; needs ohos.permission.PUBLISH_AGENT_REMINDER."
+    },
+    {
+      "ref": "capability:App widget",
+      "kind": "capability",
+      "label": "App widget: the platform has only a partial equivalent (Form Kit (ArkTS widgets, FormExtensionAbility)). Widgets are a separate ability; usually out of a v1 port."
+    },
+    {
+      "ref": "capability:Share intent",
+      "kind": "capability",
+      "label": "Share intent: the platform has only a partial equivalent (@ohos.app.ability.Want / systemShare). Receiving ACTION_SEND maps to a Want skill; sharing out via systemShare on newer APIs."
+    },
+    {
+      "ref": "state:s01",
+      "kind": "state",
+      "label": "WelcomeActivity, reached by the launch",
+      "file": "states/s01.png"
+    },
+    {
+      "ref": "state:s02",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer",
+      "file": "states/s02.png"
+    },
+    {
+      "ref": "state:s03",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer",
+      "file": "states/s03.png"
+    },
+    {
+      "ref": "state:s04",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s04.png"
+    },
+    {
+      "ref": "state:s05",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s05.png"
+    },
+    {
+      "ref": "state:s06",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s06.png"
+    },
+    {
+      "ref": "state:s07",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s07.png"
+    },
+    {
+      "ref": "state:s08",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s08.png"
+    },
+    {
+      "ref": "state:s09",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s09.png"
+    },
+    {
+      "ref": "state:s10",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s10.png"
+    },
+    {
+      "ref": "state:s11",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s11.png"
+    },
+    {
+      "ref": "state:s12",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s12.png"
+    },
+    {
+      "ref": "state:s13",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s13.png"
+    },
+    {
+      "ref": "state:s14",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s14.png"
+    },
+    {
+      "ref": "state:s15",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s15.png"
+    },
+    {
+      "ref": "state:s16",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s16.png"
+    },
+    {
+      "ref": "state:s17",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s17.png"
+    },
+    {
+      "ref": "state:s18",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s18.png"
+    },
+    {
+      "ref": "state:s19",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s19.png"
+    },
+    {
+      "ref": "state:s20",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s20.png"
+    },
+    {
+      "ref": "state:s21",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s21.png"
+    },
+    {
+      "ref": "state:s22",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s22.png"
+    },
+    {
+      "ref": "state:s23",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s23.png"
+    },
+    {
+      "ref": "state:s24",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s24.png"
+    },
+    {
+      "ref": "state:s25",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s25.png"
+    },
+    {
+      "ref": "state:s26",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s26.png"
+    },
+    {
+      "ref": "state:s27",
+      "kind": "state",
+      "label": "MainActivity, reached by a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer → a step by the developer",
+      "file": "states/s27.png"
+    },
+    {
+      "ref": "doc:README.md#features/notification-the-day-of-the-event-with-selectabl",
+      "kind": "doc",
+      "label": "Notification the day of the event (with selectable time and optional grouping for multiple events in the same day) (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/additional-notification-up-to-21-days-before-the",
+      "kind": "doc",
+      "label": "Additional notification up to 21 days before the event (multiple selections are possible) (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/import-from-contacts-or-calendar-import-on-first",
+      "kind": "doc",
+      "label": "Import from contacts or calendar (import on first launch, auto import on each launch option, selectable on conflict strategy) (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/easily-backup-and-restore-your-saved-events",
+      "kind": "doc",
+      "label": "Easily backup and restore your saved events! (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/experimental-csv-and-json-import-export",
+      "kind": "doc",
+      "label": "Experimental CSV and JSON import/export (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/insert-an-event-manually-just-specifying-a-first",
+      "kind": "doc",
+      "label": "insert an event manually, just specifying a first name, an optional last name, an image and a date (with optional year) (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/choose-your-favorite-events-to-see-detailed-info",
+      "kind": "doc",
+      "label": "Choose your favorite events to see detailed information about them and a countdown for each one (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/tap-on-an-event-to-see-every-possible-detail-and",
+      "kind": "doc",
+      "label": "Tap on an event to see every possible detail and the available actions (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/the-birthdays-are-also-automagically-backed-up-i",
+      "kind": "doc",
+      "label": "The birthdays are also automagically backed up in cloud by Google Play Services when the app is installed from Play Store (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/a-set-of-stats-zodiac-average-age-and-much-more",
+      "kind": "doc",
+      "label": "A set of stats (zodiac, average age and much more) when more than 5 events are inserted (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/easily-delete-modify-and-share-the-saved-events",
+      "kind": "doc",
+      "label": "Easily delete, modify and share the saved events! (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/each-event-has-an-handy-note-field",
+      "kind": "doc",
+      "label": "Each event has an handy note field (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/easily-hide-the-top-cards-to-display-the-list-in",
+      "kind": "doc",
+      "label": "Easily hide the top cards to display the list in fullscreen (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/main-list-organized-by-month-or-alphabetically",
+      "kind": "doc",
+      "label": "Main list organized by month or alphabetically (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/quick-glance-row-to-visualize-the-events-in-the",
+      "kind": "doc",
+      "label": "Quick glance row, to visualize the events in the next 10 days (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/yearly-overview-screen-advanced-mode-available",
+      "kind": "doc",
+      "label": "Yearly overview screen (advanced mode available) (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/a-nice-searchbar-and-an-event-type-selector",
+      "kind": "doc",
+      "label": "A nice searchbar and an event type selector (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/quick-apps-launcher",
+      "kind": "doc",
+      "label": "Quick apps launcher (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/light-dark-amoled-black-and-system-default-theme",
+      "kind": "doc",
+      "label": "Light, dark, Amoled black and system default theme (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/full-material-3-expressive-monet-support",
+      "kind": "doc",
+      "label": "Full Material 3 Expressive / Monet support (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/selectable-accent-no-app-restart-needed-12-choic",
+      "kind": "doc",
+      "label": "Selectable accent (no app restart needed, 12 choices) (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/shimmer-effect-it-can-be-disabled-and-confetti-b",
+      "kind": "doc",
+      "label": "Shimmer effect (it can be disabled) and confetti, because why not (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/name-first-or-surname-first-choice",
+      "kind": "doc",
+      "label": "Name first or surname first choice (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/notification-only-for-favorite-events",
+      "kind": "doc",
+      "label": "Notification only for favorite events (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/hide-and-show-images",
+      "kind": "doc",
+      "label": "Hide and show images (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/material-3-configurable-widgets-minimal-and-comp",
+      "kind": "doc",
+      "label": "Material 3 configurable widgets (minimal and complete) (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/beautiful-animations-and-animated-notification-i",
+      "kind": "doc",
+      "label": "Beautiful animations (and animated notification icon, both can be disabled, but if you do it, be aware that I hate you) (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/multiwindow-freeform-full-support",
+      "kind": "doc",
+      "label": "Multiwindow / freeform full support (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/animated-splashscreen-and-app-intro-dynamic-layo",
+      "kind": "doc",
+      "label": "Animated splashscreen and app intro, dynamic layouts and more (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/small-and-optimized-apk-size",
+      "kind": "doc",
+      "label": "Small and optimized apk size (README.md, Features)",
+      "file": "README.md"
+    },
+    {
+      "ref": "doc:README.md#features/x30-locales-supported-and-counting",
+      "kind": "doc",
+      "label": "30+ locales supported and counting! (README.md, Features)",
+      "file": "README.md"
+    }
+  ],
+  "dismissed": [
+    {
+      "ref": "doc:README.md#features/multiwindow-freeform-full-support",
+      "why": "a property of the platform's windowing, not a feature of the app; OpenHarmony windows resize on their own"
+    },
+    {
+      "ref": "doc:README.md#features/small-and-optimized-apk-size",
+      "why": "a quality of the build, not a feature a user uses"
+    }
+  ],
+  "rows": [
+    {
+      "id": "event-list",
+      "title": "Event list on the home screen: next-event card, list by month, search and type filter",
+      "refs": [
+        "activity:MainActivity",
+        "fragment:HomeFragment",
+        "state:s03",
+        "state:s04",
+        "state:s09",
+        "state:s17",
+        "state:s20",
+        "state:s26",
+        "state:s27",
+        "doc:README.md#features/easily-hide-the-top-cards-to-display-the-list-in",
+        "doc:README.md#features/main-list-organized-by-month-or-alphabetically",
+        "doc:README.md#features/a-nice-searchbar-and-an-event-type-selector"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "The app's main purpose: every saved event in one list grouped by month, the next event on a card above it, a search bar and the event-type selector.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.567Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "add-event",
+      "title": "Insert an event: type, first and last name, date, whether the year counts",
+      "refs": [
+        "fragment:InsertEventBottomSheet",
+        "state:s05",
+        "state:s06",
+        "state:s07",
+        "state:s08",
+        "doc:README.md#features/insert-an-event-manually-just-specifying-a-first"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Adding an event by hand is how a user fills the list; the main purpose depends on it.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "event-details",
+      "title": "Event details: dates, countdown, next age, zodiac signs, edit, delete, share, notes",
+      "refs": [
+        "fragment:DetailsFragment",
+        "state:s18",
+        "state:s19",
+        "doc:README.md#features/tap-on-an-event-to-see-every-possible-detail-and",
+        "doc:README.md#features/easily-delete-modify-and-share-the-saved-events",
+        "doc:README.md#features/each-event-has-an-handy-note-field"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Tapping an event opens all its details and the actions on it (edit, delete, share, notes); core to managing events.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "favorites",
+      "title": "Favorites: star events, list them with a countdown, the next-days quick-glance row",
+      "refs": [
+        "fragment:FavoritesFragment",
+        "state:s21",
+        "doc:README.md#features/choose-your-favorite-events-to-see-detailed-info",
+        "doc:README.md#features/quick-glance-row-to-visualize-the-events-in-the"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "A main tab of the original: starred events listed with their countdown, and the row of the next ten days.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "stats",
+      "title": "Statistics sheet: average age, oldest and youngest, common age range, month, zodiac",
+      "refs": [
+        "fragment:StatsBottomSheet",
+        "state:s22",
+        "doc:README.md#features/a-set-of-stats-zodiac-average-age-and-much-more"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Reached from the Favorites card; computed from the stored events only.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "overview",
+      "title": "Yearly overview: a calendar of the year with the event days marked",
+      "refs": [
+        "fragment:OverviewFragment",
+        "state:s23",
+        "doc:README.md#features/yearly-overview-screen-advanced-mode-available",
+        "setting:advanced_overview"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Reached from the Favorites quick-glance row; computed from the stored events.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "reminders",
+      "title": "Notifications on the day of each event, and additional notifications days before",
+      "refs": [
+        "permission:notifications",
+        "permission:alarms",
+        "permission:boot",
+        "capability:AlarmManager",
+        "capability:WorkManager",
+        "doc:README.md#features/notification-the-day-of-the-event-with-selectabl",
+        "doc:README.md#features/additional-notification-up-to-21-days-before-the",
+        "doc:README.md#features/notification-only-for-favorite-events",
+        "setting:multi_additional_notification",
+        "setting:notification_only_favorites",
+        "setting:additional_only_favorites",
+        "setting:grouped_notifications",
+        "setting:angry_bird",
+        "setting:additional_notification",
+        "setting:additional_notification_separate",
+        "setting:weekend_reminder"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "The reason the app exists besides the list: a notification the day of the event. On OpenHarmony through reminderAgentManager calendar reminders.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "settings",
+      "title": "Settings screen: how events are shown and how the app behaves",
+      "refs": [
+        "destination:navigationSettings",
+        "capability:PreferenceFragment",
+        "state:s10",
+        "state:s11",
+        "state:s12",
+        "state:s24",
+        "state:s25",
+        "doc:README.md#features/name-first-or-surname-first-choice",
+        "doc:README.md#features/hide-and-show-images",
+        "setting:hide_images",
+        "setting:surname_first",
+        "setting:disable_astrology",
+        "setting:leap_year_feb28",
+        "setting:vibration",
+        "setting:hide_scroll",
+        "setting:delete_search"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "The original sets name order, images, astrology, Feb 29 handling, vibration and more here; the screen is one of the three tabs.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "appearance",
+      "title": "Theme (system, light, dark, black) and accent colour",
+      "refs": [
+        "doc:README.md#features/light-dark-amoled-black-and-system-default-theme",
+        "doc:README.md#features/full-material-3-expressive-monet-support",
+        "doc:README.md#features/selectable-accent-no-app-restart-needed-12-choic",
+        "doc:README.md#features/shimmer-effect-it-can-be-disabled-and-confetti-b",
+        "doc:README.md#features/beautiful-animations-and-animated-notification-i",
+        "setting:theme_color",
+        "setting:amoled_dark",
+        "setting:accent_color",
+        "setting:edge_blur",
+        "setting:shimmer",
+        "setting:loop_avd"
+      ],
+      "files": [],
+      "without": [
+        {
+          "ref": "doc:README.md#features/shimmer-effect-it-can-be-disabled-and-confetti-b",
+          "why": "The shimmer is a third-party Android view (Facebook Shimmer) over the original's cards; the port's cards are the platform's, without it, so there is no shimmer to switch off. Left out to keep the port on the platform's components.",
+          "by": "agent",
+          "at": "2026-12-11T17:25:05.033Z"
+        },
+        {
+          "ref": "setting:shimmer",
+          "why": "The shimmer is a third-party Android view (Facebook Shimmer) over the original's cards; the port's cards are the platform's, without it, so there is no shimmer to switch off. Left out to keep the port on the platform's components.",
+          "by": "agent",
+          "at": "2026-12-11T17:25:05.033Z"
+        },
+        {
+          "ref": "doc:README.md#features/beautiful-animations-and-animated-notification-i",
+          "why": "The animated icons are Android animated vector drawables; the port uses the platform's symbol icons, which do not loop, so there is no loop to switch. The port keeps the platform's own transitions.",
+          "by": "agent",
+          "at": "2026-12-11T17:25:06.093Z"
+        },
+        {
+          "ref": "setting:loop_avd",
+          "why": "The animated icons are Android animated vector drawables; the port uses the platform's symbol icons, which do not loop, so there is no loop to switch. The port keeps the platform's own transitions.",
+          "by": "agent",
+          "at": "2026-12-11T17:25:06.093Z"
+        },
+        {
+          "ref": "setting:edge_blur",
+          "why": "Edge blur blurs the content under the original's top and bottom edges (Android 12 RenderEffect). The port's bottom bar is the platform's own; left out so the bar reads as the platform draws it.",
+          "by": "agent",
+          "at": "2026-12-11T17:25:07.186Z"
+        },
+        {
+          "ref": "setting:accent_color",
+          "why": "The accent and the page background are the generated theme's fixed resources, read by every screen and by the factory's kit; the factory does not let the port take the theme over (Q2 asks the developer). The port keeps the original's own accent, aqua #5ABF95, and the platform's dark surfaces.",
+          "by": "agent",
+          "at": "2026-12-11T17:28:36.111Z"
+        },
+        {
+          "ref": "doc:README.md#features/selectable-accent-no-app-restart-needed-12-choic",
+          "why": "The accent and the page background are the generated theme's fixed resources, read by every screen and by the factory's kit; the factory does not let the port take the theme over (Q2 asks the developer). The port keeps the original's own accent, aqua #5ABF95, and the platform's dark surfaces.",
+          "by": "agent",
+          "at": "2026-12-11T17:28:36.111Z"
+        },
+        {
+          "ref": "setting:amoled_dark",
+          "why": "The accent and the page background are the generated theme's fixed resources, read by every screen and by the factory's kit; the factory does not let the port take the theme over (Q2 asks the developer). The port keeps the original's own accent, aqua #5ABF95, and the platform's dark surfaces.",
+          "by": "agent",
+          "at": "2026-12-11T17:28:36.111Z"
+        },
+        {
+          "ref": "doc:README.md#features/full-material-3-expressive-monet-support",
+          "why": "OpenHarmony has no colours taken from the wallpaper (Monet) to follow; the port follows the platform's own design, its system colours and components, with the original's own accent.",
+          "by": "agent",
+          "at": "2026-12-11T18:32:07.972Z"
+        }
+      ],
+      "proposed": {
+        "status": "in",
+        "reason": "A customization category of the settings; the app reads well with the platform default, so it follows the core features.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 3
+    },
+    {
+      "id": "backup",
+      "title": "Backup and restore: export events to a file and share it, import a backup, JSON and CSV",
+      "refs": [
+        "capability:Share intent",
+        "doc:README.md#features/easily-backup-and-restore-your-saved-events",
+        "doc:README.md#features/experimental-csv-and-json-import-export",
+        "setting:auto_export",
+        "setting:replace_on_conflict"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "The README promises backup and restore; on OpenHarmony through the document picker and the share panel.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "experimental",
+      "title": "Experimental settings screen: alphabetical order, days-lived milestones, unbirthdays, delete all",
+      "refs": [
+        "destination:experimentalSettingsFragment",
+        "state:s13",
+        "state:s14",
+        "state:s15",
+        "state:s16",
+        "setting:order_alphabetically",
+        "setting:days_milestones",
+        "setting:unbirthdays",
+        "setting:experimental"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "A screen of the original reached from Settings; it holds options users rely on such as alphabetical order.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 3
+    },
+    {
+      "id": "about",
+      "title": "About screen: the developer, links and the app version",
+      "refs": [
+        "fragment:AboutFragment"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Reached from Settings; static content.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 3
+    },
+    {
+      "id": "contacts-import",
+      "title": "Import birthdays from the contacts (on first launch, or on each launch)",
+      "refs": [
+        "permission:contacts",
+        "fragment:ImportContactsBottomSheet",
+        "state:s02",
+        "doc:README.md#features/import-from-contacts-or-calendar-import-on-first",
+        "setting:contacts_full_name",
+        "setting:auto_import"
+      ],
+      "files": [],
+      "without": [
+        {
+          "ref": "setting:auto_import",
+          "why": "OpenHarmony gives ohos.permission.READ_CONTACTS only to system_basic apps: a normal app cannot read the contacts unasked at launch. Import goes through the system contact picker, which the user opens (Settings > Import events from contacts).",
+          "by": "agent",
+          "at": "2026-12-11T17:25:02.935Z"
+        }
+      ],
+      "proposed": {
+        "status": "in",
+        "reason": "Asked on first launch in the original; on OpenHarmony through Contacts Kit with READ_CONTACTS.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 3
+    },
+    {
+      "id": "welcome",
+      "title": "Welcome intro shown on first launch",
+      "refs": [
+        "activity:WelcomeActivity",
+        "state:s01",
+        "doc:README.md#features/animated-splashscreen-and-app-intro-dynamic-layo"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "in",
+        "reason": "The first screen a new user sees; it explains the app before the list.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      },
+      "slice": 3
+    },
+    {
+      "id": "calendar-sync",
+      "title": "Import yearly events from the calendar, and export events to it",
+      "refs": [
+        "permission:calendar"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "later",
+        "reason": "Calendar Kit can do it, but it needs the calendar permission and a mapping of calendar events; after the core slices.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      }
+    },
+    {
+      "id": "widgets",
+      "title": "Home-screen widgets (minimal and complete)",
+      "refs": [
+        "capability:App widget",
+        "activity:CompactWidgetConfigurationActivity",
+        "activity:MinimalWidgetConfigurationActivity",
+        "doc:README.md#features/material-3-configurable-widgets-minimal-and-comp"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "later",
+        "reason": "Form Kit can carry them, as a separate FormExtensionAbility; after the app itself.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      }
+    },
+    {
+      "id": "event-image",
+      "title": "A picture for an event, picked and cropped",
+      "refs": [
+        "activity:ImageCropActivity"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "later",
+        "reason": "Needs the photo picker and a crop step; the list shows the default avatar meanwhile.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      }
+    },
+    {
+      "id": "alternative-calendar",
+      "title": "Events in an alternative calendar (Chinese, Hebrew, Islamic)",
+      "refs": [
+        "setting:alternative_calendar"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "later",
+        "reason": "An experimental option that needs calendar conversions; after the core.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      }
+    },
+    {
+      "id": "translations",
+      "title": "The 30+ translations of the original",
+      "refs": [
+        "doc:README.md#features/x30-locales-supported-and-counting"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "later",
+        "reason": "The port is built in English first; the strings can be copied from the original later.",
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      }
+    },
+    {
+      "id": "quick-apps",
+      "title": "Quick apps launcher (WhatsApp, Telegram, Signal and others)",
+      "refs": [
+        "fragment:QuickAppsBottomSheet",
+        "doc:README.md#features/quick-apps-launcher"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "never",
+        "reason": "It opens third-party messaging apps by their Android package names.",
+        "lacks": "the Android messaging apps it launches (WhatsApp, Telegram, Signal, Messenger) and their package intents",
+        "alternatives": [
+          "open the system share panel instead",
+          "open the dialer or messages app only"
+        ],
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      }
+    },
+    {
+      "id": "rate-app",
+      "title": "Ask to rate the app on the Play Store",
+      "refs": [
+        "fragment:RateBottomSheet"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "never",
+        "reason": "It links to the Play Store listing.",
+        "lacks": "the Play Store and its in-app review",
+        "alternatives": [
+          "link to the GitHub page instead"
+        ],
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      }
+    },
+    {
+      "id": "cloud-backup",
+      "title": "Automatic cloud backup by Google Play Services",
+      "refs": [
+        "doc:README.md#features/the-birthdays-are-also-automagically-backed-up-i"
+      ],
+      "files": [],
+      "without": [],
+      "proposed": {
+        "status": "never",
+        "reason": "Android Auto Backup to Google Drive.",
+        "lacks": "Google Play Services and Android Auto Backup",
+        "alternatives": [
+          "the manual backup file (backup row)"
+        ],
+        "by": "agent",
+        "at": "2026-12-11T15:43:46.568Z"
+      }
+    }
+  ]
+}

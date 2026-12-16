@@ -1,0 +1,205 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.063,
+     0.1946,
+     0.937,
+     0.5392
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_picker_header",
+    "b": [
+     0.063,
+     0.1946,
+     0.937,
+     0.3258
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_picker_header_title_and_selection",
+    "b": [
+     0.0926,
+     0.1946,
+     0.7907,
+     0.3258
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "mtrl_picker_header_selection_text",
+    "text": "Selected date",
+    "desc": "Current selection: none",
+    "b": [
+     0.1222,
+     0.1946,
+     0.7907,
+     0.3137
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "mtrl_picker_title_text",
+    "text": "Select a date",
+    "b": [
+     0.1222,
+     0.1946,
+     0.7907,
+     0.23
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageButton",
+    "id": "mtrl_picker_header_toggle",
+    "desc": "Switch to calendar input mode",
+    "click": true,
+    "b": [
+     0.7907,
+     0.2646,
+     0.9074,
+     0.3171
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_calendar_main_pane",
+    "b": [
+     0.063,
+     0.3258,
+     0.937,
+     0.5392
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_calendar_frame",
+    "b": [
+     0.063,
+     0.3258,
+     0.937,
+     0.4821
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_calendar_text_input_frame",
+    "b": [
+     0.0926,
+     0.3258,
+     0.9074,
+     0.4821
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_picker_text_input_date",
+    "b": [
+     0.1222,
+     0.3433,
+     0.8778,
+     0.4646
+    ]
+   },
+   {
+    "type": "EditText",
+    "id": "mtrl_picker_edit_text_date",
+    "text": "12//2/0/1990",
+    "click": true,
+    "b": [
+     0.1222,
+     0.3492,
+     0.8778,
+     0.4104
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_start_icon",
+    "checked": false,
+    "b": [
+     0.1222,
+     0.3533,
+     0.2389,
+     0.4058
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_error_icon",
+    "desc": "Error",
+    "b": [
+     0.7611,
+     0.3533,
+     0.8778,
+     0.4058
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "textinput_error",
+    "text": "Invalid format.\nUse: mm/dd/yyyy\nExample: 12/11/2026",
+    "b": [
+     0.1611,
+     0.415,
+     0.8389,
+     0.4646
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "date_picker_actions",
+    "b": [
+     0.063,
+     0.4821,
+     0.937,
+     0.5392
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "cancel_button",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.5769,
+     0.4842,
+     0.7426,
+     0.5367
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "confirm_button",
+    "text": "OK",
+    "click": true,
+    "b": [
+     0.762,
+     0.4842,
+     0.9176,
+     0.5367
+    ]
+   }
+  ]
+ }
+}

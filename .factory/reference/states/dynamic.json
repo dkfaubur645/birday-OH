@@ -1,0 +1,166 @@
+{
+  "serial": "emulator-5554",
+  "apk": "/home/francesco/Desktop/oniro/oniro_apps/birday-src/Birday-472.apk",
+  "startedAt": "2026-12-11T15:33:46.731Z",
+  "durationMs": 77718,
+  "display": {
+    "width": 1080,
+    "height": 2400
+  },
+  "states": [
+    {
+      "id": "s01",
+      "activity": "com.minar.birday.activities.WelcomeActivity",
+      "layoutHash": "com.minar.birday.activities.WelcomeActivity:ff5e020a",
+      "path": [
+        {
+          "kind": "launch"
+        }
+      ],
+      "elements": [
+        {
+          "type": "LinearLayout",
+          "id": "action_bar_root",
+          "b": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "FrameLayout",
+          "id": "content",
+          "b": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "ViewGroup",
+          "id": "background",
+          "b": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "o",
+          "id": "view_pager",
+          "scroll": true,
+          "b": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "ViewGroup",
+          "id": "main",
+          "b": [
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "TextView",
+          "id": "title",
+          "text": "Welcome to Birday!",
+          "click": true,
+          "b": [
+            0,
+            0.0263,
+            1,
+            0.2013
+          ]
+        },
+        {
+          "type": "ImageView",
+          "id": "image",
+          "desc": "graphics",
+          "b": [
+            0,
+            0.2013,
+            1,
+            0.6392
+          ],
+          "leaf": true
+        },
+        {
+          "type": "TextView",
+          "id": "description",
+          "text": "Birday is a simple and lightweight app to manage important events! You can use it to remember and store the birthdays of the people you love and more, in a reliable and fast way.",
+          "click": true,
+          "b": [
+            0,
+            0.6392,
+            1,
+            0.9017
+          ]
+        },
+        {
+          "type": "View",
+          "id": "bottom_separator",
+          "b": [
+            0,
+            0.9229,
+            1,
+            0.9233
+          ]
+        },
+        {
+          "type": "View",
+          "id": "bottom",
+          "b": [
+            0,
+            0.9233,
+            1,
+            1
+          ]
+        },
+        {
+          "type": "FrameLayout",
+          "id": "indicator_container",
+          "b": [
+            0.4444,
+            0.9533,
+            0.5556,
+            0.97
+          ]
+        },
+        {
+          "type": "ImageButton",
+          "id": "next",
+          "desc": "NEXT",
+          "click": true,
+          "b": [
+            0.8537,
+            0.9354,
+            0.9704,
+            0.9879
+          ]
+        }
+      ],
+      "layoutFile": "states/s01.layout.json",
+      "screenshot": "states/s01.png"
+    }
+  ],
+  "transitions": [],
+  "unexplored": 0,
+  "activitiesSeen": [
+    "com.minar.birday.activities.WelcomeActivity"
+  ],
+  "caps": {
+    "maxStates": 40,
+    "maxDepth": 4,
+    "maxActionsPerState": 24,
+    "timeBudgetMs": 720000
+  }
+}

@@ -1,0 +1,779 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "LinearLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "container",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "list_container",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "RecyclerView",
+    "id": "recycler_view",
+    "scroll": true,
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "View",
+    "id": "confettiEasterEggView",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.2638
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "settingsShimmer",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1454
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "imageMinar",
+    "desc": "m.i.n.a.r.",
+    "click": true,
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1454
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "descriptionMinar",
+    "text": "I'm a polite guy and I like beautiful things, like animations, icons, sport cars and 3D printing. I work as a designer and computer engineer.",
+    "b": [
+     0,
+     0.1454,
+     1,
+     0.2025
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageView",
+    "id": "minarig",
+    "desc": "https://www.instagram.com/minar.tastic/",
+    "click": true,
+    "b": [
+     0.1185,
+     0.2025,
+     0.1769,
+     0.2638
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "minartg",
+    "desc": "https://t.me/minartastic",
+    "click": true,
+    "b": [
+     0.2944,
+     0.2025,
+     0.3528,
+     0.2638
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "minarps",
+    "desc": "https://play.google.com/store/apps/dev?id=7720251761301594831",
+    "click": true,
+    "b": [
+     0.4713,
+     0.2025,
+     0.5296,
+     0.2638
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "minargit",
+    "desc": "https://github.com/m-i-n-a-r",
+    "click": true,
+    "b": [
+     0.6472,
+     0.2025,
+     0.7056,
+     0.2638
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "minarsite",
+    "desc": "https://minar-portfolio.web.app/",
+    "click": true,
+    "b": [
+     0.8241,
+     0.2025,
+     0.8824,
+     0.2638
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "icon_frame",
+    "b": [
+     0.0389,
+     0.2829,
+     0.175,
+     0.3183
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.0389,
+     0.2875,
+     0.0972,
+     0.3137
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Event Reminder",
+    "b": [
+     0.175,
+     0.29,
+     0.9611,
+     0.3113
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.32,
+     1,
+     0.5096
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "timePickerTitle",
+    "text": "Notification hour",
+    "b": [
+     0.0389,
+     0.3375,
+     0.9611,
+     0.3613
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "timePickerDescription",
+    "text": "~8:00 AM \n\nPlease note that the notification might not work when the app is killed by the system in some Huawei, Xiaomi and OnePlus devices. Refer to dontkillmyapp.com for more information",
+    "b": [
+     0.0389,
+     0.3613,
+     0.9611,
+     0.4921
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.5096,
+     1,
+     0.5896
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Additional notification",
+    "b": [
+     0.0389,
+     0.5271,
+     0.4333,
+     0.5508
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Send an additional notification days before the event. ",
+    "b": [
+     0.0389,
+     0.5508,
+     0.8852,
+     0.5721
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.5896,
+     1,
+     0.6696
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Favorites only",
+    "b": [
+     0.0389,
+     0.6071,
+     0.2889,
+     0.6308
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Send a notification for every event inserted",
+    "b": [
+     0.0389,
+     0.6308,
+     0.7148,
+     0.6521
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.5896,
+     0.9611,
+     0.6696
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": false,
+    "b": [
+     0.8343,
+     0.6033,
+     0.9611,
+     0.6558
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.6696,
+     1,
+     0.7717
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Additional notification for favorites",
+    "b": [
+     0.0389,
+     0.6871,
+     0.662,
+     0.7108
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Send the additional notification for every event inserted",
+    "b": [
+     0.0389,
+     0.7108,
+     0.7954,
+     0.7542
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.6696,
+     0.9611,
+     0.7717
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": false,
+    "b": [
+     0.8343,
+     0.6942,
+     0.9611,
+     0.7467
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.7717,
+     1,
+     0.8729
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "notificationSoundTitle",
+    "text": "Notification sound",
+    "b": [
+     0.0389,
+     0.7892,
+     0.9611,
+     0.8129
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "notificationSoundDescription",
+    "text": "Shortcut to the notification sound settings, if you don't like the default bird sound",
+    "b": [
+     0.0389,
+     0.8129,
+     0.9611,
+     0.8554
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "icon_frame",
+    "b": [
+     0.0389,
+     0.8921,
+     0.175,
+     0.9125
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.0389,
+     0.8967,
+     0.0972,
+     0.9125
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "App behavior",
+    "b": [
+     0.175,
+     0.8992,
+     0.9611,
+     0.9125
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ViewGroup",
+    "id": "bottomBar",
+    "b": [
+     0,
+     0.8863,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation",
+    "b": [
+     0.0389,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationMain",
+    "desc": "Home",
+    "click": true,
+    "b": [
+     0.0389,
+     0.8863,
+     0.2278,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.0556,
+     0.9125,
+     0.2111,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.0556,
+     0.9125,
+     0.2111,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.1037,
+     0.9167,
+     0.162,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.1037,
+     0.9167,
+     0.162,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationFavorites",
+    "desc": "Favorites",
+    "click": true,
+    "b": [
+     0.2278,
+     0.8863,
+     0.4157,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.2435,
+     0.9125,
+     0.3991,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.2435,
+     0.9125,
+     0.3991,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.2917,
+     0.9167,
+     0.35,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.2917,
+     0.9167,
+     0.35,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationSettings",
+    "desc": "Settings",
+    "b": [
+     0.4157,
+     0.8863,
+     0.6037,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.4315,
+     0.8996,
+     0.587,
+     0.97
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.4315,
+     0.8996,
+     0.587,
+     0.9346
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigation_bar_item_active_indicator_view",
+    "b": [
+     0.4315,
+     0.8996,
+     0.587,
+     0.9346
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.4796,
+     0.9038,
+     0.538,
+     0.93
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.4796,
+     0.9038,
+     0.538,
+     0.93
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "navigation_bar_item_labels_group",
+    "b": [
+     0.4481,
+     0.9392,
+     0.5694,
+     0.97
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "navigation_bar_item_large_label_view",
+    "text": "Settings",
+    "b": [
+     0.4481,
+     0.9392,
+     0.5694,
+     0.9567
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "actionEmpty1",
+    "click": true,
+    "b": [
+     0.6037,
+     0.8863,
+     0.7917,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.6194,
+     0.9125,
+     0.775,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.6194,
+     0.9125,
+     0.775,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.6676,
+     0.9167,
+     0.7259,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.6676,
+     0.9167,
+     0.7259,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "actionEmpty2",
+    "click": true,
+    "b": [
+     0.7917,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.8074,
+     0.9125,
+     0.963,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.8074,
+     0.9125,
+     0.963,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.8556,
+     0.9167,
+     0.9139,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.8556,
+     0.9167,
+     0.9139,
+     0.9429
+    ]
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fab",
+    "desc": "New event",
+    "click": true,
+    "b": [
+     0.8352,
+     0.8996,
+     0.9713,
+     0.9608
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.3388,
+     0.9157,
+     0.6879
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.3388,
+     0.9157,
+     0.6879
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.3388,
+     0.9157,
+     0.6879
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.3388,
+     0.9157,
+     0.3938
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.3388,
+     0.9157,
+     0.3938
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.1426,
+     0.3629,
+     0.2009,
+     0.3892
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Notes - Anna",
+    "b": [
+     0.2398,
+     0.3583,
+     0.575,
+     0.3938
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "customPanel",
+    "b": [
+     0.0843,
+     0.3938,
+     0.9157,
+     0.6046
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "custom",
+    "b": [
+     0.0843,
+     0.3938,
+     0.9157,
+     0.6046
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "favoritesNotesLayout",
+    "b": [
+     0.0843,
+     0.3938,
+     0.9157,
+     0.6046
+    ]
+   },
+   {
+    "type": "EditText",
+    "id": "favoritesNotes",
+    "click": true,
+    "b": [
+     0.1426,
+     0.4179,
+     0.8574,
+     0.5821
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "textinput_helper_text",
+    "text": "Write something…",
+    "b": [
+     0.1815,
+     0.5867,
+     0.6954,
+     0.6046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "textinput_counter",
+    "text": "0/500",
+    "desc": "Characters entered 0 of 500",
+    "b": [
+     0.7343,
+     0.5867,
+     0.8185,
+     0.6046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0843,
+     0.6046,
+     0.9157,
+     0.6879
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.5167,
+     0.62,
+     0.6824,
+     0.6725
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button1",
+    "text": "OK",
+    "click": true,
+    "b": [
+     0.7019,
+     0.62,
+     0.8574,
+     0.6725
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,6725 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "LinearLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "container",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "fragmentBackground",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "overviewMain",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "View",
+    "id": "expanderView",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.8667
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "overviewTitleImage",
+    "desc": "Details",
+    "b": [
+     0.2315,
+     0.0708,
+     0.325,
+     0.1129
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "overviewTitle",
+    "text": "Overview - 2026",
+    "b": [
+     0.325,
+     0.0708,
+     0.7685,
+     0.1129
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "overviewYearView",
+    "b": [
+     0,
+     0.1129,
+     1,
+     0.8463
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "tastiCalendarYearMain",
+    "b": [
+     0,
+     0.1129,
+     1,
+     0.8463
+    ]
+   },
+   {
+    "type": "View",
+    "id": "tastiCalendarYearFlow",
+    "b": [
+     0,
+     0.1129,
+     1,
+     0.8288
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearJan",
+    "b": [
+     0.0176,
+     0.1304,
+     0.3222,
+     0.305
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.0176,
+     0.1304,
+     0.3222,
+     0.305
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "January",
+    "click": true,
+    "b": [
+     0.0176,
+     0.1392,
+     0.3222,
+     0.1604
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.0176,
+     0.1604,
+     0.3222,
+     0.305
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.025,
+     0.1604,
+     0.0537,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.0639,
+     0.1604,
+     0.1009,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.112,
+     0.1604,
+     0.1407,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.1509,
+     0.1604,
+     0.188,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.1991,
+     0.1604,
+     0.2278,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.2426,
+     0.1604,
+     0.2704,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.2861,
+     0.1604,
+     0.3148,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 1",
+    "desc": "Tuesday, December 1, 2026",
+    "b": [
+     0.1917,
+     0.1825,
+     0.2352,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 2",
+    "desc": "Wednesday, December 2, 2026",
+    "b": [
+     0.2352,
+     0.1825,
+     0.2787,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 3",
+    "desc": "Thursday, December 3, 2026",
+    "b": [
+     0.2787,
+     0.1825,
+     0.3222,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 4",
+    "desc": "Friday, December 4, 2026",
+    "b": [
+     0.0176,
+     0.2029,
+     0.0611,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 5",
+    "desc": "Saturday, December 5, 2026",
+    "b": [
+     0.0611,
+     0.2029,
+     0.1046,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 6",
+    "desc": "Sunday, December 6, 2026",
+    "b": [
+     0.1046,
+     0.2029,
+     0.1481,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": " 7",
+    "desc": "Monday, December 7, 2026",
+    "b": [
+     0.1481,
+     0.2029,
+     0.1917,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": " 8",
+    "desc": "Tuesday, December 8, 2026",
+    "b": [
+     0.1917,
+     0.2029,
+     0.2352,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": " 9",
+    "desc": "Wednesday, December 9, 2026",
+    "click": true,
+    "b": [
+     0.2352,
+     0.2029,
+     0.2787,
+     0.2233
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "10",
+    "desc": "Thursday, December 10, 2026",
+    "b": [
+     0.2787,
+     0.2029,
+     0.3222,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "11",
+    "desc": "Friday, December 11, 2026",
+    "b": [
+     0.0176,
+     0.2233,
+     0.0611,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "12",
+    "desc": "Saturday, December 12, 2026",
+    "b": [
+     0.0611,
+     0.2233,
+     0.1046,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "13",
+    "desc": "Sunday, December 13, 2026",
+    "b": [
+     0.1046,
+     0.2233,
+     0.1481,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "14",
+    "desc": "Monday, December 14, 2026",
+    "b": [
+     0.1481,
+     0.2233,
+     0.1917,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "15",
+    "desc": "Tuesday, December 15, 2026",
+    "b": [
+     0.1917,
+     0.2233,
+     0.2352,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "16",
+    "desc": "Wednesday, December 16, 2026",
+    "b": [
+     0.2352,
+     0.2233,
+     0.2787,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "17",
+    "desc": "Thursday, December 17, 2026",
+    "b": [
+     0.2787,
+     0.2233,
+     0.3222,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "18",
+    "desc": "Friday, December 18, 2026",
+    "b": [
+     0.0176,
+     0.2438,
+     0.0611,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "19",
+    "desc": "Saturday, December 19, 2026",
+    "b": [
+     0.0611,
+     0.2438,
+     0.1046,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "20",
+    "desc": "Sunday, December 20, 2026",
+    "b": [
+     0.1046,
+     0.2438,
+     0.1481,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "21",
+    "desc": "Monday, December 21, 2026",
+    "b": [
+     0.1481,
+     0.2438,
+     0.1917,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "22",
+    "desc": "Tuesday, December 22, 2026",
+    "b": [
+     0.1917,
+     0.2438,
+     0.2352,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "23",
+    "desc": "Wednesday, December 23, 2026",
+    "b": [
+     0.2352,
+     0.2438,
+     0.2787,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "24",
+    "desc": "Thursday, December 24, 2026",
+    "b": [
+     0.2787,
+     0.2438,
+     0.3222,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "25",
+    "desc": "Friday, December 25, 2026",
+    "b": [
+     0.0176,
+     0.2642,
+     0.0611,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "26",
+    "desc": "Saturday, December 26, 2026",
+    "b": [
+     0.0611,
+     0.2642,
+     0.1046,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "27",
+    "desc": "Sunday, December 27, 2026",
+    "b": [
+     0.1046,
+     0.2642,
+     0.1481,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell32",
+    "text": "28",
+    "desc": "Monday, December 28, 2026",
+    "b": [
+     0.1481,
+     0.2642,
+     0.1917,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell33",
+    "text": "29",
+    "desc": "Tuesday, December 29, 2026",
+    "b": [
+     0.1917,
+     0.2642,
+     0.2352,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell34",
+    "text": "30",
+    "desc": "Wednesday, December 30, 2026",
+    "b": [
+     0.2352,
+     0.2642,
+     0.2787,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell35",
+    "text": "31",
+    "desc": "Thursday, December 31, 2026",
+    "b": [
+     0.2787,
+     0.2642,
+     0.3222,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearFeb",
+    "b": [
+     0.3481,
+     0.1304,
+     0.6528,
+     0.305
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.3481,
+     0.1304,
+     0.6528,
+     0.305
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "February",
+    "click": true,
+    "b": [
+     0.3481,
+     0.1392,
+     0.6528,
+     0.1604
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.3481,
+     0.1604,
+     0.6528,
+     0.305
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.3556,
+     0.1604,
+     0.3843,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.3944,
+     0.1604,
+     0.4315,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.4426,
+     0.1604,
+     0.4713,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.4815,
+     0.1604,
+     0.5185,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.5296,
+     0.1604,
+     0.5583,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.5731,
+     0.1604,
+     0.6009,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.6167,
+     0.1604,
+     0.6454,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell1",
+    "text": " 1",
+    "desc": "Thursday, January 1, 2026",
+    "b": [
+     0.3481,
+     0.1825,
+     0.3917,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell2",
+    "text": " 2",
+    "desc": "Friday, January 2, 2026",
+    "b": [
+     0.3917,
+     0.1825,
+     0.4352,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell3",
+    "text": " 3",
+    "desc": "Saturday, January 3, 2026",
+    "b": [
+     0.4352,
+     0.1825,
+     0.4787,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell4",
+    "text": " 4",
+    "desc": "Sunday, January 4, 2026",
+    "b": [
+     0.4787,
+     0.1825,
+     0.5222,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 5",
+    "desc": "Monday, January 5, 2026",
+    "b": [
+     0.5222,
+     0.1825,
+     0.5657,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 6",
+    "desc": "Tuesday, January 6, 2026",
+    "b": [
+     0.5657,
+     0.1825,
+     0.6093,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 7",
+    "desc": "Wednesday, January 7, 2026",
+    "b": [
+     0.6093,
+     0.1825,
+     0.6528,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 8",
+    "desc": "Thursday, January 8, 2026",
+    "b": [
+     0.3481,
+     0.2029,
+     0.3917,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 9",
+    "desc": "Friday, January 9, 2026",
+    "b": [
+     0.3917,
+     0.2029,
+     0.4352,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": "10",
+    "desc": "Saturday, January 10, 2026",
+    "b": [
+     0.4352,
+     0.2029,
+     0.4787,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": "11",
+    "desc": "Sunday, January 11, 2026",
+    "b": [
+     0.4787,
+     0.2029,
+     0.5222,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": "12",
+    "desc": "Monday, January 12, 2026",
+    "b": [
+     0.5222,
+     0.2029,
+     0.5657,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": "13",
+    "desc": "Tuesday, January 13, 2026",
+    "b": [
+     0.5657,
+     0.2029,
+     0.6093,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "14",
+    "desc": "Wednesday, January 14, 2026",
+    "b": [
+     0.6093,
+     0.2029,
+     0.6528,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "15",
+    "desc": "Thursday, January 15, 2026",
+    "b": [
+     0.3481,
+     0.2233,
+     0.3917,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "16",
+    "desc": "Friday, January 16, 2026",
+    "b": [
+     0.3917,
+     0.2233,
+     0.4352,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "17",
+    "desc": "Saturday, January 17, 2026",
+    "b": [
+     0.4352,
+     0.2233,
+     0.4787,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "18",
+    "desc": "Sunday, January 18, 2026",
+    "b": [
+     0.4787,
+     0.2233,
+     0.5222,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "19",
+    "desc": "Monday, January 19, 2026",
+    "b": [
+     0.5222,
+     0.2233,
+     0.5657,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "20",
+    "desc": "Tuesday, January 20, 2026",
+    "b": [
+     0.5657,
+     0.2233,
+     0.6093,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "21",
+    "desc": "Wednesday, January 21, 2026",
+    "b": [
+     0.6093,
+     0.2233,
+     0.6528,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "22",
+    "desc": "Thursday, January 22, 2026",
+    "b": [
+     0.3481,
+     0.2438,
+     0.3917,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "23",
+    "desc": "Friday, January 23, 2026",
+    "b": [
+     0.3917,
+     0.2438,
+     0.4352,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "24",
+    "desc": "Saturday, January 24, 2026",
+    "b": [
+     0.4352,
+     0.2438,
+     0.4787,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "25",
+    "desc": "Sunday, January 25, 2026",
+    "b": [
+     0.4787,
+     0.2438,
+     0.5222,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "26",
+    "desc": "Monday, January 26, 2026",
+    "b": [
+     0.5222,
+     0.2438,
+     0.5657,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "27",
+    "desc": "Tuesday, January 27, 2026",
+    "b": [
+     0.5657,
+     0.2438,
+     0.6093,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "28",
+    "desc": "Wednesday, January 28, 2026",
+    "b": [
+     0.6093,
+     0.2438,
+     0.6528,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearMar",
+    "b": [
+     0.6778,
+     0.1304,
+     0.9824,
+     0.305
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.6778,
+     0.1304,
+     0.9824,
+     0.305
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "March",
+    "click": true,
+    "b": [
+     0.6778,
+     0.1392,
+     0.9824,
+     0.1604
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.6778,
+     0.1604,
+     0.9824,
+     0.305
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.6852,
+     0.1604,
+     0.7139,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.7241,
+     0.1604,
+     0.7611,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.7722,
+     0.1604,
+     0.8009,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.8111,
+     0.1604,
+     0.8481,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.8593,
+     0.1604,
+     0.888,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.9028,
+     0.1604,
+     0.9306,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.9463,
+     0.1604,
+     0.975,
+     0.1825
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell1",
+    "text": " 1",
+    "desc": "Sunday, February 1, 2026",
+    "b": [
+     0.6778,
+     0.1825,
+     0.7213,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell2",
+    "text": " 2",
+    "desc": "Monday, February 2, 2026",
+    "click": true,
+    "b": [
+     0.7213,
+     0.1825,
+     0.7648,
+     0.2029
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell3",
+    "text": " 3",
+    "desc": "Tuesday, February 3, 2026",
+    "b": [
+     0.7648,
+     0.1825,
+     0.8083,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell4",
+    "text": " 4",
+    "desc": "Wednesday, February 4, 2026",
+    "b": [
+     0.8083,
+     0.1825,
+     0.8519,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 5",
+    "desc": "Thursday, February 5, 2026",
+    "b": [
+     0.8519,
+     0.1825,
+     0.8954,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 6",
+    "desc": "Friday, February 6, 2026",
+    "b": [
+     0.8954,
+     0.1825,
+     0.9389,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 7",
+    "desc": "Saturday, February 7, 2026",
+    "b": [
+     0.9389,
+     0.1825,
+     0.9824,
+     0.2029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 8",
+    "desc": "Sunday, February 8, 2026",
+    "b": [
+     0.6778,
+     0.2029,
+     0.7213,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 9",
+    "desc": "Monday, February 9, 2026",
+    "b": [
+     0.7213,
+     0.2029,
+     0.7648,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": "10",
+    "desc": "Tuesday, February 10, 2026",
+    "b": [
+     0.7648,
+     0.2029,
+     0.8083,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": "11",
+    "desc": "Wednesday, February 11, 2026",
+    "b": [
+     0.8083,
+     0.2029,
+     0.8519,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": "12",
+    "desc": "Thursday, February 12, 2026",
+    "b": [
+     0.8519,
+     0.2029,
+     0.8954,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": "13",
+    "desc": "Friday, February 13, 2026",
+    "b": [
+     0.8954,
+     0.2029,
+     0.9389,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "14",
+    "desc": "Saturday, February 14, 2026",
+    "b": [
+     0.9389,
+     0.2029,
+     0.9824,
+     0.2233
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "15",
+    "desc": "Sunday, February 15, 2026",
+    "b": [
+     0.6778,
+     0.2233,
+     0.7213,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "16",
+    "desc": "Monday, February 16, 2026",
+    "b": [
+     0.7213,
+     0.2233,
+     0.7648,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "17",
+    "desc": "Tuesday, February 17, 2026",
+    "b": [
+     0.7648,
+     0.2233,
+     0.8083,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "18",
+    "desc": "Wednesday, February 18, 2026",
+    "b": [
+     0.8083,
+     0.2233,
+     0.8519,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "19",
+    "desc": "Thursday, February 19, 2026",
+    "b": [
+     0.8519,
+     0.2233,
+     0.8954,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "20",
+    "desc": "Friday, February 20, 2026",
+    "b": [
+     0.8954,
+     0.2233,
+     0.9389,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "21",
+    "desc": "Saturday, February 21, 2026",
+    "b": [
+     0.9389,
+     0.2233,
+     0.9824,
+     0.2438
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "22",
+    "desc": "Sunday, February 22, 2026",
+    "b": [
+     0.6778,
+     0.2438,
+     0.7213,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "23",
+    "desc": "Monday, February 23, 2026",
+    "b": [
+     0.7213,
+     0.2438,
+     0.7648,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "24",
+    "desc": "Tuesday, February 24, 2026",
+    "b": [
+     0.7648,
+     0.2438,
+     0.8083,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "25",
+    "desc": "Wednesday, February 25, 2026",
+    "b": [
+     0.8083,
+     0.2438,
+     0.8519,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "26",
+    "desc": "Thursday, February 26, 2026",
+    "b": [
+     0.8519,
+     0.2438,
+     0.8954,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "27",
+    "desc": "Friday, February 27, 2026",
+    "b": [
+     0.8954,
+     0.2438,
+     0.9389,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "28",
+    "desc": "Saturday, February 28, 2026",
+    "b": [
+     0.9389,
+     0.2438,
+     0.9824,
+     0.2642
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "29",
+    "desc": "Monday, February 23, 2026",
+    "b": [
+     0.6778,
+     0.2642,
+     0.7213,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "30",
+    "desc": "Tuesday, February 24, 2026",
+    "b": [
+     0.7213,
+     0.2642,
+     0.7648,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "31",
+    "desc": "Wednesday, February 25, 2026",
+    "b": [
+     0.7648,
+     0.2642,
+     0.8083,
+     0.2846
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearApr",
+    "b": [
+     0.0176,
+     0.305,
+     0.3222,
+     0.4796
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.0176,
+     0.305,
+     0.3222,
+     0.4796
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "April",
+    "click": true,
+    "b": [
+     0.0176,
+     0.3137,
+     0.3222,
+     0.335
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.0176,
+     0.335,
+     0.3222,
+     0.4796
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.025,
+     0.335,
+     0.0537,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.0639,
+     0.335,
+     0.1009,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.112,
+     0.335,
+     0.1407,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.1509,
+     0.335,
+     0.188,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.1991,
+     0.335,
+     0.2278,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.2426,
+     0.335,
+     0.2704,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.2861,
+     0.335,
+     0.3148,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell4",
+    "text": " 1",
+    "desc": "Sunday, March 1, 2026",
+    "b": [
+     0.1481,
+     0.3571,
+     0.1917,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 2",
+    "desc": "Monday, March 2, 2026",
+    "b": [
+     0.1917,
+     0.3571,
+     0.2352,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 3",
+    "desc": "Tuesday, March 3, 2026",
+    "b": [
+     0.2352,
+     0.3571,
+     0.2787,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 4",
+    "desc": "Wednesday, March 4, 2026",
+    "b": [
+     0.2787,
+     0.3571,
+     0.3222,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 5",
+    "desc": "Thursday, March 5, 2026",
+    "b": [
+     0.0176,
+     0.3775,
+     0.0611,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 6",
+    "desc": "Friday, March 6, 2026",
+    "b": [
+     0.0611,
+     0.3775,
+     0.1046,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 7",
+    "desc": "Saturday, March 7, 2026",
+    "b": [
+     0.1046,
+     0.3775,
+     0.1481,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": " 8",
+    "desc": "Sunday, March 8, 2026",
+    "b": [
+     0.1481,
+     0.3775,
+     0.1917,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": " 9",
+    "desc": "Monday, March 9, 2026",
+    "b": [
+     0.1917,
+     0.3775,
+     0.2352,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": "10",
+    "desc": "Tuesday, March 10, 2026",
+    "b": [
+     0.2352,
+     0.3775,
+     0.2787,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "11",
+    "desc": "Wednesday, March 11, 2026",
+    "b": [
+     0.2787,
+     0.3775,
+     0.3222,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "12",
+    "desc": "Thursday, March 12, 2026",
+    "b": [
+     0.0176,
+     0.3979,
+     0.0611,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "13",
+    "desc": "Friday, March 13, 2026",
+    "b": [
+     0.0611,
+     0.3979,
+     0.1046,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "14",
+    "desc": "Saturday, March 14, 2026",
+    "b": [
+     0.1046,
+     0.3979,
+     0.1481,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "15",
+    "desc": "Sunday, March 15, 2026",
+    "b": [
+     0.1481,
+     0.3979,
+     0.1917,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "16",
+    "desc": "Monday, March 16, 2026",
+    "b": [
+     0.1917,
+     0.3979,
+     0.2352,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "17",
+    "desc": "Tuesday, March 17, 2026",
+    "b": [
+     0.2352,
+     0.3979,
+     0.2787,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "18",
+    "desc": "Wednesday, March 18, 2026",
+    "b": [
+     0.2787,
+     0.3979,
+     0.3222,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "19",
+    "desc": "Thursday, March 19, 2026",
+    "b": [
+     0.0176,
+     0.4183,
+     0.0611,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "20",
+    "desc": "Friday, March 20, 2026",
+    "b": [
+     0.0611,
+     0.4183,
+     0.1046,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "21",
+    "desc": "Saturday, March 21, 2026",
+    "b": [
+     0.1046,
+     0.4183,
+     0.1481,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "22",
+    "desc": "Sunday, March 22, 2026",
+    "b": [
+     0.1481,
+     0.4183,
+     0.1917,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "23",
+    "desc": "Monday, March 23, 2026",
+    "b": [
+     0.1917,
+     0.4183,
+     0.2352,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "24",
+    "desc": "Tuesday, March 24, 2026",
+    "b": [
+     0.2352,
+     0.4183,
+     0.2787,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "25",
+    "desc": "Wednesday, March 25, 2026",
+    "b": [
+     0.2787,
+     0.4183,
+     0.3222,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "26",
+    "desc": "Thursday, March 26, 2026",
+    "b": [
+     0.0176,
+     0.4388,
+     0.0611,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "27",
+    "desc": "Friday, March 27, 2026",
+    "b": [
+     0.0611,
+     0.4388,
+     0.1046,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "28",
+    "desc": "Saturday, March 28, 2026",
+    "b": [
+     0.1046,
+     0.4388,
+     0.1481,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell32",
+    "text": "29",
+    "desc": "Sunday, March 29, 2026",
+    "b": [
+     0.1481,
+     0.4388,
+     0.1917,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell33",
+    "text": "30",
+    "desc": "Monday, March 30, 2026",
+    "b": [
+     0.1917,
+     0.4388,
+     0.2352,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearMay",
+    "b": [
+     0.3481,
+     0.305,
+     0.6528,
+     0.4796
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.3481,
+     0.305,
+     0.6528,
+     0.4796
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "May",
+    "click": true,
+    "b": [
+     0.3481,
+     0.3137,
+     0.6528,
+     0.335
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.3481,
+     0.335,
+     0.6528,
+     0.4796
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.3556,
+     0.335,
+     0.3843,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.3944,
+     0.335,
+     0.4315,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.4426,
+     0.335,
+     0.4713,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.4815,
+     0.335,
+     0.5185,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.5296,
+     0.335,
+     0.5583,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.5731,
+     0.335,
+     0.6009,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.6167,
+     0.335,
+     0.6454,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 1",
+    "desc": "Wednesday, April 1, 2026",
+    "b": [
+     0.5657,
+     0.3571,
+     0.6093,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 2",
+    "desc": "Thursday, April 2, 2026",
+    "b": [
+     0.6093,
+     0.3571,
+     0.6528,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 3",
+    "desc": "Friday, April 3, 2026",
+    "b": [
+     0.3481,
+     0.3775,
+     0.3917,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 4",
+    "desc": "Saturday, April 4, 2026",
+    "b": [
+     0.3917,
+     0.3775,
+     0.4352,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 5",
+    "desc": "Sunday, April 5, 2026",
+    "b": [
+     0.4352,
+     0.3775,
+     0.4787,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": " 6",
+    "desc": "Monday, April 6, 2026",
+    "b": [
+     0.4787,
+     0.3775,
+     0.5222,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": " 7",
+    "desc": "Tuesday, April 7, 2026",
+    "b": [
+     0.5222,
+     0.3775,
+     0.5657,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": " 8",
+    "desc": "Wednesday, April 8, 2026",
+    "b": [
+     0.5657,
+     0.3775,
+     0.6093,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": " 9",
+    "desc": "Thursday, April 9, 2026",
+    "b": [
+     0.6093,
+     0.3775,
+     0.6528,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "10",
+    "desc": "Friday, April 10, 2026",
+    "b": [
+     0.3481,
+     0.3979,
+     0.3917,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "11",
+    "desc": "Saturday, April 11, 2026",
+    "b": [
+     0.3917,
+     0.3979,
+     0.4352,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "12",
+    "desc": "Sunday, April 12, 2026",
+    "b": [
+     0.4352,
+     0.3979,
+     0.4787,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "13",
+    "desc": "Monday, April 13, 2026",
+    "b": [
+     0.4787,
+     0.3979,
+     0.5222,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "14",
+    "desc": "Tuesday, April 14, 2026",
+    "b": [
+     0.5222,
+     0.3979,
+     0.5657,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "15",
+    "desc": "Wednesday, April 15, 2026",
+    "b": [
+     0.5657,
+     0.3979,
+     0.6093,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "16",
+    "desc": "Thursday, April 16, 2026",
+    "b": [
+     0.6093,
+     0.3979,
+     0.6528,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "17",
+    "desc": "Friday, April 17, 2026",
+    "b": [
+     0.3481,
+     0.4183,
+     0.3917,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "18",
+    "desc": "Saturday, April 18, 2026",
+    "b": [
+     0.3917,
+     0.4183,
+     0.4352,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "19",
+    "desc": "Sunday, April 19, 2026",
+    "b": [
+     0.4352,
+     0.4183,
+     0.4787,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "20",
+    "desc": "Monday, April 20, 2026",
+    "b": [
+     0.4787,
+     0.4183,
+     0.5222,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "21",
+    "desc": "Tuesday, April 21, 2026",
+    "b": [
+     0.5222,
+     0.4183,
+     0.5657,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "22",
+    "desc": "Wednesday, April 22, 2026",
+    "b": [
+     0.5657,
+     0.4183,
+     0.6093,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "23",
+    "desc": "Thursday, April 23, 2026",
+    "b": [
+     0.6093,
+     0.4183,
+     0.6528,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "24",
+    "desc": "Friday, April 24, 2026",
+    "b": [
+     0.3481,
+     0.4388,
+     0.3917,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "25",
+    "desc": "Saturday, April 25, 2026",
+    "b": [
+     0.3917,
+     0.4388,
+     0.4352,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "26",
+    "desc": "Sunday, April 26, 2026",
+    "b": [
+     0.4352,
+     0.4388,
+     0.4787,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell32",
+    "text": "27",
+    "desc": "Monday, April 27, 2026",
+    "b": [
+     0.4787,
+     0.4388,
+     0.5222,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell33",
+    "text": "28",
+    "desc": "Tuesday, April 28, 2026",
+    "b": [
+     0.5222,
+     0.4388,
+     0.5657,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell34",
+    "text": "29",
+    "desc": "Wednesday, April 29, 2026",
+    "b": [
+     0.5657,
+     0.4388,
+     0.6093,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell35",
+    "text": "30",
+    "desc": "Thursday, April 30, 2026",
+    "b": [
+     0.6093,
+     0.4388,
+     0.6528,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell36",
+    "text": "31",
+    "b": [
+     0.3481,
+     0.4592,
+     0.3917,
+     0.4796
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearJun",
+    "b": [
+     0.6778,
+     0.305,
+     0.9824,
+     0.4796
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.6778,
+     0.305,
+     0.9824,
+     0.4796
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "June",
+    "click": true,
+    "b": [
+     0.6778,
+     0.3137,
+     0.9824,
+     0.335
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.6778,
+     0.335,
+     0.9824,
+     0.4796
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.6852,
+     0.335,
+     0.7139,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.7241,
+     0.335,
+     0.7611,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.7722,
+     0.335,
+     0.8009,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.8111,
+     0.335,
+     0.8481,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.8593,
+     0.335,
+     0.888,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.9028,
+     0.335,
+     0.9306,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.9463,
+     0.335,
+     0.975,
+     0.3571
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell2",
+    "text": " 1",
+    "desc": "Friday, May 1, 2026",
+    "b": [
+     0.7213,
+     0.3571,
+     0.7648,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell3",
+    "text": " 2",
+    "desc": "Saturday, May 2, 2026",
+    "b": [
+     0.7648,
+     0.3571,
+     0.8083,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell4",
+    "text": " 3",
+    "desc": "Sunday, May 3, 2026",
+    "b": [
+     0.8083,
+     0.3571,
+     0.8519,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 4",
+    "desc": "Monday, May 4, 2026",
+    "b": [
+     0.8519,
+     0.3571,
+     0.8954,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 5",
+    "desc": "Tuesday, May 5, 2026",
+    "b": [
+     0.8954,
+     0.3571,
+     0.9389,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 6",
+    "desc": "Wednesday, May 6, 2026",
+    "b": [
+     0.9389,
+     0.3571,
+     0.9824,
+     0.3775
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 7",
+    "desc": "Thursday, May 7, 2026",
+    "b": [
+     0.6778,
+     0.3775,
+     0.7213,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 8",
+    "desc": "Friday, May 8, 2026",
+    "b": [
+     0.7213,
+     0.3775,
+     0.7648,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 9",
+    "desc": "Saturday, May 9, 2026",
+    "b": [
+     0.7648,
+     0.3775,
+     0.8083,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": "10",
+    "desc": "Sunday, May 10, 2026",
+    "b": [
+     0.8083,
+     0.3775,
+     0.8519,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": "11",
+    "desc": "Monday, May 11, 2026",
+    "b": [
+     0.8519,
+     0.3775,
+     0.8954,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": "12",
+    "desc": "Tuesday, May 12, 2026",
+    "b": [
+     0.8954,
+     0.3775,
+     0.9389,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "13",
+    "desc": "Wednesday, May 13, 2026",
+    "b": [
+     0.9389,
+     0.3775,
+     0.9824,
+     0.3979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "14",
+    "desc": "Thursday, May 14, 2026",
+    "b": [
+     0.6778,
+     0.3979,
+     0.7213,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "15",
+    "desc": "Friday, May 15, 2026",
+    "b": [
+     0.7213,
+     0.3979,
+     0.7648,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "16",
+    "desc": "Saturday, May 16, 2026",
+    "b": [
+     0.7648,
+     0.3979,
+     0.8083,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "17",
+    "desc": "Sunday, May 17, 2026",
+    "b": [
+     0.8083,
+     0.3979,
+     0.8519,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "18",
+    "desc": "Monday, May 18, 2026",
+    "b": [
+     0.8519,
+     0.3979,
+     0.8954,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "19",
+    "desc": "Tuesday, May 19, 2026",
+    "b": [
+     0.8954,
+     0.3979,
+     0.9389,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "20",
+    "desc": "Wednesday, May 20, 2026",
+    "b": [
+     0.9389,
+     0.3979,
+     0.9824,
+     0.4183
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "21",
+    "desc": "Thursday, May 21, 2026",
+    "b": [
+     0.6778,
+     0.4183,
+     0.7213,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "22",
+    "desc": "Friday, May 22, 2026",
+    "b": [
+     0.7213,
+     0.4183,
+     0.7648,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "23",
+    "desc": "Saturday, May 23, 2026",
+    "b": [
+     0.7648,
+     0.4183,
+     0.8083,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "24",
+    "desc": "Sunday, May 24, 2026",
+    "b": [
+     0.8083,
+     0.4183,
+     0.8519,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "25",
+    "desc": "Monday, May 25, 2026",
+    "b": [
+     0.8519,
+     0.4183,
+     0.8954,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "26",
+    "desc": "Tuesday, May 26, 2026",
+    "b": [
+     0.8954,
+     0.4183,
+     0.9389,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "27",
+    "desc": "Wednesday, May 27, 2026",
+    "b": [
+     0.9389,
+     0.4183,
+     0.9824,
+     0.4388
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "28",
+    "desc": "Thursday, May 28, 2026",
+    "b": [
+     0.6778,
+     0.4388,
+     0.7213,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "29",
+    "desc": "Friday, May 29, 2026",
+    "b": [
+     0.7213,
+     0.4388,
+     0.7648,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "30",
+    "desc": "Saturday, May 30, 2026",
+    "b": [
+     0.7648,
+     0.4388,
+     0.8083,
+     0.4592
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearJul",
+    "b": [
+     0.0176,
+     0.4796,
+     0.3222,
+     0.6542
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.0176,
+     0.4796,
+     0.3222,
+     0.6542
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "July",
+    "click": true,
+    "b": [
+     0.0176,
+     0.4883,
+     0.3222,
+     0.5096
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.0176,
+     0.5096,
+     0.3222,
+     0.6542
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.025,
+     0.5096,
+     0.0537,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.0639,
+     0.5096,
+     0.1009,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.112,
+     0.5096,
+     0.1407,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.1509,
+     0.5096,
+     0.188,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.1991,
+     0.5096,
+     0.2278,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.2426,
+     0.5096,
+     0.2704,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.2861,
+     0.5096,
+     0.3148,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell4",
+    "text": " 1",
+    "desc": "Monday, June 1, 2026",
+    "b": [
+     0.1481,
+     0.5317,
+     0.1917,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 2",
+    "desc": "Tuesday, June 2, 2026",
+    "b": [
+     0.1917,
+     0.5317,
+     0.2352,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 3",
+    "desc": "Wednesday, June 3, 2026",
+    "b": [
+     0.2352,
+     0.5317,
+     0.2787,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 4",
+    "desc": "Thursday, June 4, 2026",
+    "b": [
+     0.2787,
+     0.5317,
+     0.3222,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 5",
+    "desc": "Friday, June 5, 2026",
+    "b": [
+     0.0176,
+     0.5521,
+     0.0611,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 6",
+    "desc": "Saturday, June 6, 2026",
+    "b": [
+     0.0611,
+     0.5521,
+     0.1046,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 7",
+    "desc": "Sunday, June 7, 2026",
+    "b": [
+     0.1046,
+     0.5521,
+     0.1481,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": " 8",
+    "desc": "Monday, June 8, 2026",
+    "b": [
+     0.1481,
+     0.5521,
+     0.1917,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": " 9",
+    "desc": "Tuesday, June 9, 2026",
+    "b": [
+     0.1917,
+     0.5521,
+     0.2352,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": "10",
+    "desc": "Wednesday, June 10, 2026",
+    "b": [
+     0.2352,
+     0.5521,
+     0.2787,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "11",
+    "desc": "Thursday, June 11, 2026",
+    "b": [
+     0.2787,
+     0.5521,
+     0.3222,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "12",
+    "desc": "Friday, June 12, 2026",
+    "b": [
+     0.0176,
+     0.5725,
+     0.0611,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "13",
+    "desc": "Saturday, June 13, 2026",
+    "b": [
+     0.0611,
+     0.5725,
+     0.1046,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "14",
+    "desc": "Sunday, June 14, 2026",
+    "click": true,
+    "b": [
+     0.1046,
+     0.5725,
+     0.1481,
+     0.5929
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "15",
+    "desc": "Monday, June 15, 2026",
+    "b": [
+     0.1481,
+     0.5725,
+     0.1917,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "16",
+    "desc": "Tuesday, June 16, 2026",
+    "b": [
+     0.1917,
+     0.5725,
+     0.2352,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "17",
+    "desc": "Wednesday, June 17, 2026",
+    "b": [
+     0.2352,
+     0.5725,
+     0.2787,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "18",
+    "desc": "Thursday, June 18, 2026",
+    "b": [
+     0.2787,
+     0.5725,
+     0.3222,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "19",
+    "desc": "Friday, June 19, 2026",
+    "b": [
+     0.0176,
+     0.5929,
+     0.0611,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "20",
+    "desc": "Saturday, June 20, 2026",
+    "b": [
+     0.0611,
+     0.5929,
+     0.1046,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "21",
+    "desc": "Sunday, June 21, 2026",
+    "b": [
+     0.1046,
+     0.5929,
+     0.1481,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "22",
+    "desc": "Monday, June 22, 2026",
+    "b": [
+     0.1481,
+     0.5929,
+     0.1917,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "23",
+    "desc": "Tuesday, June 23, 2026",
+    "b": [
+     0.1917,
+     0.5929,
+     0.2352,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "24",
+    "desc": "Wednesday, June 24, 2026",
+    "b": [
+     0.2352,
+     0.5929,
+     0.2787,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "25",
+    "desc": "Thursday, June 25, 2026",
+    "b": [
+     0.2787,
+     0.5929,
+     0.3222,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "26",
+    "desc": "Friday, June 26, 2026",
+    "b": [
+     0.0176,
+     0.6133,
+     0.0611,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "27",
+    "desc": "Saturday, June 27, 2026",
+    "b": [
+     0.0611,
+     0.6133,
+     0.1046,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "28",
+    "desc": "Sunday, June 28, 2026",
+    "b": [
+     0.1046,
+     0.6133,
+     0.1481,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell32",
+    "text": "29",
+    "desc": "Monday, June 29, 2026",
+    "b": [
+     0.1481,
+     0.6133,
+     0.1917,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell33",
+    "text": "30",
+    "desc": "Tuesday, June 30, 2026",
+    "b": [
+     0.1917,
+     0.6133,
+     0.2352,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell34",
+    "text": "31",
+    "b": [
+     0.2352,
+     0.6133,
+     0.2787,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearAug",
+    "b": [
+     0.3481,
+     0.4796,
+     0.6528,
+     0.6542
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.3481,
+     0.4796,
+     0.6528,
+     0.6542
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "August",
+    "click": true,
+    "b": [
+     0.3481,
+     0.4883,
+     0.6528,
+     0.5096
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.3481,
+     0.5096,
+     0.6528,
+     0.6542
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.3556,
+     0.5096,
+     0.3843,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.3944,
+     0.5096,
+     0.4315,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.4426,
+     0.5096,
+     0.4713,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.4815,
+     0.5096,
+     0.5185,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.5296,
+     0.5096,
+     0.5583,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.5731,
+     0.5096,
+     0.6009,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.6167,
+     0.5096,
+     0.6454,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 1",
+    "desc": "Wednesday, July 1, 2026",
+    "b": [
+     0.6093,
+     0.5317,
+     0.6528,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 2",
+    "desc": "Thursday, July 2, 2026",
+    "b": [
+     0.3481,
+     0.5521,
+     0.3917,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 3",
+    "desc": "Friday, July 3, 2026",
+    "b": [
+     0.3917,
+     0.5521,
+     0.4352,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 4",
+    "desc": "Saturday, July 4, 2026",
+    "b": [
+     0.4352,
+     0.5521,
+     0.4787,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": " 5",
+    "desc": "Sunday, July 5, 2026",
+    "b": [
+     0.4787,
+     0.5521,
+     0.5222,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": " 6",
+    "desc": "Monday, July 6, 2026",
+    "b": [
+     0.5222,
+     0.5521,
+     0.5657,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": " 7",
+    "desc": "Tuesday, July 7, 2026",
+    "b": [
+     0.5657,
+     0.5521,
+     0.6093,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": " 8",
+    "desc": "Wednesday, July 8, 2026",
+    "b": [
+     0.6093,
+     0.5521,
+     0.6528,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": " 9",
+    "desc": "Thursday, July 9, 2026",
+    "b": [
+     0.3481,
+     0.5725,
+     0.3917,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "10",
+    "desc": "Friday, July 10, 2026",
+    "b": [
+     0.3917,
+     0.5725,
+     0.4352,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "11",
+    "desc": "Saturday, July 11, 2026",
+    "b": [
+     0.4352,
+     0.5725,
+     0.4787,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "12",
+    "desc": "Sunday, July 12, 2026",
+    "b": [
+     0.4787,
+     0.5725,
+     0.5222,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "13",
+    "desc": "Monday, July 13, 2026",
+    "b": [
+     0.5222,
+     0.5725,
+     0.5657,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "14",
+    "desc": "Tuesday, July 14, 2026",
+    "b": [
+     0.5657,
+     0.5725,
+     0.6093,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "15",
+    "desc": "Wednesday, July 15, 2026",
+    "b": [
+     0.6093,
+     0.5725,
+     0.6528,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "16",
+    "desc": "Thursday, July 16, 2026",
+    "b": [
+     0.3481,
+     0.5929,
+     0.3917,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "17",
+    "desc": "Friday, July 17, 2026",
+    "b": [
+     0.3917,
+     0.5929,
+     0.4352,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "18",
+    "desc": "Saturday, July 18, 2026",
+    "b": [
+     0.4352,
+     0.5929,
+     0.4787,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "19",
+    "desc": "Sunday, July 19, 2026",
+    "b": [
+     0.4787,
+     0.5929,
+     0.5222,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "20",
+    "desc": "Monday, July 20, 2026",
+    "b": [
+     0.5222,
+     0.5929,
+     0.5657,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "21",
+    "desc": "Tuesday, July 21, 2026",
+    "b": [
+     0.5657,
+     0.5929,
+     0.6093,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "22",
+    "desc": "Wednesday, July 22, 2026",
+    "b": [
+     0.6093,
+     0.5929,
+     0.6528,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "23",
+    "desc": "Thursday, July 23, 2026",
+    "b": [
+     0.3481,
+     0.6133,
+     0.3917,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "24",
+    "desc": "Friday, July 24, 2026",
+    "b": [
+     0.3917,
+     0.6133,
+     0.4352,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "25",
+    "desc": "Saturday, July 25, 2026",
+    "b": [
+     0.4352,
+     0.6133,
+     0.4787,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell32",
+    "text": "26",
+    "desc": "Sunday, July 26, 2026",
+    "b": [
+     0.4787,
+     0.6133,
+     0.5222,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell33",
+    "text": "27",
+    "desc": "Monday, July 27, 2026",
+    "b": [
+     0.5222,
+     0.6133,
+     0.5657,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell34",
+    "text": "28",
+    "desc": "Tuesday, July 28, 2026",
+    "b": [
+     0.5657,
+     0.6133,
+     0.6093,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell35",
+    "text": "29",
+    "desc": "Wednesday, July 29, 2026",
+    "b": [
+     0.6093,
+     0.6133,
+     0.6528,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell36",
+    "text": "30",
+    "desc": "Thursday, July 30, 2026",
+    "b": [
+     0.3481,
+     0.6338,
+     0.3917,
+     0.6542
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell37",
+    "text": "31",
+    "desc": "Friday, July 31, 2026",
+    "b": [
+     0.3917,
+     0.6338,
+     0.4352,
+     0.6542
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearSep",
+    "b": [
+     0.6778,
+     0.4796,
+     0.9824,
+     0.6542
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.6778,
+     0.4796,
+     0.9824,
+     0.6542
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "September",
+    "click": true,
+    "b": [
+     0.6778,
+     0.4883,
+     0.9824,
+     0.5096
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.6778,
+     0.5096,
+     0.9824,
+     0.6542
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.6852,
+     0.5096,
+     0.7139,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.7241,
+     0.5096,
+     0.7611,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.7722,
+     0.5096,
+     0.8009,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.8111,
+     0.5096,
+     0.8481,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.8593,
+     0.5096,
+     0.888,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.9028,
+     0.5096,
+     0.9306,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.9463,
+     0.5096,
+     0.975,
+     0.5317
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell3",
+    "text": " 1",
+    "desc": "Saturday, August 1, 2026",
+    "b": [
+     0.7648,
+     0.5317,
+     0.8083,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell4",
+    "text": " 2",
+    "desc": "Sunday, August 2, 2026",
+    "b": [
+     0.8083,
+     0.5317,
+     0.8519,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 3",
+    "desc": "Monday, August 3, 2026",
+    "b": [
+     0.8519,
+     0.5317,
+     0.8954,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 4",
+    "desc": "Tuesday, August 4, 2026",
+    "b": [
+     0.8954,
+     0.5317,
+     0.9389,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 5",
+    "desc": "Wednesday, August 5, 2026",
+    "b": [
+     0.9389,
+     0.5317,
+     0.9824,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 6",
+    "desc": "Thursday, August 6, 2026",
+    "b": [
+     0.6778,
+     0.5521,
+     0.7213,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 7",
+    "desc": "Friday, August 7, 2026",
+    "b": [
+     0.7213,
+     0.5521,
+     0.7648,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 8",
+    "desc": "Saturday, August 8, 2026",
+    "b": [
+     0.7648,
+     0.5521,
+     0.8083,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": " 9",
+    "desc": "Sunday, August 9, 2026",
+    "b": [
+     0.8083,
+     0.5521,
+     0.8519,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": "10",
+    "desc": "Monday, August 10, 2026",
+    "b": [
+     0.8519,
+     0.5521,
+     0.8954,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": "11",
+    "desc": "Tuesday, August 11, 2026",
+    "b": [
+     0.8954,
+     0.5521,
+     0.9389,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "12",
+    "desc": "Wednesday, August 12, 2026",
+    "b": [
+     0.9389,
+     0.5521,
+     0.9824,
+     0.5725
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "13",
+    "desc": "Thursday, August 13, 2026",
+    "b": [
+     0.6778,
+     0.5725,
+     0.7213,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "14",
+    "desc": "Friday, August 14, 2026",
+    "b": [
+     0.7213,
+     0.5725,
+     0.7648,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "15",
+    "desc": "Saturday, August 15, 2026",
+    "b": [
+     0.7648,
+     0.5725,
+     0.8083,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "16",
+    "desc": "Sunday, August 16, 2026",
+    "b": [
+     0.8083,
+     0.5725,
+     0.8519,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "17",
+    "desc": "Monday, August 17, 2026",
+    "b": [
+     0.8519,
+     0.5725,
+     0.8954,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "18",
+    "desc": "Tuesday, August 18, 2026",
+    "b": [
+     0.8954,
+     0.5725,
+     0.9389,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "19",
+    "desc": "Wednesday, August 19, 2026",
+    "b": [
+     0.9389,
+     0.5725,
+     0.9824,
+     0.5929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "20",
+    "desc": "Thursday, August 20, 2026",
+    "b": [
+     0.6778,
+     0.5929,
+     0.7213,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "21",
+    "desc": "Friday, August 21, 2026",
+    "b": [
+     0.7213,
+     0.5929,
+     0.7648,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "22",
+    "desc": "Saturday, August 22, 2026",
+    "b": [
+     0.7648,
+     0.5929,
+     0.8083,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "23",
+    "desc": "Sunday, August 23, 2026",
+    "b": [
+     0.8083,
+     0.5929,
+     0.8519,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "24",
+    "desc": "Monday, August 24, 2026",
+    "b": [
+     0.8519,
+     0.5929,
+     0.8954,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "25",
+    "desc": "Tuesday, August 25, 2026",
+    "b": [
+     0.8954,
+     0.5929,
+     0.9389,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "26",
+    "desc": "Wednesday, August 26, 2026",
+    "b": [
+     0.9389,
+     0.5929,
+     0.9824,
+     0.6133
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "27",
+    "desc": "Thursday, August 27, 2026",
+    "b": [
+     0.6778,
+     0.6133,
+     0.7213,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "28",
+    "desc": "Friday, August 28, 2026",
+    "b": [
+     0.7213,
+     0.6133,
+     0.7648,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "29",
+    "desc": "Saturday, August 29, 2026",
+    "b": [
+     0.7648,
+     0.6133,
+     0.8083,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell32",
+    "text": "30",
+    "desc": "Sunday, August 30, 2026",
+    "b": [
+     0.8083,
+     0.6133,
+     0.8519,
+     0.6338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearOct",
+    "b": [
+     0.0176,
+     0.6542,
+     0.3222,
+     0.8288
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.0176,
+     0.6542,
+     0.3222,
+     0.8288
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "October",
+    "click": true,
+    "b": [
+     0.0176,
+     0.6629,
+     0.3222,
+     0.6842
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.0176,
+     0.6842,
+     0.3222,
+     0.8288
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.025,
+     0.6842,
+     0.0537,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.0639,
+     0.6842,
+     0.1009,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.112,
+     0.6842,
+     0.1407,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.1509,
+     0.6842,
+     0.188,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.1991,
+     0.6842,
+     0.2278,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.2426,
+     0.6842,
+     0.2704,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.2861,
+     0.6842,
+     0.3148,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 1",
+    "desc": "Tuesday, September 1, 2026",
+    "b": [
+     0.1917,
+     0.7063,
+     0.2352,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 2",
+    "desc": "Wednesday, September 2, 2026",
+    "b": [
+     0.2352,
+     0.7063,
+     0.2787,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 3",
+    "desc": "Thursday, September 3, 2026",
+    "b": [
+     0.2787,
+     0.7063,
+     0.3222,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 4",
+    "desc": "Friday, September 4, 2026",
+    "b": [
+     0.0176,
+     0.7267,
+     0.0611,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 5",
+    "desc": "Saturday, September 5, 2026",
+    "b": [
+     0.0611,
+     0.7267,
+     0.1046,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 6",
+    "desc": "Sunday, September 6, 2026",
+    "b": [
+     0.1046,
+     0.7267,
+     0.1481,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": " 7",
+    "desc": "Monday, September 7, 2026",
+    "b": [
+     0.1481,
+     0.7267,
+     0.1917,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": " 8",
+    "desc": "Tuesday, September 8, 2026",
+    "b": [
+     0.1917,
+     0.7267,
+     0.2352,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": " 9",
+    "desc": "Wednesday, September 9, 2026",
+    "b": [
+     0.2352,
+     0.7267,
+     0.2787,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "10",
+    "desc": "Thursday, September 10, 2026",
+    "b": [
+     0.2787,
+     0.7267,
+     0.3222,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "11",
+    "desc": "Friday, September 11, 2026",
+    "b": [
+     0.0176,
+     0.7471,
+     0.0611,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "12",
+    "desc": "Saturday, September 12, 2026",
+    "b": [
+     0.0611,
+     0.7471,
+     0.1046,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "13",
+    "desc": "Sunday, September 13, 2026",
+    "b": [
+     0.1046,
+     0.7471,
+     0.1481,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "14",
+    "desc": "Monday, September 14, 2026",
+    "b": [
+     0.1481,
+     0.7471,
+     0.1917,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "15",
+    "desc": "Tuesday, September 15, 2026",
+    "b": [
+     0.1917,
+     0.7471,
+     0.2352,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "16",
+    "desc": "Wednesday, September 16, 2026",
+    "b": [
+     0.2352,
+     0.7471,
+     0.2787,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "17",
+    "desc": "Thursday, September 17, 2026",
+    "b": [
+     0.2787,
+     0.7471,
+     0.3222,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "18",
+    "desc": "Friday, September 18, 2026",
+    "b": [
+     0.0176,
+     0.7675,
+     0.0611,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "19",
+    "desc": "Saturday, September 19, 2026",
+    "b": [
+     0.0611,
+     0.7675,
+     0.1046,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "20",
+    "desc": "Sunday, September 20, 2026",
+    "b": [
+     0.1046,
+     0.7675,
+     0.1481,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "21",
+    "desc": "Monday, September 21, 2026",
+    "b": [
+     0.1481,
+     0.7675,
+     0.1917,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "22",
+    "desc": "Tuesday, September 22, 2026",
+    "b": [
+     0.1917,
+     0.7675,
+     0.2352,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "23",
+    "desc": "Wednesday, September 23, 2026",
+    "b": [
+     0.2352,
+     0.7675,
+     0.2787,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "24",
+    "desc": "Thursday, September 24, 2026",
+    "b": [
+     0.2787,
+     0.7675,
+     0.3222,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "25",
+    "desc": "Friday, September 25, 2026",
+    "b": [
+     0.0176,
+     0.7879,
+     0.0611,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "26",
+    "desc": "Saturday, September 26, 2026",
+    "b": [
+     0.0611,
+     0.7879,
+     0.1046,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "27",
+    "desc": "Sunday, September 27, 2026",
+    "b": [
+     0.1046,
+     0.7879,
+     0.1481,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell32",
+    "text": "28",
+    "desc": "Monday, September 28, 2026",
+    "b": [
+     0.1481,
+     0.7879,
+     0.1917,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell33",
+    "text": "29",
+    "desc": "Tuesday, September 29, 2026",
+    "b": [
+     0.1917,
+     0.7879,
+     0.2352,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell34",
+    "text": "30",
+    "desc": "Wednesday, September 30, 2026",
+    "click": true,
+    "b": [
+     0.2352,
+     0.7879,
+     0.2787,
+     0.8083
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell35",
+    "text": "31",
+    "b": [
+     0.2787,
+     0.7879,
+     0.3222,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearNov",
+    "b": [
+     0.3481,
+     0.6542,
+     0.6528,
+     0.8288
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.3481,
+     0.6542,
+     0.6528,
+     0.8288
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "November",
+    "click": true,
+    "b": [
+     0.3481,
+     0.6629,
+     0.6528,
+     0.6842
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.3481,
+     0.6842,
+     0.6528,
+     0.8288
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.3556,
+     0.6842,
+     0.3843,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.3944,
+     0.6842,
+     0.4315,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.4426,
+     0.6842,
+     0.4713,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.4815,
+     0.6842,
+     0.5185,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.5296,
+     0.6842,
+     0.5583,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.5731,
+     0.6842,
+     0.6009,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.6167,
+     0.6842,
+     0.6454,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell1",
+    "text": " 1",
+    "desc": "Thursday, October 1, 2026",
+    "b": [
+     0.3481,
+     0.7063,
+     0.3917,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell2",
+    "text": " 2",
+    "desc": "Friday, October 2, 2026",
+    "b": [
+     0.3917,
+     0.7063,
+     0.4352,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell3",
+    "text": " 3",
+    "desc": "Saturday, October 3, 2026",
+    "b": [
+     0.4352,
+     0.7063,
+     0.4787,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell4",
+    "text": " 4",
+    "desc": "Sunday, October 4, 2026",
+    "b": [
+     0.4787,
+     0.7063,
+     0.5222,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 5",
+    "desc": "Monday, October 5, 2026",
+    "b": [
+     0.5222,
+     0.7063,
+     0.5657,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 6",
+    "desc": "Tuesday, October 6, 2026",
+    "b": [
+     0.5657,
+     0.7063,
+     0.6093,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 7",
+    "desc": "Wednesday, October 7, 2026",
+    "b": [
+     0.6093,
+     0.7063,
+     0.6528,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 8",
+    "desc": "Thursday, October 8, 2026",
+    "b": [
+     0.3481,
+     0.7267,
+     0.3917,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 9",
+    "desc": "Friday, October 9, 2026",
+    "b": [
+     0.3917,
+     0.7267,
+     0.4352,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": "10",
+    "desc": "Saturday, October 10, 2026",
+    "b": [
+     0.4352,
+     0.7267,
+     0.4787,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": "11",
+    "desc": "Sunday, October 11, 2026",
+    "b": [
+     0.4787,
+     0.7267,
+     0.5222,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": "12",
+    "desc": "Monday, October 12, 2026",
+    "b": [
+     0.5222,
+     0.7267,
+     0.5657,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": "13",
+    "desc": "Tuesday, October 13, 2026",
+    "b": [
+     0.5657,
+     0.7267,
+     0.6093,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "14",
+    "desc": "Wednesday, October 14, 2026",
+    "b": [
+     0.6093,
+     0.7267,
+     0.6528,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "15",
+    "desc": "Thursday, October 15, 2026",
+    "b": [
+     0.3481,
+     0.7471,
+     0.3917,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "16",
+    "desc": "Friday, October 16, 2026",
+    "b": [
+     0.3917,
+     0.7471,
+     0.4352,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "17",
+    "desc": "Saturday, October 17, 2026",
+    "b": [
+     0.4352,
+     0.7471,
+     0.4787,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "18",
+    "desc": "Sunday, October 18, 2026",
+    "b": [
+     0.4787,
+     0.7471,
+     0.5222,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "19",
+    "desc": "Monday, October 19, 2026",
+    "b": [
+     0.5222,
+     0.7471,
+     0.5657,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "20",
+    "desc": "Tuesday, October 20, 2026",
+    "b": [
+     0.5657,
+     0.7471,
+     0.6093,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "21",
+    "desc": "Wednesday, October 21, 2026",
+    "b": [
+     0.6093,
+     0.7471,
+     0.6528,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "22",
+    "desc": "Thursday, October 22, 2026",
+    "b": [
+     0.3481,
+     0.7675,
+     0.3917,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "23",
+    "desc": "Friday, October 23, 2026",
+    "b": [
+     0.3917,
+     0.7675,
+     0.4352,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "24",
+    "desc": "Saturday, October 24, 2026",
+    "b": [
+     0.4352,
+     0.7675,
+     0.4787,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "25",
+    "desc": "Sunday, October 25, 2026",
+    "b": [
+     0.4787,
+     0.7675,
+     0.5222,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "26",
+    "desc": "Monday, October 26, 2026",
+    "b": [
+     0.5222,
+     0.7675,
+     0.5657,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "27",
+    "desc": "Tuesday, October 27, 2026",
+    "b": [
+     0.5657,
+     0.7675,
+     0.6093,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "28",
+    "desc": "Wednesday, October 28, 2026",
+    "b": [
+     0.6093,
+     0.7675,
+     0.6528,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "29",
+    "desc": "Thursday, October 29, 2026",
+    "b": [
+     0.3481,
+     0.7879,
+     0.3917,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "30",
+    "desc": "Friday, October 30, 2026",
+    "b": [
+     0.3917,
+     0.7879,
+     0.4352,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarYearDec",
+    "b": [
+     0.6778,
+     0.6542,
+     0.9824,
+     0.8288
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "tastiCalendarMonthMain",
+    "b": [
+     0.6778,
+     0.6542,
+     0.9824,
+     0.8288
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarMonthName",
+    "text": "December",
+    "click": true,
+    "b": [
+     0.6778,
+     0.6629,
+     0.9824,
+     0.6842
+    ]
+   },
+   {
+    "type": "GridLayout",
+    "id": "tastiCalendarMonthGrid",
+    "b": [
+     0.6778,
+     0.6842,
+     0.9824,
+     0.8288
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayOne",
+    "text": "S",
+    "b": [
+     0.6852,
+     0.6842,
+     0.7139,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayTwo",
+    "text": "M",
+    "b": [
+     0.7241,
+     0.6842,
+     0.7611,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayThree",
+    "text": "T",
+    "b": [
+     0.7722,
+     0.6842,
+     0.8009,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFour",
+    "text": "W",
+    "b": [
+     0.8111,
+     0.6842,
+     0.8481,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDayFive",
+    "text": "T",
+    "b": [
+     0.8593,
+     0.6842,
+     0.888,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySix",
+    "text": "F",
+    "b": [
+     0.9028,
+     0.6842,
+     0.9306,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarWeekDaySeven",
+    "text": "S",
+    "b": [
+     0.9463,
+     0.6842,
+     0.975,
+     0.7063
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell3",
+    "text": " 1",
+    "desc": "Sunday, November 1, 2026",
+    "b": [
+     0.7648,
+     0.7063,
+     0.8083,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell4",
+    "text": " 2",
+    "desc": "Monday, November 2, 2026",
+    "b": [
+     0.8083,
+     0.7063,
+     0.8519,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell5",
+    "text": " 3",
+    "desc": "Tuesday, November 3, 2026",
+    "b": [
+     0.8519,
+     0.7063,
+     0.8954,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell6",
+    "text": " 4",
+    "desc": "Wednesday, November 4, 2026",
+    "b": [
+     0.8954,
+     0.7063,
+     0.9389,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell7",
+    "text": " 5",
+    "desc": "Thursday, November 5, 2026",
+    "b": [
+     0.9389,
+     0.7063,
+     0.9824,
+     0.7267
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell8",
+    "text": " 6",
+    "desc": "Friday, November 6, 2026",
+    "b": [
+     0.6778,
+     0.7267,
+     0.7213,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell9",
+    "text": " 7",
+    "desc": "Saturday, November 7, 2026",
+    "b": [
+     0.7213,
+     0.7267,
+     0.7648,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell10",
+    "text": " 8",
+    "desc": "Sunday, November 8, 2026",
+    "b": [
+     0.7648,
+     0.7267,
+     0.8083,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell11",
+    "text": " 9",
+    "desc": "Monday, November 9, 2026",
+    "b": [
+     0.8083,
+     0.7267,
+     0.8519,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell12",
+    "text": "10",
+    "desc": "Tuesday, November 10, 2026",
+    "b": [
+     0.8519,
+     0.7267,
+     0.8954,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell13",
+    "text": "11",
+    "desc": "Wednesday, November 11, 2026",
+    "b": [
+     0.8954,
+     0.7267,
+     0.9389,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell14",
+    "text": "12",
+    "desc": "Thursday, November 12, 2026",
+    "b": [
+     0.9389,
+     0.7267,
+     0.9824,
+     0.7471
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell15",
+    "text": "13",
+    "desc": "Friday, November 13, 2026",
+    "b": [
+     0.6778,
+     0.7471,
+     0.7213,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell16",
+    "text": "14",
+    "desc": "Saturday, November 14, 2026",
+    "b": [
+     0.7213,
+     0.7471,
+     0.7648,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell17",
+    "text": "15",
+    "desc": "Sunday, November 15, 2026",
+    "click": true,
+    "b": [
+     0.7648,
+     0.7471,
+     0.8083,
+     0.7675
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell18",
+    "text": "16",
+    "desc": "Monday, November 16, 2026",
+    "b": [
+     0.8083,
+     0.7471,
+     0.8519,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell19",
+    "text": "17",
+    "desc": "Tuesday, November 17, 2026",
+    "b": [
+     0.8519,
+     0.7471,
+     0.8954,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell20",
+    "text": "18",
+    "desc": "Wednesday, November 18, 2026",
+    "b": [
+     0.8954,
+     0.7471,
+     0.9389,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell21",
+    "text": "19",
+    "desc": "Thursday, November 19, 2026",
+    "b": [
+     0.9389,
+     0.7471,
+     0.9824,
+     0.7675
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell22",
+    "text": "20",
+    "desc": "Friday, November 20, 2026",
+    "click": true,
+    "b": [
+     0.6778,
+     0.7675,
+     0.7213,
+     0.7879
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell23",
+    "text": "21",
+    "desc": "Saturday, November 21, 2026",
+    "b": [
+     0.7213,
+     0.7675,
+     0.7648,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell24",
+    "text": "22",
+    "desc": "Sunday, November 22, 2026",
+    "b": [
+     0.7648,
+     0.7675,
+     0.8083,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell25",
+    "text": "23",
+    "desc": "Monday, November 23, 2026",
+    "b": [
+     0.8083,
+     0.7675,
+     0.8519,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell26",
+    "text": "24",
+    "desc": "Tuesday, November 24, 2026",
+    "b": [
+     0.8519,
+     0.7675,
+     0.8954,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell27",
+    "text": "25",
+    "desc": "Wednesday, November 25, 2026",
+    "b": [
+     0.8954,
+     0.7675,
+     0.9389,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell28",
+    "text": "26",
+    "desc": "Thursday, November 26, 2026",
+    "b": [
+     0.9389,
+     0.7675,
+     0.9824,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell29",
+    "text": "27",
+    "desc": "Friday, November 27, 2026",
+    "b": [
+     0.6778,
+     0.7879,
+     0.7213,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell30",
+    "text": "28",
+    "desc": "Saturday, November 28, 2026",
+    "b": [
+     0.7213,
+     0.7879,
+     0.7648,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell31",
+    "text": "29",
+    "desc": "Sunday, November 29, 2026",
+    "b": [
+     0.7648,
+     0.7879,
+     0.8083,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell32",
+    "text": "30",
+    "desc": "Monday, November 30, 2026",
+    "b": [
+     0.8083,
+     0.7879,
+     0.8519,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "tastiCalendarCell33",
+    "text": "31",
+    "b": [
+     0.8519,
+     0.7879,
+     0.8954,
+     0.8083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ViewGroup",
+    "id": "bottomBar",
+    "b": [
+     0,
+     0.8863,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation",
+    "b": [
+     0.0389,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationMain",
+    "desc": "Home",
+    "click": true,
+    "b": [
+     0.0389,
+     0.8863,
+     0.2278,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.0556,
+     0.9125,
+     0.2111,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.0556,
+     0.9125,
+     0.2111,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.1037,
+     0.9167,
+     0.162,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.1037,
+     0.9167,
+     0.162,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationFavorites",
+    "desc": "Favorites",
+    "b": [
+     0.2278,
+     0.8863,
+     0.4157,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.2435,
+     0.8996,
+     0.3991,
+     0.97
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.2435,
+     0.8996,
+     0.3991,
+     0.9346
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigation_bar_item_active_indicator_view",
+    "b": [
+     0.2435,
+     0.8996,
+     0.3991,
+     0.9346
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.2917,
+     0.9038,
+     0.35,
+     0.93
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.2917,
+     0.9038,
+     0.35,
+     0.93
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "navigation_bar_item_labels_group",
+    "b": [
+     0.2537,
+     0.9392,
+     0.3889,
+     0.97
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "navigation_bar_item_large_label_view",
+    "text": "Favorites",
+    "b": [
+     0.2537,
+     0.9392,
+     0.3889,
+     0.9567
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationSettings",
+    "desc": "Settings",
+    "click": true,
+    "b": [
+     0.4157,
+     0.8863,
+     0.6037,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.4315,
+     0.9125,
+     0.587,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.4315,
+     0.9125,
+     0.587,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.4796,
+     0.9167,
+     0.538,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.4796,
+     0.9167,
+     0.538,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "actionEmpty1",
+    "click": true,
+    "b": [
+     0.6037,
+     0.8863,
+     0.7917,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.6194,
+     0.9125,
+     0.775,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.6194,
+     0.9125,
+     0.775,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.6676,
+     0.9167,
+     0.7259,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.6676,
+     0.9167,
+     0.7259,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "actionEmpty2",
+    "click": true,
+    "b": [
+     0.7917,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.8074,
+     0.9125,
+     0.963,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.8074,
+     0.9125,
+     0.963,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.8556,
+     0.9167,
+     0.9139,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.8556,
+     0.9167,
+     0.9139,
+     0.9429
+    ]
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fab",
+    "desc": "New event",
+    "click": true,
+    "b": [
+     0.8352,
+     0.8996,
+     0.9713,
+     0.9608
+    ]
+   }
+  ]
+ }
+}

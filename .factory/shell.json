@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "at": "2026-12-11T17:25:12.924Z",
+  "api": 23,
+  "template": "EmptyAbility",
+  "icon": "given",
+  "files": {
+    "AppScope/resources/base/media/background.png": "66002ad888d71bb0031792c61177b51fa1ec8cd3",
+    "AppScope/resources/base/media/foreground.png": "34026010e085408e42013b12b42e8b841d0c9717",
+    "entry/src/main/ets/common/BackBridge.ets": "b1fa810213918e2bf1d73dc12d0ed608c6ad0873",
+    "entry/src/main/ets/entryability/EntryAbility.ets": "e2aabe37a01c2a05355e07b474657038a0dafaca",
+    "entry/src/main/ets/kit/Kit.ets": "7ce984542263c3ff6b41769367e6e6e22ebbd29d",
+    "entry/src/main/ets/model/Event.ets": "430a706a1c62f774068f94a65ef0dee8bffb1147",
+    "entry/src/main/ets/model/EventStore.ets": "9e88a4b48153130586ebf0f9840a90347e20ea8a",
+    "entry/src/main/ets/model/SettingsStore.ets": "3e2b6d79b53b48f483dd2b37780e72891c4fac5d",
+    "entry/src/main/ets/pages/Index.ets": "5982ee1fad2143618ac19efc4e83f222fc6ed68a",
+    "entry/src/main/ets/screens/AboutPage.ets": "2bd927cdfe3d22b0cc53b388a077a430eccf039d",
+    "entry/src/main/ets/screens/DetailsPage.ets": "3de45a7d9a5af3fcbdcaab994ebcd51a802bb05c",
+    "entry/src/main/ets/screens/ExperimentalPage.ets": "4ef779827efe4e72194b9eb5629a2e6d62ad3065",
+    "entry/src/main/ets/screens/FavoritesPage.ets": "982784455823e5bede3ce1a65d74edc019a6dfaa",
+    "entry/src/main/ets/screens/HomePage.ets": "d11e78f8016485457c6adbb421a6ee8e3f3ca8e2",
+    "entry/src/main/ets/screens/OverviewPage.ets": "114cf2a94c20b4a77d8c69ee7d21a455cea3a67d",
+    "entry/src/main/ets/screens/SettingsPage.ets": "903587fc6b4ec50689ca84633e8b567c27b6d3ab",
+    "entry/src/main/ets/screens/WelcomePage.ets": "60e0a04d6517011ab219946ad1d2b9581db27fc9",
+    "entry/src/main/ets/theme/Theme.ets": "5aa4c4a113a635278945b741447337c40a351be9",
+    "entry/src/main/resources/base/media/background.png": "66002ad888d71bb0031792c61177b51fa1ec8cd3",
+    "entry/src/main/resources/base/media/foreground.png": "34026010e085408e42013b12b42e8b841d0c9717",
+    "entry/src/main/resources/base/media/startIcon.png": "cf9208a640bd727fc735aa411110184601d1bf58",
+    "entry/src/ohosTest/ets/test/Index.test.ets": "c3701cbdf72a8bc49128ed392b85343e0bc8f3de"
+  },
+  "own": []
+}

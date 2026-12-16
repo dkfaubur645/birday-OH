@@ -1,0 +1,2689 @@
+{
+ "name": "Birday",
+ "bundle": "com.minar.birday",
+ "label": "Birday",
+ "summary": "Remember birthdays and other yearly events: a list of the events grouped by month with the next one on a card, the details of each event with its countdown, age and signs, and the favorites with their countdown. A port of the Android app Birday.",
+ "design": {
+  "brand": "#5ABF95",
+  "brandDark": "#5ABF95",
+  "navigation": "A bottom navigation bar with the tabs Home and Favorites and, at its end, the New event button; the details of an event are pushed from the lists; inserting and editing an event is a bottom sheet",
+  "tone": "Friendly, short, with exclamation marks as the original has them",
+  "look": {
+   "type.body": 16,
+   "type.secondary": 13.5,
+   "space.l": 16,
+   "radius.m": 20,
+   "size.icon": 24
+  }
+ },
+ "screens": [
+  {
+   "name": "Home",
+   "title": "Home",
+   "purpose": "Every event in one list grouped by the month of its next occurrence (a pill header 'DECEMBER - 2026' per month), each row with the person's name, the original date with the age now and next, and a star to make it a favorite. Above the list the next-event card (names, date and days left, years) and a search bar whose end icon opens the event-type selector. The New event button opens the insert sheet. Before there is an event: the card says 'No events to show!' and the list's place says 'No events! Start adding one using the button below!'.",
+   "home": true,
+   "mustShow": [
+    "id=next_card",
+    "id=next_title",
+    "id=search_input",
+    "id=type_toggle",
+    "id=empty_state",
+    "id=fab_add",
+    "id=nav_home",
+    "id=nav_favorites",
+    "id=card_toggle"
+   ],
+   "source": {
+    "component": "MainActivity",
+    "states": [
+     "s03",
+     "s09",
+     "s20",
+     "s26",
+     "s27",
+     "s02"
+    ]
+   }
+  },
+  {
+   "name": "Favorites",
+   "title": "Favorites",
+   "purpose": "The statistics card (a summary of the events), the quick-glance row of the next ten days with the days that have an event marked, and the favorite events, each with its next date, its age and a countdown of the days left. Before there is a favorite: 'No favorites! Press the star to save an event in your favorites!'.",
+   "mustShow": [
+    "id=stats_card",
+    "id=stats_title",
+    "id=glance_row",
+    "id=glance_day_0",
+    "id=no_favorites",
+    "id=nav_home",
+    "id=nav_favorites",
+    "id=fab_add"
+   ],
+   "source": {
+    "component": "FavoritesFragment",
+    "states": [
+     "s21",
+     "s22"
+    ]
+   }
+  },
+  {
+   "name": "Details",
+   "title": "Details",
+   "purpose": "One event: its name, its original date, the countdown to the next occurrence with its date, the next age, the zodiac and Chinese signs, and the actions Edit event (the insert sheet filled in), Delete event (back to the list, with Undo), Share event (the system share panel) and Notes (a dialog with the event's note).",
+   "param": "the event id (string)",
+   "mustShow": [
+    "id=details_name",
+    "id=details_birth_date",
+    "id=details_countdown",
+    "id=details_edit",
+    "id=details_delete",
+    "id=details_share",
+    "id=details_notes"
+   ],
+   "source": {
+    "component": "DetailsFragment",
+    "states": [
+     "s18"
+    ]
+   }
+  },
+  {
+   "name": "Settings",
+   "title": "Settings",
+   "purpose": "The settings, in the original's sections: Event Reminder (notification hour, additional notification days, favorites only, additional notification for favorites, group multiple notifications, separate time for additional notifications and its hour, remind before the weekend), App behavior (hide images, surname first, disable astrology, advanced overview, Feb 29 in non-leap years, delete search selection), Customization (vibration, hide navbar on scroll), Import and Export (export and share events, import a Birday backup, auto export events) and Troubleshoot and extra (Angry Bird mode). Each switch has its title and the description of its current state, as the original. On a phone the five sections fold: one is open at a time (Event Reminder when the screen opens), and a tap on another section's header opens it, so every setting is reached without scrolling past the others.",
+   "mustShow": [
+    "id=set_notif_time",
+    "id=set_notif_time_value",
+    "id=set_additional",
+    "id=set_only_favorites",
+    "id=nav_home",
+    "id=nav_favorites",
+    "id=nav_settings",
+    "id=fab_add",
+    "id=sec_reminders",
+    "id=sec_behavior",
+    "id=sec_customization",
+    "id=sec_backup",
+    "id=sec_troubleshoot"
+   ],
+   "source": {
+    "component": "SettingsFragment",
+    "states": [
+     "s10",
+     "s11",
+     "s12",
+     "s24",
+     "s25"
+    ]
+   }
+  },
+  {
+   "name": "Overview",
+   "title": "Overview",
+   "purpose": "The yearly overview: 'Overview - 2026' and the twelve months of the year as small calendars (a header of week days, the days in a grid), each day that has an event drawn in a filled circle. With Advanced overview on, the title is the year alone, with buttons for the previous and next year.",
+   "mustShow": [
+    "id=overview_title",
+    "id=ov_month_0",
+    "id=ov_month_11"
+   ],
+   "source": {
+    "component": "OverviewFragment",
+    "states": [
+     "s23"
+    ]
+   }
+  },
+  {
+   "name": "Experimental",
+   "title": "Experimental",
+   "purpose": "The original's experimental settings, reached from Settings > Troubleshoot and extra > Experimental. On top, the disclaimer (a warning icon and 'The following features are experimental…'), the app version ('v1.0.0 (1000000)', the build's versionName and versionCode) and the buttons 'Check GitHub' and 'Translate the app'. Then three sections that fold as on Settings, one open at a time: App behavior (Days lived milestones, Unbirthdays, Alphabetical order, Full names from contacts: switches with the description of their state), Import and Export (Replace on conflict switch; Import from CSV, Export to CSV, Import from JSON, Export to JSON rows) and Troubleshoot and extra (Delete all events, which asks 'Are you sure?' first). The bottom navigation stays, Settings selected.",
+   "mustShow": [
+    "id=exp_disclaimer",
+    "id=exp_version",
+    "id=exp_sec_behavior",
+    "id=exp_sec_data",
+    "id=exp_sec_extra",
+    "id=nav_settings"
+   ],
+   "source": {
+    "component": "ExperimentalSettingsFragment",
+    "states": [
+     "s14",
+     "s13",
+     "s15",
+     "s16"
+    ]
+   }
+  },
+  {
+   "name": "About",
+   "title": "About",
+   "purpose": "About Birday: the developer's logo, the short bio ('I'm a polite guy…'), a row of link buttons (Instagram, Telegram, Play Store, GitHub, Website, each opening its page in the browser), then rows: Version (v1.0.0 (1000000), the build's versionName and versionCode), Share Birday, Privacy policy, Contact the developer, and 'Show the intro', which opens the Welcome intro. A back button in a top bar.",
+   "mustShow": [
+    "id=about_logo",
+    "id=about_description",
+    "id=about_version",
+    "id=about_intro"
+   ],
+   "source": {
+    "component": "AboutFragment",
+    "states": []
+   }
+  },
+  {
+   "name": "Welcome",
+   "title": "Welcome",
+   "purpose": "The intro of the original's WelcomeActivity, three pages the user moves through with a next button: 'Welcome to Birday!', 'Free, simple, customizable' and 'Import from contacts', each with the original's description and picture. The button of the last page ends the intro and goes back where it was opened (About).",
+   "mustShow": [
+    "id=welcome_title",
+    "id=welcome_next"
+   ],
+   "source": {
+    "component": "WelcomeActivity",
+    "states": [
+     "s01"
+    ]
+   }
+  }
+ ],
+ "routes": [
+  {
+   "from": "Home",
+   "to": "Favorites",
+   "trigger": "id=nav_favorites"
+  },
+  {
+   "from": "Favorites",
+   "to": "Home",
+   "trigger": "id=nav_home"
+  },
+  {
+   "from": "Home",
+   "to": "Details",
+   "trigger": "id=event_row_0",
+   "param": "the id of the first event of the list",
+   "setup": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=surname_input",
+     "text": "Rossi"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "id=event_row_0"
+    }
+   ]
+  },
+  {
+   "from": "Home",
+   "to": "Settings",
+   "trigger": "id=nav_settings"
+  },
+  {
+   "from": "Favorites",
+   "to": "Overview",
+   "trigger": "id=glance_row"
+  },
+  {
+   "from": "Favorites",
+   "to": "Settings",
+   "trigger": "id=nav_settings"
+  },
+  {
+   "from": "Settings",
+   "to": "Experimental",
+   "trigger": "id=set_experimental",
+   "setup": [
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_experimental"
+    }
+   ]
+  },
+  {
+   "from": "Settings",
+   "to": "About",
+   "trigger": "id=set_about",
+   "setup": [
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_about"
+    }
+   ]
+  },
+  {
+   "from": "About",
+   "to": "Welcome",
+   "trigger": "id=about_intro"
+  }
+ ],
+ "entities": [
+  {
+   "name": "Event",
+   "persistence": "preferences",
+   "fields": [
+    {
+     "name": "id",
+     "type": "number"
+    },
+    {
+     "name": "type",
+     "type": "string",
+     "default": "BIRTHDAY"
+    },
+    {
+     "name": "name",
+     "type": "string"
+    },
+    {
+     "name": "surname",
+     "type": "string",
+     "default": ""
+    },
+    {
+     "name": "favorite",
+     "type": "boolean",
+     "default": false
+    },
+    {
+     "name": "yearMatter",
+     "type": "boolean",
+     "default": true
+    },
+    {
+     "name": "originalDate",
+     "type": "string"
+    },
+    {
+     "name": "notes",
+     "type": "string",
+     "default": ""
+    }
+   ]
+  }
+ ],
+ "stores": [
+  {
+   "name": "EventStore",
+   "purpose": "The events, kept in Preferences as one JSON list; the last deleted event is kept in memory for Undo.",
+   "methods": [
+    {
+     "name": "list",
+     "params": [],
+     "returns": "Promise<Event[]>",
+     "does": "Every event, ordered by its next occurrence from today (today first), then by name and surname."
+    },
+    {
+     "name": "search",
+     "params": [
+      {
+       "name": "query",
+       "type": "string"
+      },
+      {
+       "name": "type",
+       "type": "string"
+      }
+     ],
+     "returns": "Promise<Event[]>",
+     "does": "The events whose name, surname or 'name surname' contains query (case ignored; an empty query matches all), and whose type equals type ('' for every type); in the order of list()."
+    },
+    {
+     "name": "favorites",
+     "params": [],
+     "returns": "Promise<Event[]>",
+     "does": "The favorite events, in the order of list()."
+    },
+    {
+     "name": "getById",
+     "params": [
+      {
+       "name": "id",
+       "type": "number"
+      }
+     ],
+     "returns": "Promise<Event | null>",
+     "does": "The event, or null for an unknown id."
+    },
+    {
+     "name": "add",
+     "params": [
+      {
+       "name": "type",
+       "type": "string"
+      },
+      {
+       "name": "name",
+       "type": "string"
+      },
+      {
+       "name": "surname",
+       "type": "string"
+      },
+      {
+       "name": "originalDate",
+       "type": "string"
+      },
+      {
+       "name": "yearMatter",
+       "type": "boolean"
+      }
+     ],
+     "returns": "Promise<Event>",
+     "does": "Adds an event (originalDate as yyyy-mm-dd; name and surname trimmed, at most 30 characters) with a new id and returns it. An event with the same name, surname and date replaces the earlier one, as the original's unique index does."
+    },
+    {
+     "name": "update",
+     "params": [
+      {
+       "name": "event",
+       "type": "Event"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Saves the event in place of the one with its id."
+    },
+    {
+     "name": "remove",
+     "params": [
+      {
+       "name": "id",
+       "type": "number"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Deletes it and keeps it as the last deleted (for undoDelete); nothing for an unknown id."
+    },
+    {
+     "name": "lastDeleted",
+     "params": [],
+     "returns": "Event | null",
+     "does": "The event the last remove deleted, until undoDelete or clearLastDeleted."
+    },
+    {
+     "name": "undoDelete",
+     "params": [],
+     "returns": "Promise<void>",
+     "does": "Puts the last deleted event back with its id, and forgets it."
+    },
+    {
+     "name": "clearLastDeleted",
+     "params": [],
+     "returns": "void",
+     "does": "Forgets the last deleted event (the Undo bar was dismissed)."
+    },
+    {
+     "name": "setFavorite",
+     "params": [
+      {
+       "name": "id",
+       "type": "number"
+      },
+      {
+       "name": "favorite",
+       "type": "boolean"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Stars or unstars it."
+    },
+    {
+     "name": "setNotes",
+     "params": [
+      {
+       "name": "id",
+       "type": "number"
+      },
+      {
+       "name": "notes",
+       "type": "string"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Saves its note (at most 500 characters)."
+    },
+    {
+     "name": "isCardCollapsed",
+     "params": [],
+     "returns": "boolean",
+     "does": "Whether the user hid the top cards of Home and Favorites with the small button above them; kept across launches."
+    },
+    {
+     "name": "setCardCollapsed",
+     "params": [
+      {
+       "name": "collapsed",
+       "type": "boolean"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Saves it."
+    },
+    {
+     "name": "removeMany",
+     "params": [
+      {
+       "name": "ids",
+       "type": "number[]"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Deletes them all and keeps them as the last deleted (undoDelete puts them all back)."
+    },
+    {
+     "name": "replaceAll",
+     "params": [
+      {
+       "name": "events",
+       "type": "Event[]"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Replaces every event with these (a restored backup), with new ids."
+    },
+    {
+     "name": "importEvents",
+     "params": [
+      {
+       "name": "events",
+       "type": "Event[]"
+      },
+      {
+       "name": "replaceOnConflict",
+       "type": "boolean"
+      }
+     ],
+     "returns": "Promise<number>",
+     "does": "Adds the events; an event with the same name, surname and date as one stored is a duplicate: replaced when replaceOnConflict, skipped otherwise. Returns how many were added or replaced."
+    },
+    {
+     "name": "clear",
+     "params": [],
+     "returns": "Promise<void>",
+     "does": "Deletes every event (Delete all events)."
+    }
+   ]
+  },
+  {
+   "name": "SettingsStore",
+   "purpose": "The settings, in Preferences under the original's keys; read synchronously by the formatting and the reminders.",
+   "methods": [
+    {
+     "name": "getFlag",
+     "params": [
+      {
+       "name": "key",
+       "type": "string"
+      }
+     ],
+     "returns": "boolean",
+     "does": "The switch under key (the original's preference key), or its default (vibration and grouped_notifications on, the others off)."
+    },
+    {
+     "name": "setFlag",
+     "params": [
+      {
+       "name": "key",
+       "type": "string"
+      },
+      {
+       "name": "value",
+       "type": "boolean"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Saves the switch, and re-plans the reminders when it is one of theirs."
+    },
+    {
+     "name": "getTime",
+     "params": [
+      {
+       "name": "which",
+       "type": "string"
+      }
+     ],
+     "returns": "number[]",
+     "does": "[hour, minute] of 'main' (default 8:00) or 'additional' (default: the main time)."
+    },
+    {
+     "name": "setTime",
+     "params": [
+      {
+       "name": "which",
+       "type": "string"
+      },
+      {
+       "name": "hour",
+       "type": "number"
+      },
+      {
+       "name": "minute",
+       "type": "number"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Saves the time and re-plans the reminders."
+    },
+    {
+     "name": "getAdditionalDays",
+     "params": [],
+     "returns": "number[]",
+     "does": "The days before an event an additional notification goes out (among 1,2,3,4,5,6,7,10,14,21), ascending; none by default."
+    },
+    {
+     "name": "setAdditionalDays",
+     "params": [
+      {
+       "name": "days",
+       "type": "number[]"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Saves them and re-plans the reminders."
+    },
+    {
+     "name": "getChoice",
+     "params": [
+      {
+       "name": "key",
+       "type": "string"
+      }
+     ],
+     "returns": "string",
+     "does": "The value of a list setting ('theme_color': system|dark|light, 'accent_color': one of the accent names), its default when never set."
+    },
+    {
+     "name": "setChoice",
+     "params": [
+      {
+       "name": "key",
+       "type": "string"
+      },
+      {
+       "name": "value",
+       "type": "string"
+      }
+     ],
+     "returns": "Promise<void>",
+     "does": "Stores a list setting and applies it (the theme, the accent) at once."
+    }
+   ]
+  }
+ ],
+ "fPoints": [
+  {
+   "id": "F1",
+   "screen": "Home",
+   "feature": "event-list",
+   "description": "Before there is an event, the card says there is none and the list's place says to add one.",
+   "steps": [
+    {
+     "action": "wait",
+     "selector": "text=No events to show!"
+    },
+    {
+     "action": "wait",
+     "selector": "text=No events! Start adding one using the button below!"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "screen": "Home",
+   "feature": "add-event",
+   "parts": [
+    "doc:README.md#features/insert-an-event-manually-just-specifying-a-first"
+   ],
+   "description": "Inserting a birthday with a first name, a last name and a date adds a row with the name and the original date, under its month, and the next-event card shows it.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "text=Insert event"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=surname_input",
+     "text": "Rossi"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "id=event_row_0"
+    },
+    {
+     "action": "wait",
+     "selector": "id=event_name_0,text=Anna Rossi"
+    },
+    {
+     "action": "wait",
+     "selector": "text*=December 20, 1990"
+    },
+    {
+     "action": "wait",
+     "selector": "text*=DECEMBER - "
+    },
+    {
+     "action": "wait",
+     "selector": "id=next_title,text=Anna Rossi"
+    },
+    {
+     "action": "wait",
+     "selector": "id=empty_state",
+     "gone": true
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "screen": "Home",
+   "feature": "add-event",
+   "description": "An inserted event is still in the list after the app is closed and opened again.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Luca"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=surname_input",
+     "text": "Verdi"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "03021978"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "text=Luca Verdi"
+    },
+    {
+     "action": "relaunch"
+    },
+    {
+     "action": "wait",
+     "selector": "id=event_name_0,text=Luca Verdi"
+    }
+   ]
+  },
+  {
+   "id": "F4",
+   "screen": "Home",
+   "feature": "add-event",
+   "description": "Insert event stays disabled without a first name, and an anniversary picked in the type selector is saved as one, without the year when 'Consider the year' is off.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=insert_confirm,enabled=false"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_type"
+    },
+    {
+     "action": "click",
+     "selector": "text=Anniversary",
+     "expect": "id=insert_type,text*=Anniversary"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Wedding"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "06152010"
+    },
+    {
+     "action": "click",
+     "selector": "id=year_toggle",
+     "expect": "id=year_toggle,checked=false"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "id=event_name_0,text=Wedding"
+    },
+    {
+     "action": "wait",
+     "selector": "id=event_date_0,text=June 15"
+    },
+    {
+     "action": "wait",
+     "selector": "id=event_type_0"
+    }
+   ]
+  },
+  {
+   "id": "F5",
+   "screen": "Home",
+   "feature": "event-list",
+   "parts": [
+    "doc:README.md#features/a-nice-searchbar-and-an-event-type-selector"
+   ],
+   "description": "Typing in the search bar keeps only the events that match, and a search that matches nothing says so.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "text=Anna"
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Marco"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12151985"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "text=Marco"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=search_input",
+     "text": "Mar",
+     "expect": "text=Marco"
+    },
+    {
+     "action": "wait",
+     "selector": "text=Anna",
+     "gone": true
+    },
+    {
+     "action": "inputText",
+     "selector": "id=search_input",
+     "text": "zzz",
+     "clear": true,
+     "expect": "text=No results found"
+    }
+   ]
+  },
+  {
+   "id": "F6",
+   "screen": "Home",
+   "feature": "event-list",
+   "parts": [
+    "doc:README.md#features/a-nice-searchbar-and-an-event-type-selector"
+   ],
+   "description": "The end icon of the search bar opens the event-type selector; picking a type keeps only the events of that type, and closing it shows them all again.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "text=Anna"
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_type"
+    },
+    {
+     "action": "click",
+     "selector": "text=Name day"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Saint Mark"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "04252000"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "text=Saint Mark"
+    },
+    {
+     "action": "click",
+     "selector": "id=type_toggle",
+     "expect": "id=type_name_day"
+    },
+    {
+     "action": "click",
+     "selector": "id=type_name_day",
+     "expect": "text=Saint Mark"
+    },
+    {
+     "action": "wait",
+     "selector": "text=Anna",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=type_close",
+     "expect": "text=Anna"
+    }
+   ]
+  },
+  {
+   "id": "F7",
+   "screen": "Home",
+   "feature": "event-list",
+   "parts": [
+    "doc:README.md#features/easily-hide-the-top-cards-to-display-the-list-in"
+   ],
+   "description": "The small button above the card hides the next-event card and the search bar to show the list in full, and shows them again.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=card_toggle"
+    },
+    {
+     "action": "wait",
+     "selector": "id=next_card",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=card_toggle",
+     "expect": "id=next_card"
+    }
+   ]
+  },
+  {
+   "id": "F8",
+   "screen": "Home",
+   "feature": "event-list",
+   "parts": [
+    "doc:README.md#features/main-list-organized-by-month-or-alphabetically"
+   ],
+   "description": "Events in different months are listed under a header for each month.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Giulia"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "07142001"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "text=Giulia"
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Paolo"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "10301962"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "text=Paolo"
+    },
+    {
+     "action": "wait",
+     "selector": "text*=JULY - "
+    },
+    {
+     "action": "wait",
+     "selector": "text*=OCTOBER - "
+    },
+    {
+     "action": "wait",
+     "selector": "id=month_header_1"
+    }
+   ]
+  },
+  {
+   "id": "F9",
+   "screen": "Details",
+   "feature": "event-details",
+   "parts": [
+    "doc:README.md#features/tap-on-an-event-to-see-every-possible-detail-and"
+   ],
+   "description": "The details of a birthday show its original date with the weekday, the next age, the zodiac sign and the Chinese sign.",
+   "steps": [
+    {
+     "action": "wait",
+     "selector": "id=details_name,text=Anna Rossi"
+    },
+    {
+     "action": "wait",
+     "selector": "id=details_birth_date,text=Thursday, December 20, 1990"
+    },
+    {
+     "action": "wait",
+     "selector": "id=details_zodiac,text=sagittarius"
+    },
+    {
+     "action": "wait",
+     "selector": "id=details_chinese,text=horse"
+    },
+    {
+     "action": "wait",
+     "selector": "id=details_next_age"
+    }
+   ]
+  },
+  {
+   "id": "F10",
+   "screen": "Details",
+   "feature": "event-details",
+   "parts": [
+    "doc:README.md#features/each-event-has-an-handy-note-field"
+   ],
+   "description": "A note written in the Notes dialog is kept with the event and shown again when the dialog is opened again.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=details_notes",
+     "expect": "text=Notes - Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=notes_input",
+     "text": "Likes roses"
+    },
+    {
+     "action": "click",
+     "selector": "id=dialog_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=notes_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=details_notes",
+     "expect": "id=notes_input,text=Likes roses"
+    }
+   ]
+  },
+  {
+   "id": "F11",
+   "screen": "Details",
+   "feature": "event-details",
+   "parts": [
+    "doc:README.md#features/easily-delete-modify-and-share-the-saved-events"
+   ],
+   "description": "Edit event opens the sheet filled in with the event, and a changed name is saved and shown.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=details_edit",
+     "expect": "id=name_input,text=Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Annie",
+     "clear": true
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "id=details_name,text=Annie Rossi"
+    }
+   ]
+  },
+  {
+   "id": "F12",
+   "screen": "Details",
+   "feature": "event-details",
+   "parts": [
+    "doc:README.md#features/easily-delete-modify-and-share-the-saved-events"
+   ],
+   "description": "Delete event goes back to the list without the event and offers to undo; undo puts it back.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=details_delete",
+     "expect": "text=Deleted!"
+    },
+    {
+     "action": "wait",
+     "selector": "id=empty_state"
+    },
+    {
+     "action": "click",
+     "selector": "id=undo_action",
+     "expect": "id=event_name_0,text=Anna Rossi"
+    }
+   ]
+  },
+  {
+   "id": "F13",
+   "screen": "Home",
+   "feature": "favorites",
+   "parts": [
+    "doc:README.md#features/choose-your-favorite-events-to-see-detailed-info"
+   ],
+   "description": "The star of a row makes the event a favorite, and Favorites lists it with its countdown.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Sofia"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=surname_input",
+     "text": "Russo"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "01092015"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm",
+     "expect": "id=event_fav_0"
+    },
+    {
+     "action": "click",
+     "selector": "id=event_fav_0"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_favorites",
+     "expect": "id=fav_name_0,text=Sofia Russo"
+    },
+    {
+     "action": "wait",
+     "selector": "id=fav_countdown_0"
+    },
+    {
+     "action": "wait",
+     "selector": "id=fav_years_0,text*=born in 2015"
+    },
+    {
+     "action": "wait",
+     "selector": "id=no_favorites",
+     "gone": true
+    }
+   ]
+  },
+  {
+   "id": "F14",
+   "screen": "Favorites",
+   "feature": "favorites",
+   "parts": [
+    "doc:README.md#features/quick-glance-row-to-visualize-the-events-in-the"
+   ],
+   "description": "Without favorites the screen says how to add one, and the quick-glance row shows the next ten days.",
+   "steps": [
+    {
+     "action": "wait",
+     "selector": "text=No favorites! Press the star to save an event in your favorites!"
+    },
+    {
+     "action": "wait",
+     "selector": "id=glance_day_0"
+    },
+    {
+     "action": "wait",
+     "selector": "id=glance_day_9"
+    }
+   ]
+  },
+  {
+   "id": "F15",
+   "screen": "Settings",
+   "feature": "settings",
+   "parts": [
+    "doc:README.md#features/name-first-or-surname-first-choice",
+    "setting:surname_first"
+   ],
+   "description": "Surname first shows the surname before the name in the list.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=surname_input",
+     "text": "Rossi"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_behavior",
+     "expect": "id=set_surname_first"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_surname_first",
+     "expect": "text=Show the surname before the name"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "id=event_name_0,text=Rossi Anna"
+    }
+   ]
+  },
+  {
+   "id": "F16",
+   "screen": "Settings",
+   "feature": "settings",
+   "parts": [
+    "setting:disable_astrology"
+   ],
+   "description": "Disable astrology hides the zodiac signs from the details.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_behavior",
+     "expect": "id=set_disable_astrology"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_disable_astrology",
+     "expect": "text=Zodiac signs hidden from details and stats"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "id=event_row_0"
+    },
+    {
+     "action": "click",
+     "selector": "id=event_row_0",
+     "expect": "id=details_name"
+    },
+    {
+     "action": "wait",
+     "selector": "id=details_zodiac",
+     "gone": true
+    }
+   ]
+  },
+  {
+   "id": "F17",
+   "screen": "Settings",
+   "feature": "settings",
+   "parts": [
+    "setting:vibration"
+   ],
+   "description": "A switch keeps its state after a restart.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=sec_customization",
+     "expect": "id=set_vibration"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_vibration",
+     "expect": "text=No vibrations when a button is pressed"
+    },
+    {
+     "action": "relaunch"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=set_notif_time"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_customization",
+     "expect": "id=set_vibration"
+    },
+    {
+     "action": "wait",
+     "selector": "text=No vibrations when a button is pressed"
+    }
+   ]
+  },
+  {
+   "id": "F18",
+   "screen": "Settings",
+   "feature": "settings",
+   "parts": [
+    "doc:README.md#features/hide-and-show-images",
+    "setting:hide_images"
+   ],
+   "description": "Hide images takes the avatars out of the list.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "id=event_avatar_0"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=sec_behavior"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_behavior",
+     "expect": "id=set_hide_images"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_hide_images",
+     "expect": "text=Event images hidden"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "id=event_name_0"
+    },
+    {
+     "action": "wait",
+     "selector": "id=event_avatar_0",
+     "gone": true
+    }
+   ]
+  },
+  {
+   "id": "F19",
+   "screen": "Settings",
+   "feature": "settings",
+   "parts": [
+    "setting:leap_year_feb28"
+   ],
+   "description": "A Feb 29 birthday falls on March 1st in a non-leap year, or on February 28th with the switch on.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Leo"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "02292000"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "text=MARCH - 2027"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=sec_behavior"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_behavior",
+     "expect": "id=set_feb28"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_feb28",
+     "expect": "text=Feb 29 birthdays fall on February 28th in non-leap years"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "text=FEBRUARY - 2027"
+    }
+   ]
+  },
+  {
+   "id": "F20",
+   "screen": "Settings",
+   "feature": "settings",
+   "parts": [
+    "setting:delete_search"
+   ],
+   "description": "With Delete search selection on, a search turns the add button into a delete button that deletes every result, with undo.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Marco"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12151985"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_behavior",
+     "expect": "id=set_delete_search"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_delete_search"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "id=search_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=search_input",
+     "text": "Anna"
+    },
+    {
+     "action": "click",
+     "selector": "id=delete_results",
+     "expect": "text=Are you sure?"
+    },
+    {
+     "action": "click",
+     "selector": "text=OK",
+     "expect": "text=Deleted!"
+    },
+    {
+     "action": "click",
+     "selector": "id=search_clear",
+     "expect": "id=event_name_0,text=Marco"
+    }
+   ]
+  },
+  {
+   "id": "F21",
+   "screen": "Settings",
+   "feature": "settings",
+   "parts": [
+    "setting:hide_scroll"
+   ],
+   "description": "Hide navbar on scroll shows its state.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=sec_customization",
+     "expect": "id=set_hide_scroll"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_hide_scroll",
+     "expect": "text=Hide the bottom navbar when you scroll"
+    }
+   ]
+  },
+  {
+   "id": "F22",
+   "screen": "Settings",
+   "feature": "reminders",
+   "parts": [
+    "doc:README.md#features/additional-notification-up-to-21-days-before-the",
+    "setting:multi_additional_notification"
+   ],
+   "description": "The additional notification days are chosen in a dialog and listed under the setting.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=set_additional",
+     "expect": "id=add_day_1"
+    },
+    {
+     "action": "click",
+     "selector": "id=add_day_1"
+    },
+    {
+     "action": "click",
+     "selector": "id=add_day_7"
+    },
+    {
+     "action": "click",
+     "selector": "id=dialog_confirm",
+     "expect": "text*=One day before, Seven days before"
+    }
+   ]
+  },
+  {
+   "id": "F23",
+   "screen": "Settings",
+   "feature": "reminders",
+   "parts": [
+    "doc:README.md#features/notification-the-day-of-the-event-with-selectabl",
+    "setting:grouped_notifications",
+    "setting:notification_only_favorites",
+    "setting:additional_only_favorites"
+   ],
+   "description": "The notification hour is picked in a dialog; the notification switches show their state.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=set_notif_time",
+     "expect": "id=time_picker"
+    },
+    {
+     "action": "click",
+     "selector": "id=dialog_confirm",
+     "expect": "id=set_notif_time_value,text*=8:00"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_grouped",
+     "expect": "text=If there are two or more events in a single day, Birday will send a notification for each"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_only_favorites",
+     "expect": "text=Send a notification for favorite events only"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_additional_favorites",
+     "expect": "text=Send the additional notification for favorite events only"
+    }
+   ]
+  },
+  {
+   "id": "F24",
+   "screen": "Settings",
+   "feature": "reminders",
+   "parts": [
+    "doc:README.md#features/notification-only-for-favorite-events",
+    "setting:additional_notification_separate",
+    "setting:additional_notification",
+    "setting:weekend_reminder",
+    "setting:angry_bird"
+   ],
+   "description": "A separate time for the additional notifications brings its own hour; the weekend and Angry Bird switches show their state.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_angry_bird"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_angry_bird",
+     "expect": "text=Persistent notifications, shorter texts and other notification related tweaks"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_reminders",
+     "expect": "id=set_weekend"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_weekend",
+     "expect": "text=Events on a weekend are also notified on the last working day before it"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_separate_time",
+     "expect": "id=set_additional_time"
+    }
+   ]
+  },
+  {
+   "id": "F25",
+   "screen": "Settings",
+   "feature": "backup",
+   "parts": [
+    "setting:auto_export"
+   ],
+   "description": "Auto export shows its state.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=sec_backup",
+     "expect": "id=set_auto_export"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_auto_export",
+     "expect": "text=Birday will automatically export a backup when the app is closed. Please note that each backup will overwrite the previous"
+    }
+   ]
+  },
+  {
+   "id": "F26",
+   "screen": "Favorites",
+   "feature": "stats",
+   "parts": [
+    "doc:README.md#features/a-set-of-stats-zodiac-average-age-and-much-more"
+   ],
+   "description": "With five birthdays the statistics card counts the events, and its sheet lists the stats.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Marco"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12151985"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Luca"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "03021978"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Giulia"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "07142001"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Paolo"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "10301962"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "wait",
+     "selector": "id=stats_description,text=Events: 5"
+    },
+    {
+     "action": "click",
+     "selector": "id=stats_card",
+     "expect": "id=stats_sheet_text"
+    },
+    {
+     "action": "wait",
+     "selector": "text*=The average age is"
+    }
+   ]
+  },
+  {
+   "id": "F27",
+   "screen": "Overview",
+   "feature": "overview",
+   "parts": [
+    "doc:README.md#features/yearly-overview-screen-advanced-mode-available"
+   ],
+   "description": "The overview shows the year with its twelve months.",
+   "steps": [
+    {
+     "action": "wait",
+     "selector": "id=overview_title,text=Overview - 2026"
+    },
+    {
+     "action": "wait",
+     "selector": "id=ov_month_0,text=January"
+    },
+    {
+     "action": "wait",
+     "selector": "id=ov_month_11,text=December"
+    }
+   ]
+  },
+  {
+   "id": "F28",
+   "screen": "Settings",
+   "feature": "overview",
+   "parts": [
+    "setting:advanced_overview"
+   ],
+   "description": "With Advanced overview the overview moves between years.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=sec_behavior",
+     "expect": "id=set_advanced_overview"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_advanced_overview",
+     "expect": "text=The overview screen will show other years and detailed information"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_favorites",
+     "expect": "id=glance_row"
+    },
+    {
+     "action": "click",
+     "selector": "id=glance_row",
+     "expect": "id=overview_title,text=2026"
+    },
+    {
+     "action": "click",
+     "selector": "id=ov_next",
+     "expect": "id=overview_title,text=2027"
+    }
+   ]
+  },
+  {
+   "id": "F29",
+   "screen": "Settings",
+   "feature": "backup",
+   "parts": [
+    "doc:README.md#features/easily-backup-and-restore-your-saved-events"
+   ],
+   "description": "Export and share events saves a backup where the user picks, in the system's save picker, under a dated name.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_backup",
+     "expect": "id=set_export"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_export",
+     "expect": "text*=BirdayBackup_"
+    },
+    {
+     "action": "keyEvent",
+     "key": "Back"
+    },
+    {
+     "action": "wait",
+     "selector": "id=set_import"
+    }
+   ]
+  },
+  {
+   "id": "F30",
+   "screen": "Settings",
+   "feature": "experimental",
+   "parts": [
+    "setting:experimental"
+   ],
+   "description": "Experimental, in Troubleshoot and extra, opens the experimental settings with their disclaimer.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_experimental"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_experimental",
+     "expect": "id=exp_disclaimer"
+    },
+    {
+     "action": "wait",
+     "selector": "text*=The following features are experimental"
+    }
+   ]
+  },
+  {
+   "id": "F31",
+   "screen": "Home",
+   "feature": "experimental",
+   "parts": [
+    "setting:order_alphabetically"
+   ],
+   "description": "Alphabetical order lists the events by name instead of by date.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Zoe"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "01051990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "wait",
+     "selector": "id=event_name_0,text*=Zoe"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=sec_troubleshoot"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_experimental"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_experimental",
+     "expect": "id=exp_disclaimer"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_sec_behavior",
+     "expect": "id=exp_alphabetical"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_alphabetical",
+     "expect": "text=The events are ordered alphabetically"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "id=event_name_0"
+    },
+    {
+     "action": "wait",
+     "selector": "id=event_name_0,text*=Anna"
+    }
+   ]
+  },
+  {
+   "id": "F32",
+   "screen": "Home",
+   "feature": "experimental",
+   "parts": [
+    "setting:days_milestones"
+   ],
+   "description": "Days lived milestones shows the days lived in the details.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=sec_troubleshoot"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_experimental"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_experimental",
+     "expect": "id=exp_disclaimer"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_sec_behavior",
+     "expect": "id=exp_days_milestones"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_days_milestones",
+     "expect": "text*=The details show the days lived"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "id=event_row_0"
+    },
+    {
+     "action": "click",
+     "selector": "id=event_row_0",
+     "expect": "id=details_name"
+    },
+    {
+     "action": "wait",
+     "selector": "id=details_days_lived"
+    }
+   ]
+  },
+  {
+   "id": "F33",
+   "screen": "Home",
+   "feature": "experimental",
+   "parts": [
+    "setting:unbirthdays"
+   ],
+   "description": "Unbirthdays shows the next unbirthday in the details.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=sec_troubleshoot"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_experimental"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_experimental",
+     "expect": "id=exp_disclaimer"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_sec_behavior",
+     "expect": "id=exp_unbirthdays"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_unbirthdays",
+     "expect": "text*=The details show the next day"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "id=event_row_0"
+    },
+    {
+     "action": "click",
+     "selector": "id=event_row_0",
+     "expect": "id=details_name"
+    },
+    {
+     "action": "wait",
+     "selector": "id=details_unbirthday"
+    }
+   ]
+  },
+  {
+   "id": "F34",
+   "screen": "Home",
+   "feature": "experimental",
+   "description": "Delete all events asks first, then empties the list.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=sec_troubleshoot"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_experimental"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_experimental",
+     "expect": "id=exp_disclaimer"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_sec_extra",
+     "expect": "id=exp_delete_all"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_delete_all",
+     "expect": "text=Are you sure?"
+    },
+    {
+     "action": "click",
+     "selector": "text=OK"
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_home",
+     "expect": "text=No events to show!"
+    }
+   ]
+  },
+  {
+   "id": "F35",
+   "screen": "Experimental",
+   "feature": "backup",
+   "parts": [
+    "setting:replace_on_conflict"
+   ],
+   "description": "Replace on conflict says that an imported duplicate overwrites the stored event.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=exp_sec_data",
+     "expect": "id=exp_replace_conflict"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_replace_conflict",
+     "expect": "text=When importing, a duplicated event will be overwritten by the imported duplicate"
+    }
+   ]
+  },
+  {
+   "id": "F36",
+   "screen": "Home",
+   "feature": "backup",
+   "parts": [
+    "doc:README.md#features/experimental-csv-and-json-import-export"
+   ],
+   "description": "Export to CSV saves the events where the user picks, under a dated name.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=sec_troubleshoot"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_experimental"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_experimental",
+     "expect": "id=exp_disclaimer"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_sec_data",
+     "expect": "id=exp_export_csv"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_export_csv",
+     "expect": "text*=BirdayCsv_"
+    },
+    {
+     "action": "keyEvent",
+     "key": "Back"
+    },
+    {
+     "action": "wait",
+     "selector": "id=exp_import_csv"
+    }
+   ]
+  },
+  {
+   "id": "F37",
+   "screen": "Home",
+   "feature": "backup",
+   "parts": [
+    "doc:README.md#features/experimental-csv-and-json-import-export"
+   ],
+   "description": "Export to JSON saves the events where the user picks, under a dated name.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=nav_settings",
+     "expect": "id=sec_troubleshoot"
+    },
+    {
+     "action": "click",
+     "selector": "id=sec_troubleshoot",
+     "expect": "id=set_experimental"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_experimental",
+     "expect": "id=exp_disclaimer"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_sec_data",
+     "expect": "id=exp_export_json"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_export_json",
+     "expect": "text*=BirdayJson_"
+    },
+    {
+     "action": "keyEvent",
+     "key": "Back"
+    },
+    {
+     "action": "wait",
+     "selector": "id=exp_import_json"
+    }
+   ]
+  },
+  {
+   "id": "F38",
+   "screen": "Settings",
+   "feature": "contacts-import",
+   "parts": [
+    "doc:README.md#features/import-from-contacts-or-calendar-import-on-first"
+   ],
+   "description": "Import events from contacts asks first, in a sheet; No way! closes it.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=sec_backup",
+     "expect": "id=set_import_contacts"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_import_contacts",
+     "expect": "text=Would you like to import all the events from your contacts right now?"
+    },
+    {
+     "action": "click",
+     "selector": "text=No way!"
+    },
+    {
+     "action": "wait",
+     "selector": "id=contacts_sheet",
+     "gone": true
+    }
+   ]
+  },
+  {
+   "id": "F39",
+   "screen": "Experimental",
+   "feature": "contacts-import",
+   "parts": [
+    "setting:contacts_full_name"
+   ],
+   "description": "Full names from contacts keeps titles and middle names.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=exp_sec_behavior",
+     "expect": "id=exp_contacts_full_name"
+    },
+    {
+     "action": "click",
+     "selector": "id=exp_contacts_full_name",
+     "expect": "text=Titles, middle names and suffixes are kept when reading names from contacts"
+    }
+   ]
+  },
+  {
+   "id": "F40",
+   "screen": "About",
+   "feature": "about",
+   "description": "About shows the developer and the app's version.",
+   "steps": [
+    {
+     "action": "wait",
+     "selector": "id=about_description,text*=I'm a polite guy"
+    },
+    {
+     "action": "wait",
+     "selector": "id=about_version,text*=v1.0.0"
+    }
+   ]
+  },
+  {
+   "id": "F41",
+   "screen": "About",
+   "feature": "welcome",
+   "parts": [
+    "doc:README.md#features/animated-splashscreen-and-app-intro-dynamic-layo"
+   ],
+   "description": "The intro's three pages, 'Welcome to Birday!', 'Free, simple, customizable' and 'Import from contacts'; the button of the last ends it and goes back where it was opened.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=about_intro",
+     "expect": "id=welcome_title,text=Welcome to Birday!"
+    },
+    {
+     "action": "click",
+     "selector": "id=welcome_next",
+     "expect": "id=welcome_title,text=Free, simple, customizable"
+    },
+    {
+     "action": "click",
+     "selector": "id=welcome_next",
+     "expect": "id=welcome_title,text=Import from contacts"
+    },
+    {
+     "action": "click",
+     "selector": "id=welcome_next",
+     "expect": "id=about_intro"
+    }
+   ]
+  },
+  {
+   "id": "F42",
+   "screen": "Settings",
+   "feature": "appearance",
+   "parts": [
+    "setting:theme_color",
+    "doc:README.md#features/light-dark-amoled-black-and-system-default-theme"
+   ],
+   "description": "App theme: Dark, picked from the list, turns the app dark and is the theme's description.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=sec_customization",
+     "expect": "id=set_theme"
+    },
+    {
+     "action": "click",
+     "selector": "id=set_theme",
+     "expect": "id=theme_opt_dark"
+    },
+    {
+     "action": "click",
+     "selector": "id=theme_opt_dark"
+    },
+    {
+     "action": "wait",
+     "selector": "id=theme_opt_dark",
+     "gone": true
+    },
+    {
+     "action": "wait",
+     "selector": "id=set_theme_value,text=Dark"
+    }
+   ]
+  },
+  {
+   "id": "F43",
+   "screen": "Favorites",
+   "feature": "overview",
+   "description": "A day with an event is marked on the overview's calendar.",
+   "steps": [
+    {
+     "action": "click",
+     "selector": "id=fab_add",
+     "expect": "id=name_input"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=name_input",
+     "text": "Anna"
+    },
+    {
+     "action": "inputText",
+     "selector": "id=date_input",
+     "text": "12201990"
+    },
+    {
+     "action": "click",
+     "selector": "id=insert_confirm"
+    },
+    {
+     "action": "wait",
+     "selector": "id=name_input",
+     "gone": true
+    },
+    {
+     "action": "click",
+     "selector": "id=glance_row",
+     "expect": "id=overview_title"
+    },
+    {
+     "action": "wait",
+     "selector": "id=ov_event_12_20"
+    }
+   ]
+  }
+ ],
+ "permissions": [
+  {
+   "name": "ohos.permission.PUBLISH_AGENT_REMINDER",
+   "reason": "To remind you of each event on its day, and the days before it you choose"
+  },
+  {
+   "name": "ohos.permission.VIBRATE",
+   "reason": "To vibrate when a button is pressed, if you want it"
+  }
+ ]
+}

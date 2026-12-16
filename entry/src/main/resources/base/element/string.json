@@ -1,0 +1,1292 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Remember birthdays and other yearly events: a list of the events grouped by month with the next one on a card, the detai"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Remember birthdays and other yearly events: a list of the events grouped by month with the next one on a card, the detai"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Birday"
+    },
+    {
+      "name": "kit_back",
+      "value": "Back"
+    },
+    {
+      "name": "kit_menu",
+      "value": "Open navigation"
+    },
+    {
+      "name": "kit_close",
+      "value": "Close"
+    },
+    {
+      "name": "kit_end_selection",
+      "value": "End selection"
+    },
+    {
+      "name": "kit_ok",
+      "value": "OK"
+    },
+    {
+      "name": "kit_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "title_Home",
+      "value": "Home"
+    },
+    {
+      "name": "title_Favorites",
+      "value": "Favorites"
+    },
+    {
+      "name": "title_Details",
+      "value": "Details"
+    },
+    {
+      "name": "next_event",
+      "value": "Next event"
+    },
+    {
+      "name": "no_next_event",
+      "value": "No events to show!"
+    },
+    {
+      "name": "no_next_event_description",
+      "value": "You haven't entered or imported an event yet. Add one and let Birday help you!"
+    },
+    {
+      "name": "no_events",
+      "value": "No events! Start adding one using the button below!"
+    },
+    {
+      "name": "search_event",
+      "value": "Search…"
+    },
+    {
+      "name": "search_no_result_title",
+      "value": "No results found"
+    },
+    {
+      "name": "search_no_result_description",
+      "value": "Your search string doesn't match any event that you've added!"
+    },
+    {
+      "name": "event_type_hint",
+      "value": "Event type"
+    },
+    {
+      "name": "birthday",
+      "value": "Birthday"
+    },
+    {
+      "name": "anniversary",
+      "value": "Anniversary"
+    },
+    {
+      "name": "death_anniversary",
+      "value": "Death anniversary"
+    },
+    {
+      "name": "name_day",
+      "value": "Name day"
+    },
+    {
+      "name": "other",
+      "value": "Other"
+    },
+    {
+      "name": "unknown",
+      "value": "??"
+    },
+    {
+      "name": "new_event",
+      "value": "New event"
+    },
+    {
+      "name": "insert_event",
+      "value": "Insert event"
+    },
+    {
+      "name": "update_event",
+      "value": "Update event"
+    },
+    {
+      "name": "edit_event",
+      "value": "Edit event"
+    },
+    {
+      "name": "delete_event",
+      "value": "Delete event"
+    },
+    {
+      "name": "share_event",
+      "value": "Share event"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "deleted",
+      "value": "Deleted!"
+    },
+    {
+      "name": "insert_name_hint",
+      "value": "Insert First Name"
+    },
+    {
+      "name": "insert_surname_hint",
+      "value": "Insert Last Name"
+    },
+    {
+      "name": "insert_date_hint",
+      "value": "Select a date"
+    },
+    {
+      "name": "date_format_hint",
+      "value": "mm/dd/yyyy"
+    },
+    {
+      "name": "invalid_date",
+      "value": "Invalid format. Use: mm/dd/yyyy"
+    },
+    {
+      "name": "invalid_value_name",
+      "value": "Invalid name!"
+    },
+    {
+      "name": "consider_year",
+      "value": "Consider the year"
+    },
+    {
+      "name": "pick_date",
+      "value": "Pick a date from the calendar"
+    },
+    {
+      "name": "event_details",
+      "value": "Details"
+    },
+    {
+      "name": "birth_date",
+      "value": "Birth date"
+    },
+    {
+      "name": "event_date",
+      "value": "Date"
+    },
+    {
+      "name": "next_age",
+      "value": "Next age:"
+    },
+    {
+      "name": "zodiac_sign",
+      "value": "Zodiac sign:"
+    },
+    {
+      "name": "chinese_zodiac_sign",
+      "value": "Chinese sign:"
+    },
+    {
+      "name": "notes",
+      "value": "Notes"
+    },
+    {
+      "name": "notes_title",
+      "value": "Notes - %1$s"
+    },
+    {
+      "name": "write_something",
+      "value": "Write something…"
+    },
+    {
+      "name": "notes_counter",
+      "value": "%1$d/500"
+    },
+    {
+      "name": "today",
+      "value": "Today!"
+    },
+    {
+      "name": "yesterday",
+      "value": "Yesterday!"
+    },
+    {
+      "name": "tomorrow",
+      "value": "Tomorrow!"
+    },
+    {
+      "name": "next_age_years",
+      "value": "Years"
+    },
+    {
+      "name": "born_in",
+      "value": "born in"
+    },
+    {
+      "name": "event_others",
+      "value": "and others"
+    },
+    {
+      "name": "exclamation",
+      "value": "! !"
+    },
+    {
+      "name": "title_home",
+      "value": "Home"
+    },
+    {
+      "name": "title_favorites",
+      "value": "Favorites"
+    },
+    {
+      "name": "add_favorite",
+      "value": "Add to favorites"
+    },
+    {
+      "name": "remove_favorite",
+      "value": "Remove from favorites"
+    },
+    {
+      "name": "no_favorites",
+      "value": "No favorites! Press the star to save an event in your favorites!"
+    },
+    {
+      "name": "stats",
+      "value": "Statistics"
+    },
+    {
+      "name": "no_stats",
+      "value": "No stats to show!"
+    },
+    {
+      "name": "no_stats_description",
+      "value": "You don't have enough events to generate stats. Add some and come back later!"
+    },
+    {
+      "name": "most_common_age_range",
+      "value": "The most common age range is %1$s-%2$s"
+    },
+    {
+      "name": "events_counter",
+      "value": "Events: %1$d"
+    },
+    {
+      "name": "overview",
+      "value": "Overview"
+    },
+    {
+      "name": "hide_cards",
+      "value": "Hide or show the top cards"
+    },
+    {
+      "name": "notification_title",
+      "value": "Birday Reminder"
+    },
+    {
+      "name": "share_failed",
+      "value": "Sharing is not available"
+    },
+    {
+      "name": "save_failed",
+      "value": "The event could not be saved"
+    },
+    {
+      "name": "load_failed",
+      "value": "The events could not be loaded"
+    },
+    {
+      "name": "date_line",
+      "value": "%1$s - %2$s►%3$s"
+    },
+    {
+      "name": "years_line",
+      "value": "Years: %1$s"
+    },
+    {
+      "name": "years_born_line",
+      "value": "Years: %1$s►%2$s, born in %3$d"
+    },
+    {
+      "name": "years_next_line",
+      "value": "Years: %1$s►%2$s"
+    },
+    {
+      "name": "next_date_line",
+      "value": "%1$s. %2$s"
+    },
+    {
+      "name": "month_header",
+      "value": "%1$s - %2$d"
+    },
+    {
+      "name": "date_long",
+      "value": "%1$s %2$d, %3$d"
+    },
+    {
+      "name": "date_full",
+      "value": "%1$s, %2$s %3$d, %4$d"
+    },
+    {
+      "name": "date_month_day",
+      "value": "%1$s %2$d"
+    },
+    {
+      "name": "month_1",
+      "value": "January"
+    },
+    {
+      "name": "month_2",
+      "value": "February"
+    },
+    {
+      "name": "month_3",
+      "value": "March"
+    },
+    {
+      "name": "month_4",
+      "value": "April"
+    },
+    {
+      "name": "month_5",
+      "value": "May"
+    },
+    {
+      "name": "month_6",
+      "value": "June"
+    },
+    {
+      "name": "month_7",
+      "value": "July"
+    },
+    {
+      "name": "month_8",
+      "value": "August"
+    },
+    {
+      "name": "month_9",
+      "value": "September"
+    },
+    {
+      "name": "month_10",
+      "value": "October"
+    },
+    {
+      "name": "month_11",
+      "value": "November"
+    },
+    {
+      "name": "month_12",
+      "value": "December"
+    },
+    {
+      "name": "weekday_1",
+      "value": "Monday"
+    },
+    {
+      "name": "weekday_2",
+      "value": "Tuesday"
+    },
+    {
+      "name": "weekday_3",
+      "value": "Wednesday"
+    },
+    {
+      "name": "weekday_4",
+      "value": "Thursday"
+    },
+    {
+      "name": "weekday_5",
+      "value": "Friday"
+    },
+    {
+      "name": "weekday_6",
+      "value": "Saturday"
+    },
+    {
+      "name": "weekday_7",
+      "value": "Sunday"
+    },
+    {
+      "name": "zodiac_0",
+      "value": "sagittarius"
+    },
+    {
+      "name": "zodiac_1",
+      "value": "capricorn"
+    },
+    {
+      "name": "zodiac_2",
+      "value": "aquarius"
+    },
+    {
+      "name": "zodiac_3",
+      "value": "pisces"
+    },
+    {
+      "name": "zodiac_4",
+      "value": "aries"
+    },
+    {
+      "name": "zodiac_5",
+      "value": "taurus"
+    },
+    {
+      "name": "zodiac_6",
+      "value": "gemini"
+    },
+    {
+      "name": "zodiac_7",
+      "value": "cancer"
+    },
+    {
+      "name": "zodiac_8",
+      "value": "leo"
+    },
+    {
+      "name": "zodiac_9",
+      "value": "virgo"
+    },
+    {
+      "name": "zodiac_10",
+      "value": "libra"
+    },
+    {
+      "name": "zodiac_11",
+      "value": "scorpio"
+    },
+    {
+      "name": "chinese_0",
+      "value": "rat"
+    },
+    {
+      "name": "chinese_1",
+      "value": "ox"
+    },
+    {
+      "name": "chinese_2",
+      "value": "tiger"
+    },
+    {
+      "name": "chinese_3",
+      "value": "rabbit"
+    },
+    {
+      "name": "chinese_4",
+      "value": "dragon"
+    },
+    {
+      "name": "chinese_5",
+      "value": "snake"
+    },
+    {
+      "name": "chinese_6",
+      "value": "horse"
+    },
+    {
+      "name": "chinese_7",
+      "value": "goat"
+    },
+    {
+      "name": "chinese_8",
+      "value": "monkey"
+    },
+    {
+      "name": "chinese_9",
+      "value": "rooster"
+    },
+    {
+      "name": "chinese_10",
+      "value": "dog"
+    },
+    {
+      "name": "chinese_11",
+      "value": "pig"
+    },
+    {
+      "name": "share_text_multiline",
+      "value": "🎈  Birday Reminder\n%1$s  %2$s (%3$s)\n🕯  %4$s%5$s"
+    },
+    {
+      "name": "share_text_original",
+      "value": "\n📅  %1$s"
+    },
+    {
+      "name": "details_not_found",
+      "value": "Event not found"
+    },
+    {
+      "name": "details_copied",
+      "value": "Copied to the clipboard"
+    },
+    {
+      "name": "notification_description_part_1",
+      "value": "Today's events are"
+    },
+    {
+      "name": "notification_description_part_2",
+      "value": "Have a great day!"
+    },
+    {
+      "name": "additional_notification_text",
+      "value": "Upcoming events!"
+    },
+    {
+      "name": "birday_export_success",
+      "value": "Export completed!"
+    },
+    {
+      "name": "birday_export_failure",
+      "value": "Export failed. Whoopsie!"
+    },
+    {
+      "name": "birday_export_nothing_found",
+      "value": "Nothing to export!"
+    },
+    {
+      "name": "birday_import_success",
+      "value": "Import completed!"
+    },
+    {
+      "name": "birday_import_failure",
+      "value": "Import failed. Did you choose the file correctly?"
+    },
+    {
+      "name": "birday_import_invalid_file",
+      "value": "Import failed. The chosen file is not a Birday backup!"
+    },
+    {
+      "name": "birday_import_newer_backup",
+      "value": "This backup comes from a newer version of Birday: update the app to import it"
+    },
+    {
+      "name": "dismiss",
+      "value": "OK"
+    },
+    {
+      "name": "title_Settings",
+      "value": "Settings"
+    },
+    {
+      "name": "title_Overview",
+      "value": "Overview"
+    },
+    {
+      "name": "permission_reason_publish_agent_reminder",
+      "value": "To remind you of each event on its day, and the days before it you choose"
+    },
+    {
+      "name": "permission_reason_vibrate",
+      "value": "To vibrate when a button is pressed, if you want it"
+    },
+    {
+      "name": "title_settings",
+      "value": "Settings"
+    },
+    {
+      "name": "customization",
+      "value": "Customization"
+    },
+    {
+      "name": "app_behavior",
+      "value": "App behavior"
+    },
+    {
+      "name": "additional_notification_name",
+      "value": "Additional notification"
+    },
+    {
+      "name": "additional_notification_description",
+      "value": "Send an additional notification days before the event. %s"
+    },
+    {
+      "name": "one_day_before",
+      "value": "One day before"
+    },
+    {
+      "name": "two_days_before",
+      "value": "Two days before"
+    },
+    {
+      "name": "three_days_before",
+      "value": "Three days before"
+    },
+    {
+      "name": "four_days_before",
+      "value": "Four days before"
+    },
+    {
+      "name": "five_days_before",
+      "value": "Five days before"
+    },
+    {
+      "name": "six_days_before",
+      "value": "Six days before"
+    },
+    {
+      "name": "seven_days_before",
+      "value": "Seven days before"
+    },
+    {
+      "name": "ten_days_before",
+      "value": "Ten days before"
+    },
+    {
+      "name": "fourteen_days_before",
+      "value": "Fourteen days before"
+    },
+    {
+      "name": "twentyone_days_before",
+      "value": "Twentyone days before"
+    },
+    {
+      "name": "vibration_name",
+      "value": "Vibration"
+    },
+    {
+      "name": "vibration_description_on",
+      "value": "Vibrate when a button is pressed"
+    },
+    {
+      "name": "vibration_description_off",
+      "value": "No vibrations when a button is pressed"
+    },
+    {
+      "name": "notification_hour_name",
+      "value": "Notification hour"
+    },
+    {
+      "name": "notification_hour_description",
+      "value": "%s \n\nPlease note that the notification might not work when the app is killed by the system in some Huawei, Xiaomi and OnePlus devices. Refer to dontkillmyapp.com for more information"
+    },
+    {
+      "name": "surname_first",
+      "value": "Surname first"
+    },
+    {
+      "name": "surname_first_description_on",
+      "value": "Show the surname before the name"
+    },
+    {
+      "name": "surname_first_description_off",
+      "value": "Show the name before the surname"
+    },
+    {
+      "name": "hide_images",
+      "value": "Hide images"
+    },
+    {
+      "name": "hide_images_description_on",
+      "value": "Event images hidden"
+    },
+    {
+      "name": "hide_images_description_off",
+      "value": "Event images visible"
+    },
+    {
+      "name": "notification_only_favorites",
+      "value": "Favorites only"
+    },
+    {
+      "name": "notification_only_favorites_description_on",
+      "value": "Send a notification for favorite events only"
+    },
+    {
+      "name": "notification_only_favorites_description_off",
+      "value": "Send a notification for every event inserted"
+    },
+    {
+      "name": "additional_notification_only_favorites",
+      "value": "Additional notification for favorites"
+    },
+    {
+      "name": "additional_notification_only_favorites_description_on",
+      "value": "Send the additional notification for favorite events only"
+    },
+    {
+      "name": "additional_notification_only_favorites_description_off",
+      "value": "Send the additional notification for every event inserted"
+    },
+    {
+      "name": "troubleshoot",
+      "value": "Troubleshoot and extra"
+    },
+    {
+      "name": "grouped_notifications_title",
+      "value": "Group multiple notifications"
+    },
+    {
+      "name": "grouped_notifications_description_on",
+      "value": "If there are two or more events in a single day, the notifications are grouped"
+    },
+    {
+      "name": "grouped_notifications_description_off",
+      "value": "If there are two or more events in a single day, Birday will send a notification for each"
+    },
+    {
+      "name": "events_notification_channel",
+      "value": "Event Reminder"
+    },
+    {
+      "name": "overview_description",
+      "value": "A yearly overview of every saved event"
+    },
+    {
+      "name": "hide_on_scroll_title",
+      "value": "Hide navbar on scroll"
+    },
+    {
+      "name": "hide_on_scroll_description_on",
+      "value": "Hide the bottom navbar when you scroll"
+    },
+    {
+      "name": "hide_on_scroll_description_off",
+      "value": "The bottom navbar will always be visible"
+    },
+    {
+      "name": "angry_bird_title",
+      "value": "Angry Bird mode"
+    },
+    {
+      "name": "angry_bird_description_on",
+      "value": "Persistent notifications, shorter texts and other notification related tweaks"
+    },
+    {
+      "name": "angry_bird_description_off",
+      "value": "Notifications will behave normally"
+    },
+    {
+      "name": "disable_astrology_title",
+      "value": "Disable astrology"
+    },
+    {
+      "name": "disable_astrology_description_on",
+      "value": "Zodiac signs hidden from details and stats"
+    },
+    {
+      "name": "disable_astrology_description_off",
+      "value": "Zodiac information are displayed normally"
+    },
+    {
+      "name": "delete_db_dialog_title",
+      "value": "Are you sure?"
+    },
+    {
+      "name": "delete_search_title",
+      "value": "Delete search selection"
+    },
+    {
+      "name": "delete_search_description_off",
+      "value": "It won't be possible to delete multiple events at once"
+    },
+    {
+      "name": "delete_search_description_on",
+      "value": "Press the trash button when you search one or more events to quickly delete them all from Birday. Use with caution!"
+    },
+    {
+      "name": "delete_search_confirm",
+      "value": "This will delete all the results of this search. You can undo the process shortly after clicking OK if you change your mind!"
+    },
+    {
+      "name": "advanced_overview_title",
+      "value": "Advanced overview"
+    },
+    {
+      "name": "advanced_overview_description_off",
+      "value": "The overview screen will only display basic information"
+    },
+    {
+      "name": "advanced_overview_description_on",
+      "value": "The overview screen will show other years and detailed information"
+    },
+    {
+      "name": "feb29_assignment_title",
+      "value": "Feb 29 in non-leap years"
+    },
+    {
+      "name": "feb29_assignment_description_off",
+      "value": "Feb 29 birthdays fall on March 1st in non-leap years"
+    },
+    {
+      "name": "feb29_assignment_description_on",
+      "value": "Feb 29 birthdays fall on February 28th in non-leap years"
+    },
+    {
+      "name": "additional_notification_separate_title",
+      "value": "Separate time for additional notifications"
+    },
+    {
+      "name": "additional_notification_separate_description_on",
+      "value": "Additional notifications arrive at the time chosen below"
+    },
+    {
+      "name": "additional_notification_separate_description_off",
+      "value": "Additional notifications arrive together with the main one"
+    },
+    {
+      "name": "additional_notification_hour",
+      "value": "Additional notification hour"
+    },
+    {
+      "name": "weekend_reminder_title",
+      "value": "Remind before the weekend"
+    },
+    {
+      "name": "weekend_reminder_description_on",
+      "value": "Events on a weekend are also notified on the last working day before it"
+    },
+    {
+      "name": "weekend_reminder_description_off",
+      "value": "Events on a weekend are notified only as usual"
+    },
+    {
+      "name": "import_export",
+      "value": "Import and Export"
+    },
+    {
+      "name": "birday_import_title",
+      "value": "Import a Birday backup"
+    },
+    {
+      "name": "birday_import_description",
+      "value": "Choose a valid Birday backup to restore your events. All existing data will be overwritten!"
+    },
+    {
+      "name": "birday_export_title",
+      "value": "Export and share events"
+    },
+    {
+      "name": "birday_export_description",
+      "value": "Export the available events to a backup, and share them if you want"
+    },
+    {
+      "name": "auto_export_title",
+      "value": "Auto export events"
+    },
+    {
+      "name": "auto_export_description_on",
+      "value": "Birday will automatically export a backup when the app is closed. Please note that each backup will overwrite the previous"
+    },
+    {
+      "name": "auto_export_description_off",
+      "value": "To perform a local Birday backup, it has to be executed manually"
+    },
+    {
+      "name": "overview_title_year",
+      "value": "%1$s - %2$d"
+    },
+    {
+      "name": "overview_weekday_0",
+      "value": "S"
+    },
+    {
+      "name": "overview_weekday_1",
+      "value": "M"
+    },
+    {
+      "name": "overview_weekday_2",
+      "value": "T"
+    },
+    {
+      "name": "overview_weekday_3",
+      "value": "W"
+    },
+    {
+      "name": "overview_weekday_4",
+      "value": "T"
+    },
+    {
+      "name": "overview_weekday_5",
+      "value": "F"
+    },
+    {
+      "name": "overview_weekday_6",
+      "value": "S"
+    },
+    {
+      "name": "age_average",
+      "value": "The average age is %s"
+    },
+    {
+      "name": "oldest_person",
+      "value": "The oldest person is %s"
+    },
+    {
+      "name": "youngest_person",
+      "value": "The youngest person is %s"
+    },
+    {
+      "name": "most_common_month",
+      "value": "The most common month of birth is %s"
+    },
+    {
+      "name": "most_common_decade",
+      "value": "The most common decade of birth is %s"
+    },
+    {
+      "name": "special_ages",
+      "value": "An important upcoming birthday is %s"
+    },
+    {
+      "name": "random_zodiac_sign",
+      "value": "Zodiac sign of %1$s: %2$s"
+    },
+    {
+      "name": "most_common_zodiac_sign",
+      "value": "The most common zodiac sign is %s"
+    },
+    {
+      "name": "most_common_chinese_sign",
+      "value": "The most common chinese sign is %s"
+    },
+    {
+      "name": "random_day_of_week",
+      "value": "%1$s was born on %2$s"
+    },
+    {
+      "name": "most_common_day_of_week",
+      "value": "The most common day of the week of birth is %s"
+    },
+    {
+      "name": "random_chinese_year",
+      "value": "Chinese zodiac sign of %1$s: %2$s"
+    },
+    {
+      "name": "settings_time_am",
+      "value": "AM"
+    },
+    {
+      "name": "settings_time_pm",
+      "value": "PM"
+    },
+    {
+      "name": "settings_allow_notifications",
+      "value": "Allow notifications"
+    },
+    {
+      "name": "settings_allow_notifications_description",
+      "value": "Birday can't remind you of your events until it may send notifications"
+    },
+    {
+      "name": "settings_allow_notifications_failed",
+      "value": "Notifications can be allowed in the system settings"
+    },
+    {
+      "name": "notification_sound_title",
+      "value": "Notification sound"
+    },
+    {
+      "name": "notification_sound_description",
+      "value": "Shortcut to the notification sound settings, if you don't like the default bird sound"
+    },
+    {
+      "name": "title_Experimental",
+      "value": "Experimental"
+    },
+    {
+      "name": "title_About",
+      "value": "About"
+    },
+    {
+      "name": "title_Welcome",
+      "value": "Welcome"
+    },
+    {
+      "name": "welcome_slide_one_title",
+      "value": "Welcome to Birday!"
+    },
+    {
+      "name": "welcome_slide_one_description",
+      "value": "Birday is a simple and lightweight app to manage important events! You can use it to remember and store the birthdays of the people you love and more, in a reliable and fast way."
+    },
+    {
+      "name": "welcome_slide_two_title",
+      "value": "Free, simple, customizable"
+    },
+    {
+      "name": "welcome_slide_two_description",
+      "value": "Birday is free, ad-free and open source. It provides a set of stats about your events, a favorite system and a customizable interface. And guaranteed support and updates!"
+    },
+    {
+      "name": "welcome_slide_three_title",
+      "value": "Import from contacts"
+    },
+    {
+      "name": "welcome_slide_three_description",
+      "value": "It's also possible to import the events you've already saved from your contacts. Birday can do it for you, just grant the contacts permission. Enjoy!"
+    },
+    {
+      "name": "welcome_next_label",
+      "value": "Next"
+    },
+    {
+      "name": "welcome_done_label",
+      "value": "Done"
+    },
+    {
+      "name": "welcome_page_indicator",
+      "value": "Page %1$d of %2$d"
+    },
+    {
+      "name": "experimental_disclaimer",
+      "value": "The following features are experimental, and might not work properly. Use them at your own risk. Refer to GitHub for any progress, since some of these features could be \"promoted\" and translated"
+    },
+    {
+      "name": "check_github",
+      "value": "Check GitHub"
+    },
+    {
+      "name": "translate_app",
+      "value": "Translate the app"
+    },
+    {
+      "name": "order_alphabetically_title",
+      "value": "Alphabetical order"
+    },
+    {
+      "name": "order_alphabetically_description_on",
+      "value": "The events are ordered alphabetically"
+    },
+    {
+      "name": "order_alphabetically_description_off",
+      "value": "The events are ordered by date"
+    },
+    {
+      "name": "days_milestones_title",
+      "value": "Days lived milestones"
+    },
+    {
+      "name": "days_milestones_description_on",
+      "value": "The details show the days lived, and every 1000 days is celebrated and notified like a birthday"
+    },
+    {
+      "name": "days_milestones_description_off",
+      "value": "No days lived counter and no milestones"
+    },
+    {
+      "name": "unbirthdays_title",
+      "value": "Unbirthdays"
+    },
+    {
+      "name": "unbirthdays_description_on",
+      "value": "The details show the next day with the same weekday and day of the month as the birth, like Friday the 13th"
+    },
+    {
+      "name": "unbirthdays_description_off",
+      "value": "No unbirthdays in the details"
+    },
+    {
+      "name": "contacts_full_name_title",
+      "value": "Full names from contacts"
+    },
+    {
+      "name": "contacts_full_name_description_on",
+      "value": "Titles, middle names and suffixes are kept when reading names from contacts"
+    },
+    {
+      "name": "contacts_full_name_description_off",
+      "value": "Only first and last name are read from contacts"
+    },
+    {
+      "name": "replace_on_conflict_title",
+      "value": "Replace on conflict"
+    },
+    {
+      "name": "replace_on_conflict_description_on",
+      "value": "When importing, a duplicated event will be overwritten by the imported duplicate"
+    },
+    {
+      "name": "replace_on_conflict_description_off",
+      "value": "When importing, a duplicated event won't be replaced by the imported duplicate"
+    },
+    {
+      "name": "import_csv_title",
+      "value": "Import from CSV"
+    },
+    {
+      "name": "import_csv_description",
+      "value": "Import from a CSV file. Refer to the wiki on Github for the required file structure"
+    },
+    {
+      "name": "export_csv_title",
+      "value": "Export to CSV"
+    },
+    {
+      "name": "export_csv_description",
+      "value": "Export each event to a CSV file, image excluded"
+    },
+    {
+      "name": "import_json_title",
+      "value": "Import from JSON"
+    },
+    {
+      "name": "import_json_description",
+      "value": "Import from a JSON file. Refer to the wiki on Github for the required file structure"
+    },
+    {
+      "name": "export_json_title",
+      "value": "Export to JSON"
+    },
+    {
+      "name": "export_json_description",
+      "value": "Export each event to a JSON file, image excluded"
+    },
+    {
+      "name": "delete_db_title",
+      "value": "Delete all events"
+    },
+    {
+      "name": "delete_db_description",
+      "value": "Simply, nuke the DB. Think twice before clicking!"
+    },
+    {
+      "name": "delete_db_dialog_description",
+      "value": "Make sure to backup your events first, this operation will wipe the DB and should be used for debugging purposes only"
+    },
+    {
+      "name": "delete_db_done",
+      "value": "Done"
+    },
+    {
+      "name": "experimental_link_failed",
+      "value": "No app can open this link"
+    },
+    {
+      "name": "about_logo_label",
+      "value": "m.i.n.a.r."
+    },
+    {
+      "name": "about_description",
+      "value": "I'm a polite guy and I like beautiful things, like animations, icons, sport cars and 3D printing. I work as a designer and computer engineer."
+    },
+    {
+      "name": "about_instagram",
+      "value": "Instagram"
+    },
+    {
+      "name": "about_telegram",
+      "value": "Telegram"
+    },
+    {
+      "name": "about_play_store",
+      "value": "Play Store"
+    },
+    {
+      "name": "about_github",
+      "value": "GitHub"
+    },
+    {
+      "name": "about_site",
+      "value": "Website"
+    },
+    {
+      "name": "about_version",
+      "value": "Version"
+    },
+    {
+      "name": "about_share_title",
+      "value": "Share Birday"
+    },
+    {
+      "name": "about_share_summary",
+      "value": "Tell a friend about the app"
+    },
+    {
+      "name": "about_share_text",
+      "value": "Birday, a simple and beautiful way to never forget a birthday: %s"
+    },
+    {
+      "name": "about_privacy_title",
+      "value": "Privacy policy"
+    },
+    {
+      "name": "about_contact_title",
+      "value": "Contact the developer"
+    },
+    {
+      "name": "about_intro_title",
+      "value": "Show the intro"
+    },
+    {
+      "name": "about_intro_summary",
+      "value": "See the welcome pages again"
+    },
+    {
+      "name": "about_no_app_found",
+      "value": "No app can handle this, sorry!"
+    },
+    {
+      "name": "no_thanks",
+      "value": "No way!"
+    },
+    {
+      "name": "yes_import",
+      "value": "Import"
+    },
+    {
+      "name": "import_contacts_title",
+      "value": "Import events from contacts"
+    },
+    {
+      "name": "import_contacts_description",
+      "value": "Make sure to modify the events with missing years to always have accurate statistics!"
+    },
+    {
+      "name": "import_contacts_bottom_sheet_description",
+      "value": "Would you like to import all the events from your contacts right now?"
+    },
+    {
+      "name": "import_success",
+      "value": "Import completed successfully!"
+    },
+    {
+      "name": "import_nothing_found",
+      "value": "No event found!"
+    },
+    {
+      "name": "import_failed",
+      "value": "Something went wrong!"
+    },
+    {
+      "name": "system_theme",
+      "value": "System default"
+    },
+    {
+      "name": "dark_theme",
+      "value": "Dark"
+    },
+    {
+      "name": "light_theme",
+      "value": "Light"
+    },
+    {
+      "name": "theme_name",
+      "value": "App theme"
+    },
+    {
+      "name": "experimental_settings_title",
+      "value": "Experimental"
+    },
+    {
+      "name": "experimental_settings_description",
+      "value": "Some experimental or buggy settings and features. Use them at your own risk"
+    },
+    {
+      "name": "about_title",
+      "value": "About"
+    },
+    {
+      "name": "days_lived",
+      "value": "Days lived"
+    },
+    {
+      "name": "next_unbirthday",
+      "value": "Next unbirthday"
+    }
+  ]
+}

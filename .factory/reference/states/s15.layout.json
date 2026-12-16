@@ -1,0 +1,165 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.3696,
+     0.9157,
+     0.6571
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.3696,
+     0.9157,
+     0.6571
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.3696,
+     0.9157,
+     0.6571
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.3696,
+     0.9157,
+     0.4421
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.3696,
+     0.9157,
+     0.4246
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.1426,
+     0.3938,
+     0.2009,
+     0.42
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Are you sure?",
+    "b": [
+     0.2398,
+     0.3892,
+     0.5907,
+     0.4246
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "titleDividerNoCustom",
+    "b": [
+     0.0843,
+     0.4246,
+     0.9157,
+     0.4421
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "contentPanel",
+    "b": [
+     0.0843,
+     0.4421,
+     0.9157,
+     0.5738
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "scrollView",
+    "b": [
+     0.0843,
+     0.4421,
+     0.9157,
+     0.5738
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "message",
+    "text": "This will permanently add THOUSANDS of entries to the DB and is intended for debug purposes. It won't delete any existing event, but if you want to delete the new entries, you'll need to do it manually. Good luck with that.",
+    "b": [
+     0.0843,
+     0.4421,
+     0.9157,
+     0.5738
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0843,
+     0.5738,
+     0.9157,
+     0.6571
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.5167,
+     0.5892,
+     0.6824,
+     0.6417
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button1",
+    "text": "OK",
+    "click": true,
+    "b": [
+     0.7019,
+     0.5892,
+     0.8574,
+     0.6417
+    ]
+   }
+  ]
+ }
+}

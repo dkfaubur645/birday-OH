@@ -1,0 +1,690 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.063,
+     0.2046,
+     0.937,
+     0.8221
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_picker_header",
+    "b": [
+     0.063,
+     0.2046,
+     0.937,
+     0.3358
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_picker_header_title_and_selection",
+    "b": [
+     0.0926,
+     0.2046,
+     0.7907,
+     0.3358
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "mtrl_picker_header_selection_text",
+    "text": "Dec 11, 2026",
+    "desc": "Current selection: Dec 11, 2026",
+    "b": [
+     0.1222,
+     0.2046,
+     0.7907,
+     0.3238
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "mtrl_picker_title_text",
+    "text": "Select a date",
+    "b": [
+     0.1222,
+     0.2046,
+     0.7907,
+     0.24
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageButton",
+    "id": "mtrl_picker_header_toggle",
+    "desc": "Switch to text input mode",
+    "click": true,
+    "b": [
+     0.7907,
+     0.2746,
+     0.9074,
+     0.3271
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_calendar_main_pane",
+    "b": [
+     0.063,
+     0.3358,
+     0.937,
+     0.8221
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_calendar_frame",
+    "b": [
+     0.063,
+     0.3358,
+     0.937,
+     0.765
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "month_navigation_bar",
+    "b": [
+     0.0926,
+     0.3358,
+     0.9074,
+     0.3975
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "month_navigation_fragment_toggle",
+    "text": "December 2026",
+    "click": true,
+    "b": [
+     0.0926,
+     0.3404,
+     0.4667,
+     0.3929
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "month_navigation_previous",
+    "desc": "Change to previous month",
+    "click": true,
+    "b": [
+     0.6741,
+     0.3404,
+     0.7907,
+     0.3929
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "month_navigation_next",
+    "desc": "Change to next month",
+    "click": true,
+    "b": [
+     0.7907,
+     0.3404,
+     0.9074,
+     0.3929
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "mtrl_calendar_selection_frame",
+    "b": [
+     0.0926,
+     0.3975,
+     0.9074,
+     0.765
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "mtrl_calendar_day_selector_frame",
+    "b": [
+     0.0926,
+     0.3975,
+     0.9074,
+     0.765
+    ]
+   },
+   {
+    "type": "GridView",
+    "id": "mtrl_calendar_days_of_week",
+    "b": [
+     0.0926,
+     0.3975,
+     0.9074,
+     0.45
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "S",
+    "desc": "Sunday",
+    "b": [
+     0.0926,
+     0.3975,
+     0.2093,
+     0.45
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "text": "M",
+    "desc": "Monday",
+    "b": [
+     0.2083,
+     0.3975,
+     0.325,
+     0.45
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "text": "T",
+    "desc": "Tuesday",
+    "b": [
+     0.3241,
+     0.3975,
+     0.4407,
+     0.45
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "text": "W",
+    "desc": "Wednesday",
+    "b": [
+     0.4398,
+     0.3975,
+     0.5565,
+     0.45
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "text": "T",
+    "desc": "Thursday",
+    "b": [
+     0.5556,
+     0.3975,
+     0.6722,
+     0.45
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "text": "F",
+    "desc": "Friday",
+    "b": [
+     0.6713,
+     0.3975,
+     0.788,
+     0.45
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "text": "S",
+    "desc": "Saturday",
+    "b": [
+     0.787,
+     0.3975,
+     0.9037,
+     0.45
+    ],
+    "leaf": true
+   },
+   {
+    "type": "RecyclerView",
+    "id": "mtrl_calendar_months",
+    "b": [
+     0.0926,
+     0.45,
+     0.9074,
+     0.765
+    ]
+   },
+   {
+    "type": "GridView",
+    "id": "month_grid",
+    "b": [
+     0.0926,
+     0.45,
+     0.9074,
+     0.765
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "1",
+    "desc": "Tuesday, December 1",
+    "click": true,
+    "b": [
+     0.3241,
+     0.45,
+     0.4407,
+     0.5025
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "2",
+    "desc": "Wednesday, December 2",
+    "click": true,
+    "b": [
+     0.4398,
+     0.45,
+     0.5565,
+     0.5025
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "3",
+    "desc": "Thursday, December 3",
+    "click": true,
+    "b": [
+     0.5556,
+     0.45,
+     0.6722,
+     0.5025
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "4",
+    "desc": "Friday, December 4",
+    "click": true,
+    "b": [
+     0.6713,
+     0.45,
+     0.788,
+     0.5025
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "5",
+    "desc": "Saturday, December 5",
+    "click": true,
+    "b": [
+     0.787,
+     0.45,
+     0.9037,
+     0.5025
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "6",
+    "desc": "Sunday, December 6",
+    "click": true,
+    "b": [
+     0.0926,
+     0.5025,
+     0.2093,
+     0.555
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "7",
+    "desc": "Monday, December 7",
+    "click": true,
+    "b": [
+     0.2083,
+     0.5025,
+     0.325,
+     0.555
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "8",
+    "desc": "Tuesday, December 8",
+    "click": true,
+    "b": [
+     0.3241,
+     0.5025,
+     0.4407,
+     0.555
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "9",
+    "desc": "Wednesday, December 9",
+    "click": true,
+    "b": [
+     0.4398,
+     0.5025,
+     0.5565,
+     0.555
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "10",
+    "desc": "Thursday, December 10",
+    "click": true,
+    "b": [
+     0.5556,
+     0.5025,
+     0.6722,
+     0.555
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "11",
+    "desc": "Today Friday, December 11",
+    "click": true,
+    "b": [
+     0.6713,
+     0.5025,
+     0.788,
+     0.555
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "12",
+    "desc": "Saturday, December 12",
+    "click": true,
+    "b": [
+     0.787,
+     0.5025,
+     0.9037,
+     0.555
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "13",
+    "desc": "Sunday, December 13",
+    "click": true,
+    "b": [
+     0.0926,
+     0.555,
+     0.2093,
+     0.6075
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "14",
+    "desc": "Monday, December 14",
+    "click": true,
+    "b": [
+     0.2083,
+     0.555,
+     0.325,
+     0.6075
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "15",
+    "desc": "Tuesday, December 15",
+    "click": true,
+    "b": [
+     0.3241,
+     0.555,
+     0.4407,
+     0.6075
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "16",
+    "desc": "Wednesday, December 16",
+    "click": true,
+    "b": [
+     0.4398,
+     0.555,
+     0.5565,
+     0.6075
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "17",
+    "desc": "Thursday, December 17",
+    "click": true,
+    "b": [
+     0.5556,
+     0.555,
+     0.6722,
+     0.6075
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "18",
+    "desc": "Friday, December 18",
+    "click": true,
+    "b": [
+     0.6713,
+     0.555,
+     0.788,
+     0.6075
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "19",
+    "desc": "Saturday, December 19",
+    "click": true,
+    "b": [
+     0.787,
+     0.555,
+     0.9037,
+     0.6075
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "20",
+    "desc": "Sunday, December 20",
+    "click": true,
+    "b": [
+     0.0926,
+     0.6075,
+     0.2093,
+     0.66
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "21",
+    "desc": "Monday, December 21",
+    "click": true,
+    "b": [
+     0.2083,
+     0.6075,
+     0.325,
+     0.66
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "22",
+    "desc": "Tuesday, December 22",
+    "click": true,
+    "b": [
+     0.3241,
+     0.6075,
+     0.4407,
+     0.66
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "23",
+    "desc": "Wednesday, December 23",
+    "click": true,
+    "b": [
+     0.4398,
+     0.6075,
+     0.5565,
+     0.66
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "24",
+    "desc": "Thursday, December 24",
+    "click": true,
+    "b": [
+     0.5556,
+     0.6075,
+     0.6722,
+     0.66
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "25",
+    "desc": "Friday, December 25",
+    "click": true,
+    "b": [
+     0.6713,
+     0.6075,
+     0.788,
+     0.66
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "26",
+    "desc": "Saturday, December 26",
+    "click": true,
+    "b": [
+     0.787,
+     0.6075,
+     0.9037,
+     0.66
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "27",
+    "desc": "Sunday, December 27",
+    "click": true,
+    "b": [
+     0.0926,
+     0.66,
+     0.2093,
+     0.7125
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "28",
+    "desc": "Monday, December 28",
+    "click": true,
+    "b": [
+     0.2083,
+     0.66,
+     0.325,
+     0.7125
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "29",
+    "desc": "Tuesday, December 29",
+    "click": true,
+    "b": [
+     0.3241,
+     0.66,
+     0.4407,
+     0.7125
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "30",
+    "desc": "Wednesday, December 30",
+    "click": true,
+    "b": [
+     0.4398,
+     0.66,
+     0.5565,
+     0.7125
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "31",
+    "desc": "Thursday, December 31",
+    "click": true,
+    "b": [
+     0.5556,
+     0.66,
+     0.6722,
+     0.7125
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "date_picker_actions",
+    "b": [
+     0.063,
+     0.765,
+     0.937,
+     0.8221
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "cancel_button",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.5769,
+     0.7671,
+     0.7426,
+     0.8196
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "confirm_button",
+    "text": "OK",
+    "click": true,
+    "b": [
+     0.762,
+     0.7671,
+     0.9176,
+     0.8196
+    ]
+   }
+  ]
+ }
+}

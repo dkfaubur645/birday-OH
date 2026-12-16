@@ -1,0 +1,160 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "container",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "coordinator",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "View",
+    "id": "touch_outside",
+    "click": true,
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "design_bottom_sheet",
+    "b": [
+     0,
+     0.6367,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "importContactsBottomSheet",
+    "b": [
+     0,
+     0.6367,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "dragHandle",
+    "desc": "Collapsed. Drag handle",
+    "click": true,
+    "b": [
+     0.0537,
+     0.6608,
+     0.9463,
+     0.7133
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "importContactsImage",
+    "desc": "Quick apps",
+    "b": [
+     0.0926,
+     0.7442,
+     0.1898,
+     0.7879
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "importContactsTitle",
+    "text": "Import events from contacts",
+    "b": [
+     0.1898,
+     0.7133,
+     0.9463,
+     0.8188
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "importContactsDescription",
+    "text": "Would you like to import all the events from your contacts right now?",
+    "b": [
+     0.0537,
+     0.8188,
+     0.9463,
+     0.8796
+    ],
+    "leaf": true
+   },
+   {
+    "type": "Button",
+    "id": "importContactsCancelButton",
+    "text": "No way!",
+    "click": true,
+    "b": [
+     0.4991,
+     0.8883,
+     0.713,
+     0.9408
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "importContactsConfirmButton",
+    "text": "Import",
+    "click": true,
+    "b": [
+     0.713,
+     0.8883,
+     0.9269,
+     0.9408
+    ]
+   }
+  ]
+ }
+}

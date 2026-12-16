@@ -1,0 +1,48 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#000000"
+    },
+    {
+      "name": "brand",
+      "value": "#5ABF95"
+    },
+    {
+      "name": "on_brand",
+      "value": "#1A1A1A"
+    },
+    {
+      "name": "brand_soft",
+      "value": "#335ABF95"
+    },
+    {
+      "name": "welcome_slide_one",
+      "value": "#0245B4"
+    },
+    {
+      "name": "welcome_slide_two",
+      "value": "#5C0000"
+    },
+    {
+      "name": "welcome_slide_three",
+      "value": "#00AC54"
+    },
+    {
+      "name": "welcome_on_slide",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "welcome_dot_off",
+      "value": "#40000000"
+    },
+    {
+      "name": "status_bar_on_dark",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "status_bar_on_light",
+      "value": "#000000"
+    }
+  ]
+}

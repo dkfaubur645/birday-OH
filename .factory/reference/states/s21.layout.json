@@ -1,0 +1,756 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "LinearLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "container",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "favoritesMain",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "favoritesCard",
+    "click": true,
+    "b": [
+     0.0148,
+     0.0775,
+     0.9852,
+     0.2512
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "favoritesCardShimmer",
+    "b": [
+     0.0148,
+     0.0862,
+     0.9852,
+     0.1983
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "statsTitle",
+    "text": "Statistics",
+    "b": [
+     0.0444,
+     0.0996,
+     0.7361,
+     0.1292
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "statsSubtitle",
+    "text": "The most common age range is 40-50",
+    "b": [
+     0.0444,
+     0.1358,
+     0.7361,
+     0.1571
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "statsDescription",
+    "text": "Events: 6",
+    "b": [
+     0.0444,
+     0.1638,
+     0.7361,
+     0.185
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "statsImage",
+    "desc": "Birday",
+    "b": [
+     0.7759,
+     0.1063,
+     0.9361,
+     0.1783
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "overviewButton",
+    "click": true,
+    "b": [
+     0.0148,
+     0.1983,
+     0.9852,
+     0.2512
+    ]
+   },
+   {
+    "type": "View",
+    "id": "quickGlanceRow",
+    "b": [
+     0.0343,
+     0.2117,
+     0.9657,
+     0.2379
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "overviewDotsImage",
+    "desc": "Overview",
+    "b": [
+     0.0343,
+     0.2117,
+     0.0926,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText1",
+    "text": "11",
+    "b": [
+     0.1213,
+     0.2117,
+     0.1796,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText2",
+    "text": "12",
+    "b": [
+     0.2093,
+     0.2117,
+     0.2676,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText3",
+    "text": "13",
+    "b": [
+     0.2963,
+     0.2117,
+     0.3546,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText4",
+    "text": "14",
+    "b": [
+     0.3833,
+     0.2117,
+     0.4417,
+     0.2379
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "overviewDot5",
+    "desc": "Overview",
+    "b": [
+     0.4713,
+     0.2117,
+     0.5296,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText5",
+    "text": "15",
+    "b": [
+     0.4713,
+     0.2117,
+     0.5296,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText6",
+    "text": "16",
+    "b": [
+     0.5583,
+     0.2117,
+     0.6167,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText7",
+    "text": "17",
+    "b": [
+     0.6454,
+     0.2117,
+     0.7037,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText8",
+    "text": "18",
+    "b": [
+     0.7324,
+     0.2117,
+     0.7907,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText9",
+    "text": "19",
+    "b": [
+     0.8204,
+     0.2117,
+     0.8787,
+     0.2379
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "overviewDot10",
+    "desc": "Overview",
+    "b": [
+     0.9074,
+     0.2117,
+     0.9657,
+     0.2379
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "overviewText10",
+    "text": "20",
+    "b": [
+     0.9074,
+     0.2117,
+     0.9657,
+     0.2379
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "favoritesMiniFab",
+    "click": true,
+    "b": [
+     0.4417,
+     0.0533,
+     0.5583,
+     0.1038
+    ]
+   },
+   {
+    "type": "RecyclerView",
+    "id": "favoritesRecycler",
+    "b": [
+     0,
+     0.2512,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "click": true,
+    "b": [
+     0,
+     0.2971,
+     1,
+     0.3983
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "eventPerson",
+    "text": "Marco Bianchi",
+    "b": [
+     0.0435,
+     0.3058,
+     0.3213,
+     0.3363
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "eventDate",
+    "text": "Tuesday, December 15, 2026",
+    "b": [
+     0.0435,
+     0.3363,
+     0.8611,
+     0.3642
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "eventYears",
+    "text": "Years: 40▶41, born in 1985",
+    "b": [
+     0.0435,
+     0.3642,
+     0.8611,
+     0.3896
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "eventCountdown",
+    "text": "-4",
+    "b": [
+     0.8611,
+     0.3204,
+     0.9565,
+     0.3754
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "click": true,
+    "b": [
+     0,
+     0.3983,
+     1,
+     0.4996
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "eventPerson",
+    "text": "Sofia Russo",
+    "b": [
+     0.0435,
+     0.4071,
+     0.2796,
+     0.4375
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "eventDate",
+    "text": "Saturday, January 9, 2027",
+    "b": [
+     0.0435,
+     0.4375,
+     0.8222,
+     0.4654
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "eventYears",
+    "text": "Years: 11▶12, born in 2015",
+    "b": [
+     0.0435,
+     0.4654,
+     0.8222,
+     0.4908
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "eventCountdown",
+    "text": "-29",
+    "b": [
+     0.8222,
+     0.4217,
+     0.9565,
+     0.4767
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "bottomBar",
+    "b": [
+     0,
+     0.8863,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation",
+    "b": [
+     0.0389,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationMain",
+    "desc": "Home",
+    "click": true,
+    "b": [
+     0.0389,
+     0.8863,
+     0.2278,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.0556,
+     0.9125,
+     0.2111,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.0556,
+     0.9125,
+     0.2111,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.1037,
+     0.9167,
+     0.162,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.1037,
+     0.9167,
+     0.162,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationFavorites",
+    "desc": "Favorites",
+    "b": [
+     0.2278,
+     0.8863,
+     0.4157,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.2435,
+     0.8996,
+     0.3991,
+     0.97
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.2435,
+     0.8996,
+     0.3991,
+     0.9346
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigation_bar_item_active_indicator_view",
+    "b": [
+     0.2435,
+     0.8996,
+     0.3991,
+     0.9346
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.2917,
+     0.9038,
+     0.35,
+     0.93
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.2917,
+     0.9038,
+     0.35,
+     0.93
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "navigation_bar_item_labels_group",
+    "b": [
+     0.2537,
+     0.9392,
+     0.3889,
+     0.97
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "navigation_bar_item_large_label_view",
+    "text": "Favorites",
+    "b": [
+     0.2537,
+     0.9392,
+     0.3889,
+     0.9567
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationSettings",
+    "desc": "Settings",
+    "click": true,
+    "b": [
+     0.4157,
+     0.8863,
+     0.6037,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.4315,
+     0.9125,
+     0.587,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.4315,
+     0.9125,
+     0.587,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.4796,
+     0.9167,
+     0.538,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.4796,
+     0.9167,
+     0.538,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "actionEmpty1",
+    "click": true,
+    "b": [
+     0.6037,
+     0.8863,
+     0.7917,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.6194,
+     0.9125,
+     0.775,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.6194,
+     0.9125,
+     0.775,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.6676,
+     0.9167,
+     0.7259,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.6676,
+     0.9167,
+     0.7259,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "actionEmpty2",
+    "click": true,
+    "b": [
+     0.7917,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.8074,
+     0.9125,
+     0.963,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.8074,
+     0.9125,
+     0.963,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.8556,
+     0.9167,
+     0.9139,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.8556,
+     0.9167,
+     0.9139,
+     0.9429
+    ]
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fab",
+    "desc": "New event",
+    "click": true,
+    "b": [
+     0.8352,
+     0.8996,
+     0.9713,
+     0.9608
+    ]
+   }
+  ]
+ }
+}

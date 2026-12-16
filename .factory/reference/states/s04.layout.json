@@ -1,0 +1,409 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "LinearLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "container",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navHostFragment",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "homeMain",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "View",
+    "id": "confettiView",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9125
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "homeCard",
+    "click": true,
+    "b": [
+     0.0148,
+     0.0775,
+     0.9852,
+     0.2688
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "homeCardShimmer",
+    "b": [
+     0.0148,
+     0.0862,
+     0.9852,
+     0.2163
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "upcomingTitle",
+    "text": "Next event",
+    "b": [
+     0.0444,
+     0.0996,
+     0.7361,
+     0.1292
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "upcomingSubtitle",
+    "text": "No events to show!",
+    "b": [
+     0.0444,
+     0.1358,
+     0.7361,
+     0.1571
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "upcomingDescription",
+    "text": "You haven't entered or imported an event yet. Add one and let Birday help you!",
+    "b": [
+     0.0444,
+     0.1638,
+     0.7361,
+     0.2029
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "upcomingImage",
+    "desc": "Birday",
+    "b": [
+     0.7759,
+     0.1154,
+     0.9361,
+     0.1875
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "homeSearchLayout",
+    "b": [
+     0.0148,
+     0.2163,
+     0.9852,
+     0.2688
+    ]
+   },
+   {
+    "type": "EditText",
+    "id": "homeSearch",
+    "text": "Search…",
+    "click": true,
+    "b": [
+     0.0148,
+     0.2163,
+     0.9852,
+     0.2688
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_start_icon",
+    "desc": "Search…",
+    "checked": false,
+    "b": [
+     0.0148,
+     0.2163,
+     0.1315,
+     0.2688
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_end_icon",
+    "desc": "Cancel",
+    "click": true,
+    "checked": false,
+    "b": [
+     0.8685,
+     0.2163,
+     0.9852,
+     0.2688
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "homeMiniFab",
+    "click": true,
+    "b": [
+     0.4417,
+     0.0533,
+     0.5583,
+     0.1038
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "noEvents",
+    "text": "No events! Start adding one using the button below!",
+    "b": [
+     0,
+     0.5263,
+     1,
+     0.655
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ViewGroup",
+    "id": "bottomBar",
+    "b": [
+     0,
+     0.8863,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation",
+    "b": [
+     0.0389,
+     0.8863,
+     0.9796,
+     0.9738
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationMain",
+    "desc": "Home",
+    "b": [
+     0.0389,
+     0.8863,
+     0.2278,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.0556,
+     0.8996,
+     0.2111,
+     0.97
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.0556,
+     0.8996,
+     0.2111,
+     0.9346
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigation_bar_item_active_indicator_view",
+    "b": [
+     0.0556,
+     0.8996,
+     0.2111,
+     0.9346
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.1037,
+     0.9038,
+     0.162,
+     0.93
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.1037,
+     0.9038,
+     0.162,
+     0.93
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "navigation_bar_item_labels_group",
+    "b": [
+     0.0907,
+     0.9392,
+     0.1759,
+     0.97
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "navigation_bar_item_large_label_view",
+    "text": "Home",
+    "b": [
+     0.0907,
+     0.9392,
+     0.1759,
+     0.9567
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationFavorites",
+    "desc": "Favorites",
+    "click": true,
+    "b": [
+     0.2278,
+     0.8863,
+     0.4157,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.2435,
+     0.9125,
+     0.3991,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.2435,
+     0.9125,
+     0.3991,
+     0.9475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_inner_content_container",
+    "b": [
+     0.2917,
+     0.9167,
+     0.35,
+     0.9429
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "navigation_bar_item_icon_view",
+    "b": [
+     0.2917,
+     0.9167,
+     0.35,
+     0.9429
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigationSettings",
+    "desc": "Settings",
+    "click": true,
+    "b": [
+     0.4157,
+     0.8863,
+     0.6037,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "navigation_bar_item_content_container",
+    "b": [
+     0.4315,
+     0.9125,
+     0.587,
+     0.9475
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "navigation_bar_item_icon_container",
+    "b": [
+     0.4315,
+     0.9125,
+     0.587,
+     0.9475
+    ]
+   }
+  ]
+ }
+}

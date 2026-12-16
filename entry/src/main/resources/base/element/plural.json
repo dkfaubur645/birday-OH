@@ -1,0 +1,82 @@
+{
+  "plural": [
+    {
+      "name": "days_left",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d day left"
+        },
+        {
+          "quantity": "other",
+          "value": "%d days left"
+        }
+      ]
+    },
+    {
+      "name": "years",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d year"
+        },
+        {
+          "quantity": "other",
+          "value": "%d years"
+        }
+      ]
+    },
+    {
+      "name": "leap_year_total",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "The number of persons born in a leap year is %d"
+        },
+        {
+          "quantity": "other",
+          "value": "The number of persons born in a leap year is %d"
+        }
+      ]
+    },
+    {
+      "name": "months",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d month"
+        },
+        {
+          "quantity": "other",
+          "value": "%d months"
+        }
+      ]
+    },
+    {
+      "name": "stats_total",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Birday is helping you to remember a total of %d event"
+        },
+        {
+          "quantity": "other",
+          "value": "Birday is helping you to remember a total of %d events"
+        }
+      ]
+    },
+    {
+      "name": "days_lived_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d day"
+        },
+        {
+          "quantity": "other",
+          "value": "%d days"
+        }
+      ]
+    }
+  ]
+}

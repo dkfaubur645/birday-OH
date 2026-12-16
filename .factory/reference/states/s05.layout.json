@@ -1,0 +1,328 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "container",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "coordinator",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "View",
+    "id": "touch_outside",
+    "click": true,
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "design_bottom_sheet",
+    "b": [
+     0,
+     0.3129,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "insertEventBottomSheetScrollView",
+    "b": [
+     0,
+     0.3129,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "insertEventBottomSheet",
+    "b": [
+     0,
+     0.3129,
+     1,
+     0.9563
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "dragHandle",
+    "desc": "Expanded. Drag handle",
+    "click": true,
+    "b": [
+     0.0537,
+     0.3371,
+     0.9463,
+     0.3896
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "insertEventImage",
+    "desc": "Insert event",
+    "b": [
+     0.0926,
+     0.4029,
+     0.1898,
+     0.4467
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "insertEventTitle",
+    "text": "Insert event",
+    "b": [
+     0.1898,
+     0.3896,
+     0.9463,
+     0.46
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageView",
+    "id": "imageEvent",
+    "desc": "Details",
+    "click": true,
+    "b": [
+     0.0926,
+     0.46,
+     0.2528,
+     0.5321
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "typeEventLayout",
+    "b": [
+     0.2917,
+     0.4671,
+     0.9074,
+     0.5254
+    ]
+   },
+   {
+    "type": "Spinner",
+    "id": "typeEvent",
+    "text": "Birthday",
+    "click": true,
+    "b": [
+     0.2917,
+     0.4729,
+     0.9074,
+     0.5254
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_start_icon",
+    "checked": false,
+    "b": [
+     0.2917,
+     0.4729,
+     0.4083,
+     0.5254
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_end_icon",
+    "desc": "Show dropdown menu",
+    "checked": false,
+    "b": [
+     0.7907,
+     0.4729,
+     0.9074,
+     0.5254
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "nameEventLayout",
+    "b": [
+     0.0926,
+     0.5496,
+     0.9074,
+     0.6304
+    ]
+   },
+   {
+    "type": "AutoCompleteTextView",
+    "id": "nameEvent",
+    "text": "Insert First Name",
+    "click": true,
+    "b": [
+     0.0926,
+     0.5554,
+     0.9074,
+     0.6079
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_start_icon",
+    "checked": false,
+    "b": [
+     0.0926,
+     0.5554,
+     0.2093,
+     0.6079
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "surnameEventLayout",
+    "b": [
+     0.0926,
+     0.6392,
+     0.9074,
+     0.72
+    ]
+   },
+   {
+    "type": "AutoCompleteTextView",
+    "id": "surnameEvent",
+    "text": "Insert Last Name",
+    "click": true,
+    "b": [
+     0.0926,
+     0.645,
+     0.9074,
+     0.6975
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_start_icon",
+    "checked": false,
+    "b": [
+     0.0926,
+     0.645,
+     0.2093,
+     0.6975
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "dateEventLayout",
+    "b": [
+     0.0926,
+     0.7288,
+     0.9074,
+     0.8096
+    ]
+   },
+   {
+    "type": "EditText",
+    "id": "dateEvent",
+    "text": "Select a date",
+    "click": true,
+    "b": [
+     0.0926,
+     0.7346,
+     0.9074,
+     0.7871
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_start_icon",
+    "checked": false,
+    "b": [
+     0.0926,
+     0.7346,
+     0.2093,
+     0.7871
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "countYearSwitch",
+    "text": "Consider the year",
+    "click": true,
+    "checked": true,
+    "b": [
+     0.2028,
+     0.8096,
+     0.7972,
+     0.8621
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "negativeButton",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.4704,
+     0.8796,
+     0.6843,
+     0.9321
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "positiveButton",
+    "text": "Insert event",
+    "click": true,
+    "b": [
+     0.6843,
+     0.8796,
+     0.9463,
+     0.9321
+    ]
+   }
+  ]
+ }
+}
